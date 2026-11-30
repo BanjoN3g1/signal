@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T15:00:37Z",
+ "updated": "2026-11-30T15:07:51Z",
  "note": "Balanced curated accounts; leans describe the account, not each post. Midterms 2026 post-election window.",
  "leans": {
   "left": "Left / Democratic-leaning",
@@ -184,6 +184,143 @@
   }
  ],
  "posts": [
+  {
+   "handle": "CookPolitical",
+   "name": "Cook Political Report",
+   "text": "In a single night, Democrats completely decimated Republicans’ gains with Hispanic voters. \n\nhttps://t.co/nACGw2g4iF",
+   "url": "https://x.com/CookPolitical/status/2126678727262347566",
+   "likes": 139,
+   "reposts": 33,
+   "ts": "2026-11-28T14:04:55.000Z",
+   "race": "house-control",
+   "lean": "analyst",
+   "role": "Race ratings"
+  },
+  {
+   "handle": "SeanTrende",
+   "name": "Sean Trende",
+   "text": "Nixon wasn't going to be removed entirely because of high-minded concerns about the Constitution or whatever. It was because Republicans determined they were better off without him. Same calculus saved Clinton, and Trump in '18/'21. Same calculus will rule here. https://t.co/iM5s0dLjuY",
+   "url": "https://x.com/SeanTrende/status/2126741177345208647",
+   "likes": 418,
+   "reposts": 45,
+   "ts": "2026-11-28T18:13:04.000Z",
+   "lean": "analyst",
+   "role": "RealClearPolitics analyst"
+  },
+  {
+   "handle": "mehdirhasan",
+   "name": "Mehdi Hasan",
+   "text": "A September Emerson College poll found that Abdul El-Sayed had a higher favorability rating among Michigan voters than Gretchen Whitmer's job approval rating – 49% to 45%. https://t.co/8eI7LY40He",
+   "url": "https://x.com/mehdirhasan/status/2126605764722880874",
+   "likes": 2102,
+   "reposts": 185,
+   "ts": "2026-11-28T09:14:59.000Z",
+   "race": "MI-sen",
+   "lean": "left",
+   "role": "Zeteo"
+  },
+  {
+   "handle": "atrupar",
+   "name": "Aaron Rupar",
+   "text": "GOP Rep. Andy Harris: \"I'm not sure the president understands exactly what El-Sayed is calling for ... I don't think the president really understands\" https://t.co/ZYK0zgdgQk",
+   "url": "https://x.com/atrupar/status/2126700833425285248",
+   "likes": 1465,
+   "reposts": 199,
+   "ts": "2026-11-28T15:32:45.000Z",
+   "race": "MI-sen",
+   "lean": "left",
+   "role": "Public Notice"
+  },
+  {
+   "handle": "mattyglesias",
+   "name": "Matthew Yglesias",
+   "text": "The problem here for Democrats is that each time Republicans pass a big package of regressive tax cuts, Democrats vow to only partially repeal it so the revenue base keeps ratcheting down. https://t.co/tg8Pcqrqhq",
+   "url": "https://x.com/mattyglesias/status/2126491142091084117",
+   "likes": 1038,
+   "reposts": 88,
+   "ts": "2026-11-28T01:39:31.000Z",
+   "lean": "left",
+   "role": "Slow Boring, center-left"
+  },
+  {
+   "handle": "EWErickson",
+   "name": "Erick Erickson",
+   "text": "The President and Vice President using their political capital to put Jensen Huang back in charge of NVIDIA is a Christmas gift to the Democrats that will keep providing the Dems great joy over the next year. https://t.co/IbkJace8kz",
+   "url": "https://x.com/EWErickson/status/2126727277522375046",
+   "likes": 452,
+   "reposts": 47,
+   "ts": "2026-11-28T17:17:50.000Z",
+   "lean": "right",
+   "role": "Conservative commentator"
+  },
+  {
+   "handle": "ByronYork",
+   "name": "Byron York",
+   "text": "Trump began his second term in office with a far-reaching flex of executive authority, then passed an equally far-reaching spending and deregulation bill, and for a time seemed in total command of Washington. But now, with an unresolved mess in Iran, catastrophic midterm losses,",
+   "url": "https://x.com/ByronYork/status/2126721857097224680",
+   "likes": 155,
+   "reposts": 21,
+   "ts": "2026-11-28T16:56:17.000Z",
+   "lean": "right",
+   "role": "Washington Examiner"
+  },
+  {
+   "handle": "WSJopinion",
+   "name": "WSJ Opinion",
+   "text": "America is past peak Trump. Your move, GOP. Republicans can win back disaffected Trump voters if they put forward new faces and sensible policies, writes @KarlRove\nhttps://t.co/V20TvE5Thz",
+   "url": "https://x.com/WSJopinion/status/2126813424331985088",
+   "likes": 57,
+   "reposts": 8,
+   "ts": "2026-11-28T23:00:09.000Z",
+   "lean": "right",
+   "role": "Opinion"
+  },
+  {
+   "handle": "WSJopinion",
+   "name": "WSJ Opinion",
+   "text": "Putin extends his war to Europe—he’s not our “friend.” The incoming Congress should risk a veto and ramp up economic pressure against Moscow, writes @SethGJones\nhttps://t.co/6tQqtzQLGx",
+   "url": "https://x.com/WSJopinion/status/2126722849641574449",
+   "likes": 81,
+   "reposts": 21,
+   "ts": "2026-11-28T17:00:14.000Z",
+   "lean": "right",
+   "role": "Opinion"
+  },
+  {
+   "handle": "politico",
+   "name": "POLITICO",
+   "text": "Texas just went blue. Here's why business leaders aren’t panicking. https://t.co/x4HWhJLe0j",
+   "url": "https://x.com/politico/status/2126454799281344592",
+   "likes": 463,
+   "reposts": 58,
+   "ts": "2026-11-27T23:15:06.000Z",
+   "race": "TX-sen",
+   "lean": "center",
+   "role": "Politics news"
+  },
+  {
+   "handle": "axios",
+   "name": "Axios",
+   "text": "🌊WATCH: Maryland Gov. Wes Moore tells @mikeallen on THE AXIOS SHOW that Democrats’ blue wave means lawmakers need to get back to work.\n\n“This was not a pat on the back to national Democrats.” https://t.co/2xjF7pJr7g",
+   "url": "https://x.com/axios/status/2126707694543180115",
+   "likes": 485,
+   "reposts": 90,
+   "ts": "2026-11-28T16:00:01.000Z",
+   "race": "house-control",
+   "lean": "center",
+   "role": "News"
+  },
+  {
+   "handle": "politico",
+   "name": "POLITICO",
+   "text": "Republicans have tried not to break with Trump on trade. It's getting harder. https://t.co/jw3MsGaMOe",
+   "url": "https://x.com/politico/status/2126796663989682651",
+   "likes": 110,
+   "reposts": 28,
+   "ts": "2026-11-28T21:53:33.000Z",
+   "lean": "center",
+   "role": "Politics news"
+  },
   {
    "handle": "NateSilver538",
    "name": "Nate Silver",
@@ -455,18 +592,6 @@
    "role": "Cook Political Report"
   },
   {
-   "handle": "gelliottmorris",
-   "name": "G. Elliott Morris",
-   "text": "Even granting a baseball-level correlation, adding WAR to a basic House model made the forecasts worse in about 45% of races and avg change in error is within statistical noise. You cannot Moneyball elections when most candidates have <2 observations, and all rookies have 0!",
-   "url": "https://x.com/gelliottmorris/status/2125238072669253971",
-   "likes": 171,
-   "reposts": 22,
-   "ts": "2026-11-24T14:40:16Z",
-   "lean": "analyst",
-   "race": "house-control",
-   "role": "Strength In Numbers / FiftyPlusOne"
-  },
-  {
    "handle": "mehdirhasan",
    "name": "Mehdi Hasan",
    "text": "I simply cannot believe that the country and the world is facing another major crisis, with AI, one perhaps bigger than the pandemic, and yet again the US, the world’s ‘leader’, is led by Donald J. Trump.\n\nDifficult to overstate how bad this is for us and for the world.",
@@ -509,132 +634,6 @@
    "ts": "2026-11-25T11:27:36Z",
    "lean": "left",
    "role": "Slow Boring, center-left"
-  },
-  {
-   "handle": "EWErickson",
-   "name": "Erick Erickson",
-   "text": "The United States has gone from threatening investors trying to minimize their tax liability to giving a pass to a CEO who compromised national security.  I remember when Republicans lamented there being two systems of justice -- one for the elite and one for everyone else.",
-   "url": "https://x.com/EWErickson/status/2125241884172001678",
-   "likes": 422,
-   "reposts": 62,
-   "ts": "2026-11-24T14:55:24Z",
-   "lean": "right",
-   "role": "Conservative commentator"
-  },
-  {
-   "handle": "SeanTrende",
-   "name": "Sean Trende",
-   "text": "One thing 2000's-era Democrats were 100% correct about is that we should allow drug reimportation, in part to put pressure on wealthy countries’ favorable pricing deals. We shouldn’t help insulate those bargains while charging Americans substantially more for the same drugs.",
-   "url": "https://x.com/SeanTrende/status/2125235522851287176",
-   "likes": 176,
-   "reposts": 19,
-   "ts": "2026-11-24T14:30:08Z",
-   "lean": "analyst",
-   "role": "RealClearPolitics analyst"
-  },
-  {
-   "handle": "ByronYork",
-   "name": "Byron York",
-   "text": "Worth reading in WP: \"The next great American city that wasn’t; Portland, Oregon, is stuck in a death spiral that the city government has been unable to stop.\" Of course, the government helped it along. Now, much blame on outside agitators.",
-   "url": "https://x.com/ByronYork/status/2125228376067846430",
-   "likes": 661,
-   "reposts": 132,
-   "ts": "2026-11-24T14:01:44Z",
-   "lean": "right",
-   "role": "Washington Examiner"
-  },
-  {
-   "handle": "axios",
-   "name": "Axios",
-   "text": "U.S. economy grew at rapid 4.3% pace in third quarter",
-   "url": "https://x.com/axios/status/2125587836506091832",
-   "likes": 92,
-   "reposts": 30,
-   "ts": "2026-11-25T13:50:06Z",
-   "lean": "center",
-   "role": "News"
-  },
-  {
-   "handle": "axios",
-   "name": "Axios",
-   "text": "GOP firm's executive linked to effort to oust Republican senators",
-   "url": "https://x.com/axios/status/2125537488764576100",
-   "likes": 66,
-   "reposts": 21,
-   "ts": "2026-11-25T10:30:02Z",
-   "lean": "center",
-   "race": "senate-control",
-   "role": "News"
-  },
-  {
-   "handle": "politico",
-   "name": "POLITICO",
-   "text": "Inside the battle to lead the RNC after its midterm wipeout",
-   "url": "https://x.com/politico/status/2125541829269487687",
-   "likes": 27,
-   "reposts": 6,
-   "ts": "2026-11-25T10:47:17Z",
-   "lean": "center",
-   "role": "Politics news"
-  },
-  {
-   "handle": "politico",
-   "name": "POLITICO",
-   "text": "Bessent insulted Democrats. Now he needs to make a deal with them.",
-   "url": "https://x.com/politico/status/2125578345660252485",
-   "likes": 23,
-   "reposts": 3,
-   "ts": "2026-11-25T13:12:23Z",
-   "lean": "center",
-   "role": "Politics news"
-  },
-  {
-   "handle": "DecisionDeskHQ",
-   "name": "Decision Desk HQ",
-   "lean": "analyst",
-   "role": "Results & forecast",
-   "text": "In one of the more surprising results of election night, Democrats held the Governorship in Kansas.\n\nCompared to 2022, Republicans gained ground in most of the state's rural areas, but lost ground in Kansas City, Witchita, and several heavily Hispanic rural counties in the west. https://t.co/SLLF8rYxtC",
-   "url": "https://x.com/DecisionDeskHQ/status/2124898973181686172",
-   "likes": 445,
-   "reposts": 39,
-   "ts": "2026-11-23T16:12:48.000Z",
-   "race": "KS-gov"
-  },
-  {
-   "handle": "DecisionDeskHQ",
-   "name": "Decision Desk HQ",
-   "lean": "analyst",
-   "role": "Results & forecast",
-   "text": "In Pennsylvania's 10th House District, former Freedom Caucus chair Scott Perry (R) lost to Janelle Stelson (D).\n\nHe trails by over 10 percentage points in a rematch of 2024's election, which he won by just over a percentage point. https://t.co/SUsqUEnVyi",
-   "url": "https://x.com/DecisionDeskHQ/status/2124974984820858946",
-   "likes": 362,
-   "reposts": 44,
-   "ts": "2026-11-23T21:14:51.000Z",
-   "race": "house-control"
-  },
-  {
-   "handle": "CookPolitical",
-   "name": "Cook Political Report",
-   "lean": "analyst",
-   "role": "Race ratings",
-   "text": "So far, Democrats have flipped 47 seats, and Republicans have flipped 3. And 57 Democrats now sit in seats that Trump won in 2024. \n\nRead this update from @ercovey:\n\nhttps://t.co/NbtvoPG68E",
-   "url": "https://x.com/CookPolitical/status/2124950673133617413",
-   "likes": 196,
-   "reposts": 66,
-   "ts": "2026-11-23T19:38:14.000Z",
-   "race": "house-control"
-  },
-  {
-   "handle": "DecisionDeskHQ",
-   "name": "Decision Desk HQ",
-   "lean": "analyst",
-   "role": "Results & forecast",
-   "text": "Incumbent Republican Tom Kean Jr. lost re-election by one of the widest margins this cycle, with Democrat Rebecca Bennett leading by nearly a 17-point margin.\n\nThis district narrowly voted for Donald Trump in the 2024 presidential election. https://t.co/1HagvOg4oF",
-   "url": "https://x.com/DecisionDeskHQ/status/2124948761155649599",
-   "likes": 207,
-   "reposts": 28,
-   "ts": "2026-11-23T19:30:38.000Z",
-   "race": "house-control"
   }
  ]
 }
