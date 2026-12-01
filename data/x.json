@@ -2,152 +2,142 @@
  "stories": {
   "3256ddf5b9bc": [
    {
-    "handle": "StockRonin",
-    "name": "Stock Ronin",
-    "text": "Can Taiwan's economy keep riding Nvidia ($NVDA)'s AI wave?\n\nTech indexes in Japan, South Korea and Taiwan swung as Nvidia's share price surged near a trillion dollars before retreating. Nvidia builds almost none of its own chips, relying on TSMC ($TSM), and Taiwan's growth since https://t.co/9rlhFKkzxl",
-    "url": "https://x.com/StockRonin/status/2127097781672128689",
-    "likes": 111,
-    "reposts": 17,
-    "ts": "2026-11-29T17:50:05.000Z",
-    "note": "How Nvidia's swings are whipsawing Taiwan and Asian tech indexes, TSMC included"
+    "handle": "policytensor",
+    "name": "Policy Tensor",
+    "text": "I have argued that the chips controls are strategically unwise for the US for three reasons:\n\n1 — The world order we created in 1945 promised to all the states in the world that if they play by the rules that we wrote, they would be welcome in the world economy we supervise. https://t.co/VWuLaPQcPf",
+    "url": "https://x.com/policytensor/status/2127104208394744091",
+    "likes": 144,
+    "reposts": 20,
+    "ts": "2026-11-29T18:15:37.000Z",
+    "note": "Macro strategist arguing US chip controls are strategically unwise — the bear case on the new curbs"
    },
    {
     "handle": "donaldgorbachev",
     "name": "Donald J. Gorbachev",
-    "text": "\"Jensen has new chips coming out that I don't believe anybody else could even produce.\"\n\nYeah nobody can produce them, including Nvidia, because every single one of them is manufactured by Taiwan Semiconductor Manufacturing ($TSM).\n\nListen to what @MarioNawfal just stenographed https://t.co/3fJ04RRaP9 https://t.co/4gntfR640Q",
-    "url": "https://x.com/donaldgorbachev/status/2127186644042183122",
-    "likes": 18,
-    "reposts": 3,
-    "ts": "2026-11-29T23:43:11.000Z",
-    "note": "Reminder that Nvidia's new chips depend on TSMC's fabs, the crux of the TSM-NVDA link"
+    "text": "People in D.C. and on financial X still talk like a Blackwell rack is stamped out of pure Californian soil. Santa Clara does not own a single fab. Every leading-edge wafer is etched across the Strait at TSMC and assembled with Foxconn—on an island Beijing claims as a province and https://t.co/WBmiOEKJKH",
+    "url": "https://x.com/donaldgorbachev/status/2127564399330165127",
+    "likes": 60,
+    "reposts": 11,
+    "ts": "2026-12-01T00:44:15.000Z",
+    "note": "Reminder that Nvidia owns no fabs: every leading-edge chip runs through TSMC, so curbs hit the whole chain"
+   },
+   {
+    "handle": "thetect0nic",
+    "name": "The Tectonic",
+    "text": "Kevin Hassett told CNN that controls on advanced AI chips would \"absolutely\" be tightened if it is confirmed that top chips reached China, directly or through overseas data centers. A CSIS commentary published on November 24 suggests that even the tougher rules Washington issued https://t.co/tSyGlQoxGN https://t.co/B4kNW8lHF1",
+    "url": "https://x.com/thetect0nic/status/2127155403389813128",
+    "likes": 0,
+    "reposts": 0,
+    "ts": "2026-11-29T21:39:03.000Z",
+    "note": "Hassett says AI-chip controls would 'absolutely' tighten if top chips reached China — policy risk for TSM/NVDA"
    }
   ],
   "ab948b1ed8d6": [
    {
-    "handle": "Benzinga",
-    "name": "Benzinga",
-    "text": "Salesforce Earnings Preview: Can Agentforce Quiet the SaaSpocalypse Fears?\n\nhttps://t.co/odfQASavj5",
-    "url": "https://x.com/Benzinga/status/2127364517784883550",
-    "likes": 2,
+    "handle": "666LoneRanger",
+    "name": "Lone",
+    "text": "13.8%\nThat's the move options are pricing for Marvell's earnings Tue.\nSalesforce Wed: ±10.4%. Then jobs Fri, Fed Dec 9.\n\nFriday's bounce was the easy part. This week is the exam.",
+    "url": "https://x.com/666LoneRanger/status/2127621269176582356",
+    "likes": 1,
     "reposts": 0,
-    "ts": "2026-11-30T11:30:00.000Z",
-    "note": "CRM preview: Agentforce is the test for SaaSpocalypse fears ahead of Dec 2 earnings"
+    "ts": "2026-12-01T04:30:14.000Z",
+    "note": "Options price a ±10.4% Salesforce move on Wednesday's print and 13.8% for Marvell"
+   },
+   {
+    "handle": "quant_web",
+    "name": "负债人在路上",
+    "text": "Big week ahead: Marvell and Salesforce earnings, then Friday's jobs report sets the table for the Fed on Dec 9.\n\nMy rule for weeks like this: the first datapoint gets the headlines, the last one gets the positioning.\n\nEveryone will trade the earnings.",
+    "url": "https://x.com/quant_web/status/2127066703364514291",
+    "likes": 17,
+    "reposts": 16,
+    "ts": "2026-11-29T15:46:35.000Z",
+    "note": "Frames the week: Marvell, then Salesforce, then jobs data ahead of the Dec 9 Fed"
    }
   ],
   "7685c6eec30c": [
    {
-    "handle": "SFBusinessTimes",
-    "name": "San Francisco Business Times",
-    "text": "CrowdStrike is buying Zscaler for about $44 billion in stock in one of the biggest cybersecurity acquisitions of all time. The deal would be larger than Google's $32 billion Wiz acquisition and Cisco's $28 billion Splunk purchase. https://t.co/14nwWXoWX4",
-    "url": "https://x.com/SFBusinessTimes/status/2126345415817572638",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-11-27T16:00:27.000Z",
-    "note": "CrowdStrike–Zscaler at ~$44B in stock, bigger than Google–Wiz"
+    "handle": "TheDeFinvestor",
+    "name": "The DeFi Investor 🔎",
+    "text": "Base flipped Robinhood L2 in tokenized stock trading volume. \n\nAlthough Robinhood initially had a big lead, Base has been catching up fast.\n\nCoinbase has done a good job with its L2. https://t.co/iE8nqA1tlY",
+    "url": "https://x.com/TheDeFinvestor/status/2127379093352263745",
+    "likes": 109,
+    "reposts": 8,
+    "ts": "2026-11-30T12:27:55.000Z",
+    "note": "Tokenized-stock volume race between Base and Robinhood's L2 — context for today's HOOD/COIN pop"
    },
    {
-    "handle": "BlockClaimed",
-    "name": "BlockClaimed",
-    "text": "CrowdStrike took down an estimated $8.5 million Windows machines in July 2024. Now it is buying Zscaler for $43.9 billion.\n\nThe all-stock deal would be the biggest cybersecurity acquisition on record and should close in the second half of fiscal 2028. CEO George Kurtz calls it https://t.co/xKVIOVMUdV",
-    "url": "https://x.com/BlockClaimed/status/2126731721790161318",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-11-28T17:35:29.000Z",
-    "note": "Notes it's the biggest cybersecurity deal ever, two years after CrowdStrike's 2024 outage"
+    "handle": "defikadic",
+    "name": "DEFI Kadic",
+    "text": "Tokenized stocks race: Who is taking the lead?\n\nTokenized stocks are the fastest-growing part of the on-chain rRWA market, and each of these three networks is betting on a different way to reach users.\n\nOverall metrics:\n+ 5.04M tokenized-stock holders\n+ 6,943 tokenized stocks\n+ https://t.co/kRAZN22zwi",
+    "url": "https://x.com/defikadic/status/2127653431141966124",
+    "likes": 53,
+    "reposts": 5,
+    "ts": "2026-12-01T06:38:02.000Z",
+    "note": "Breakdown of who leads tokenized stocks, the fastest-growing on-chain asset class"
    }
   ],
   "8fafc06ac9b7": [
    {
-    "handle": "amitisinvesting",
-    "name": "amit",
-    "text": "Alright, after sitting with Leopold's letter for the past 24 hours, here are my thoughts...\n\nTo start off, it seems quite obvious that SALP believes they know more about AI than the rest of the market. In 2024, they predicted how aggressive the compute buildout would be, and I https://t.co/jSxCAfDwVA",
-    "url": "https://x.com/amitisinvesting/status/2126788365693382785",
-    "likes": 4720,
-    "reposts": 296,
-    "ts": "2026-11-28T21:20:34.000Z",
-    "note": "Widely shared read of the Situational Awareness letter that's shaping post-IPO AI sentiment"
-   },
-   {
-    "handle": "unusual_whales",
-    "name": "unusual_whales",
-    "text": "\"Unlike Jensen Huang, Dario Amodei reckons \"open-weight\" AI models are a menace. The Nvidia boss's shock returns means Anthropic might lose this fight,\" per Bloomberg",
-    "url": "https://x.com/unusual_whales/status/2126813638589878490",
-    "likes": 3474,
-    "reposts": 181,
-    "ts": "2026-11-28T23:01:00.000Z",
-    "note": "Bloomberg: Huang's return weakens Anthropic's push against open-weight models"
-   },
-   {
-    "handle": "tenet_research",
-    "name": "TENET RESEARCH",
-    "text": "🚨 BREAKING: Short interest in Anthropic $ANT climbs as its December 15 IPO lockup expiration approaches.\n\nAccording to S&P Global data, shares on loan have risen to approximately 55 MILLION, representing 0.42% of total shares outstanding. Borrow utilization stands at 15%, with borrowing costs remaining relatively low.\n\nKey Highlights:\n🔸 December 15: Up to 303 million insider-held shares become eligible for sale.\n🔸 333 million shares currently available to borrow.\n🔸 Potential Nasdaq-100 inclusion in December could trigger additional buying from index-tracking funds.\n\nThe approaching lockup expiration could increase selling pressure, while potential index inclusion may create offsetting demand.",
-    "url": "https://x.com/tenet_research/status/2126371431609147614",
-    "likes": 5,
+    "handle": "neilsethinew",
+    "name": "Neil Sethi",
+    "text": "Anthropic fell below its IPO price on Tuesday, the fourth trading day after its IPO.\n\nWSJ: \"Among the biggest companies (those with a $75 billion-plus market cap on their first trading day), Anthropic wins silver in the race back down to IPO levels: Facebook hit the dubious milestone on only its second day.\"\n\nNot included in the chart: Airbnb, the only other company in that size bracket, which listed in 2020 and has never dropped below its IPO price.",
+    "url": "https://x.com/neilsethinew/status/2127115382641004586",
+    "likes": 11,
     "reposts": 1,
-    "ts": "2026-11-27T17:43:50.000Z",
-    "note": "Short interest building into the Dec 15 lockup, when up to 303M insider shares unlock"
+    "ts": "2026-11-29T19:00:01.000Z",
+    "note": "WSJ: Anthropic dipped below its IPO price on day four — rare for a $75B+ debut"
    },
    {
-    "handle": "177pc",
-    "name": "Pratyush Choudhury (PC)",
-    "text": ".@GavinSBaker's right that Neon cuts against many of the more extreme assumptions in the SALP letter\n\nGemini 4 Neon is at 62 on the artificial analysis index vs 65 for Claude Fable 5.2, at about a quarter of the cost/task ($6.44 vs $26.54). that's a real cost edge\n\nA few things I'd add:\n\n(1) the edge sits on the fleet Google already owns. Alphabet spent $51.4B on capex in Q3 against $42.3B of operating cash flow (FCF- $ 9.1 B), raised $12.4B selling shares, & started using 3P compute at the end of the quarter, w/ cloud margin headwinds flagged. @spacexai/@elonmusk is renting it ~110k GPUs for $920M/month. salp (leopold's fund) estimates that rent at ~$5.50/kwh, the same as Anthropic's repriced SpaceX deal. So on new capacity, Google looks to be paying about what Anthropic pays\n\nAnthropic is in a similar spot. Its S-1 says $5.0B of Q3 compute came from short-term commitments that cost significantly more than its multi-year compute. The multi-year deals only cover part of the demand\n\n(2) price hasn't shown up as lost revenue yet. Fable 5.2 is the priciest of the three top models per task & scores highest, & Anthropic's run-rate is ~$81B vs ~$50B reported for OpenAI (Anthropic counts sales through cloud partners & OpenAI doesn't, so read it as directional)\n\n3/The integration gap is also closing from the other side. Anthropic trains & serves on four chip families, w/ at least $121.3B of Google TPU hosting & ~$161.2B of Broadcom TPU leases\n\nhttps://t.co/6VJ64DVG2C",
-    "url": "https://x.com/177pc/status/2126736702836486639",
-    "likes": 31,
-    "reposts": 4,
-    "ts": "2026-11-28T17:55:17.000Z",
-    "note": "Gavin Baker's point that Gemini 4 Neon undercuts the bearish SALP view on Anthropic's lead"
+    "handle": "MSBIntel",
+    "name": "MSB Intel",
+    "text": "Tokenized Anthropic shares have traded more than $143.43M on Raydium since its record $81.3B IPO on November 19.\n\nIn those 10 days, that is more than 2.6 times what Tesla's tokens drew there in the past 30 days.\n\nBackpack, Ondo, xStocks and Securitize all launched Anthropic tokens on Solana on IPO day.\n\n@Raydium",
+    "url": "https://x.com/MSBIntel/status/2127077629262025099",
+    "likes": 13,
+    "reposts": 0,
+    "ts": "2026-11-29T16:30:00.000Z",
+    "note": "Tokenized Anthropic shares traded $143M on Raydium in 10 days since the $81.3B IPO"
    },
    {
-    "handle": "OwenGregorian",
-    "name": "Owen Gregorian",
-    "text": "Anthropic Founders Are Cashing Out While the Stock Tanks | Victor Tangermann, Futurism\n\nEven before its hotly-anticipated IPO last week, it seems that Anthropic’s founders saw the writing on the wall.\n\nAs public support for AI and data centers went up in smoke over the midterms, https://t.co/qQXGqVMrRE",
-    "url": "https://x.com/OwenGregorian/status/2126665958332739873",
-    "likes": 14,
-    "reposts": 2,
-    "ts": "2026-11-28T13:14:10.000Z",
-    "note": "Futurism: founders selling while ANT trades down, a lockup and sentiment overhang"
+    "handle": "Ethan__Trader",
+    "name": "Ethan Caldwell",
+    "text": "Leopold Aschenbrenner just released his 167-page investor letter.\n\nHere's what he's betting on for AI's next leg—and what he's betting against:\n\n$ANT (Anthropic)\n\nAnthropic is the fund's largest position. It started as a private stake and went public with Anthropic's November IPO.\n\nThe letter is highly bullish at the IPO price and projects combined AI lab revenue to exceed $1 trillion annualized by the end of 2027.\n\nDon't forget to save this so you can look back on it later…\n\nIf you're not following us with notifications on, you might miss our next alerts!",
+    "url": "https://x.com/Ethan__Trader/status/2127093899680444863",
+    "likes": 6,
+    "reposts": 1,
+    "ts": "2026-11-29T17:34:39.000Z",
+    "note": "Summary of Leopold Aschenbrenner's investor letter and his ANT positioning"
    }
   ],
   "438fb86eaa81": [
    {
-    "handle": "rohanpaul_ai",
-    "name": "Rohan Paul",
-    "text": "WSJ just reported SpaceX and Tesla are nearing an all-stock merger that would be the largest corporate deal ever.\n\nElon Musk wants the $1.8 trillion rocket maker and the $1.6 trillion carmaker to share work on AI models, chip design and data centers.\n\nBecause he runs both and https://t.co/ThQKHVMizd",
-    "url": "https://x.com/rohanpaul_ai/status/2127159169690239318",
-    "likes": 245,
-    "reposts": 23,
-    "ts": "2026-11-29T21:54:01.000Z",
-    "note": "WSJ: SpaceX and Tesla near an all-stock merger, which would be the largest deal ever"
+    "handle": "zerohedge",
+    "name": "zerohedge",
+    "text": "*SPACEX AND TESLA CLOSE IN ON MERGER: WSJ\n\n*SPACEX, TESLA WORKING OUT THE EXCHANGE RATIO: WSJ\n\n*SPACEX AND TESLA COULD COME TO AGREEMENT BEFORE YR END: WSJ",
+    "url": "https://x.com/zerohedge/status/2127188807254761886",
+    "likes": 7694,
+    "reposts": 469,
+    "ts": "2026-11-29T23:51:47.000Z",
+    "note": "WSJ: SpaceX and Tesla close in on a merger, working out the exchange ratio, possible deal by year-end"
    },
    {
-    "handle": "nymbusjp",
-    "name": "Genma_Jp",
-    "text": "This is only $430 per share for Tesla. This may sound like very little, and the market would probably think that the merger will fail because the premium is too low.\n\nBut guess what? It doesn't matter. What matters is the premium at the moment of the vote, which will take place later in 2027.\n\nSo the following scenario is possible, even likely:\n\n- SpaceX announces a relatively low exchange ratio, 3.3x, for example.\n- The market thinks the premium is too low and thinks the merger will fail.\n- The stocks start to decouple. $TSLA may tank and $SPCX rises a bit.\n- Next year, $SPCX posts banger earnings, its share price appreciates, easily up to $170 or even $200.\n- Now, a 3.3x ratio looks more like $600.\n- There, it depends on how Tesla is trading at this moment. If Cybercab starts to scale aggressively, we may be around $500, and the premium still sits at a modest 20%. The market may still think that the merger will fail.\n- But if Tesla trades around $450, we are looking at a 33% premium, and the market will believe that the merger will succeed, pushing $TSLA higher.\n\nSo the funny conclusion: even with a modestly low exchange ratio, if $TSLA trades low, it will trade higher because the market will price in a successful merger, and if $TSLA trades high, then it trades high anyway on its own.\n\nIf you assume that $SPCX will outperform next year, there's only upside for $TSLA!",
-    "url": "https://x.com/nymbusjp/status/2126969537576812976",
-    "likes": 342,
-    "reposts": 13,
-    "ts": "2026-11-29T09:20:29.000Z",
-    "note": "Retail-viral take on the exchange-ratio math and why the premium at the 2027 vote matters"
+    "handle": "gurgavin",
+    "name": "GURGAVIN",
+    "text": "*SPACEX AND TESLA CLOSE IN ON MERGER TO CONSOLIDATE MUSK’S EMPIRE PER WSJ\n\n94% CHANCE TESLA AND SPACEX MERGE BEFORE NEXT YEAR ENDS ON KALSHI\n\n$TSLA $SPCX https://t.co/LeJIs6kyXU",
+    "url": "https://x.com/gurgavin/status/2127179534479118656",
+    "likes": 732,
+    "reposts": 40,
+    "ts": "2026-11-29T23:14:56.000Z",
+    "note": "Same WSJ scoop plus Kalshi pricing a 94% chance of a merger before next year ends"
    },
    {
-    "handle": "Venu_7_",
-    "name": "Venu",
-    "text": "SpaceX $SPCX and Tesla $TSLA merger: How this deal could actually happen.\n\nElon controls roughly 85% of SpaceX’s voting power, but he needs the support of other Tesla shareholders to get this merger approved.\n\nThe real question is: How much of a premium will it take to convince",
-    "url": "https://x.com/Venu_7_/status/2127199977491566593",
-    "likes": 159,
-    "reposts": 14,
-    "ts": "2026-11-30T00:36:10.000Z",
-    "note": "Walk-through of the governance path: Musk's SpaceX control vs Tesla holder approval"
-   },
-   {
-    "handle": "TeslaZoa",
-    "name": "TeslaZoa",
-    "text": "Merger talks between Tesla and SpaceX are progressing.\n\nAccording to The Wall Street Journal (WSJ), the two companies are negotiating the share exchange ratio, aiming to reach a merger agreement before the end of the year.\n\nThe key question is how many SpaceX shares Tesla https://t.co/8En7d2CT1t",
-    "url": "https://x.com/TeslaZoa/status/2127291501537591794",
-    "likes": 46,
-    "reposts": 8,
-    "ts": "2026-11-30T06:39:51.000Z",
-    "note": "Talks are now at the exchange-ratio stage, per WSJ"
+    "handle": "Vol888",
+    "name": "Vol888",
+    "text": "$TSLA Tesla and SpaceX have named five directors to guide the special committees handling their merger talks. Three are from Tesla, two from SpaceX.\n\nFull daily technical analysis for subscribers",
+    "url": "https://x.com/Vol888/status/2127126058101019060",
+    "likes": 27,
+    "reposts": 0,
+    "ts": "2026-11-29T19:42:26.000Z",
+    "note": "Five directors named to the special committees running the merger talks — a sign of a real process"
    }
   ],
   "3bc26736f8e5": [
@@ -196,34 +186,34 @@
   ],
   "21d16dd6fc39": [
    {
-    "handle": "StockMKTNewz",
-    "name": "Evan",
-    "text": "THE STOCK MARKET IS ABOUT TO BE OPEN FOR ALMOST 24 HOURS A DAY\n\nNYSE Arca's 23-hour trading schedule is set to launch NEXT WEEK on Sunday, December 6th\n\nThis is what the schedule is going to look like: (All times in ET)\n\nOvernight: 9:00PM to 4:00AM\nEarly: 4:00AM to 9:30AM\nCore: https://t.co/OQvTbkAZKM",
-    "url": "https://x.com/StockMKTNewz/status/2126776794598494655",
-    "likes": 895,
-    "reposts": 131,
-    "ts": "2026-11-28T20:34:36.000Z",
-    "note": "NYSE Arca's 23-hour trading launches Dec 6, a market-structure change"
+    "handle": "eWhispers",
+    "name": "Earnings Whispers",
+    "text": "The most anticipated earnings releases for the week of November 30, 2026, are @MarvellTech  $MRVL , @okta  $OKTA , @credosemi  $CRDO , @Snowflake  $SNOW, @MongoDB  $MDB, @Macys  $M, @salesforce  $CRM, @Docusign  $DOCU, @rubrikInc  $RBRK, and @DollarGeneral  $DG.  \n\nhttps://t.co/g9yePkXBvQ  \n\n#mostanticipated #earningscalendar #earningswhispers #marvell #snowflake #mongodb #credo #salesforce #earningswhisper",
+    "url": "https://x.com/eWhispers/status/2127225389806215397",
+    "likes": 66,
+    "reposts": 12,
+    "ts": "2026-11-30T02:17:09.000Z",
+    "note": "Earnings Whispers' most-anticipated list for the week: MRVL, OKTA, CRDO, SNOW, MDB, CRM"
    },
    {
-    "handle": "Khalifa1",
-    "name": "𝐊𝐡𝐚𝐥𝐢𝐟𝐚⚜️🌴",
-    "text": "🚨 A pivotal week for AI and technology investors.\n\n📅 Key catalysts to watch:\n\n🔹 Dec 1: Jensen Huang’s closed-door congressional briefing over alleged espionage concerns.\n🔹 Dec 1: Marvell earnings — expected revenue growth of 52% YoY to $3.15B.\n🔹 Dec 2: Salesforce and Snowflake earnings, testing enterprise AI demand.\n🔹 Dec 3: Jensen Huang’s public Senate hearing.\n\n🤖 Nvidia GTC and Amazon AWS re:Invent will also spotlight AI infrastructure, custom chips, robotics and agentic AI.\n\nSource: Stocktwits\n\nBottom line: Corporate earnings, AI spending and geopolitical scrutiny could collectively determine the direction of technology stocks this week. Expect volatility.\n\n$NVDA $MRVL $CRM",
-    "url": "https://x.com/Khalifa1/status/2127310206287962460",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-11-30T07:54:11.000Z",
-    "note": "Week's catalyst list: Huang's congressional briefing plus a heavy AI and software earnings slate"
+    "handle": "quant_web",
+    "name": "负债人在路上",
+    "text": "Big week ahead: Marvell and Salesforce earnings, then Friday's jobs report sets the table for the Fed on Dec 9.\n\nMy rule for weeks like this: the first datapoint gets the headlines, the last one gets the positioning.\n\nEveryone will trade the earnings.",
+    "url": "https://x.com/quant_web/status/2127066703364514291",
+    "likes": 17,
+    "reposts": 16,
+    "ts": "2026-11-29T15:46:35.000Z",
+    "note": "How to trade a week stacked with AI earnings and the jobs report before the Fed"
    },
    {
-    "handle": "TheFrankzy",
-    "name": "frankzy",
-    "text": "🚂💨 FRANKZY'S EARNINGS EXPRESS: THE AI MONEY TEST! \n\n1/6 ALL ABOARD!\n\nA big week for AI infrastructure, cybersecurity and enterprise software!\n\nTuesday, Dec. 1:\n🔌 $MRVL – Marvell\n⚡ $CRDO – Credo\n🔐 $CRWD – CrowdStrike\n☁️ $MDB – MongoDB\n\nWednesday, Dec. 2:\n❄️ $SNOW – Snowflake\n🤖 $CRM – Salesforce\n\nLet's see what matters!\n\n---\n\n2/6 ⚡ THE OPTICAL SUPERCYCLE\n\n$MRVL & $CRDO report Tuesday after market close.\n\nWatch:\n\n🔹 Marvell: AI data-center revenue, custom silicon, optical connectivity and margins.\n\n🔹 Credo: Active Electrical Cables, high-speed connectivity, growth and customer concentration.\n\nMore AI servers need more connections.\n\nBut strong demand must translate into profitable growth.\n\n---\n\n3/6 🔐 CYBERSECURITY & CLOUD DATA\n\n$CRWD:\nWatch recurring revenue, customer growth, profitability and free cash flow.\n\n$MDB:\nWatch Atlas cloud growth, customer consumption and guidance.\n\nBoth help answer an important question:\n\nAre businesses continuing to invest in the software and security systems behind the AI boom?\n\n---\n\n4/6 🤖 ENTERPRISE AI\n\nWednesday brings:\n\n$SNOW – Product revenue growth, customer consumption, retention and AI adoption.\n\n$CRM – Agentforce monetization, subscription growth, margins and guidance.\n\nThe big question:\n\nAre businesses turning AI experiments into recurring revenue and measurable returns?\n\n---\n\n5/6 THE INVESTOR TAKEAWAY\n\nThis week's earnings cover several layers of AI:\n\n🖥️ Computing infrastructure\n🔌 Connectivity\n🔐 Cybersecurity\n☁️ Data platforms\n🤖 Enterprise AI\n\nThe common question?\n\nIs AI demand converting into sustainable profits and cash flow?\n\nWhich earnings report are you most excited about?\n\n---\n\n6/6 SOURCES & FURTHER READING\n\nOfficial earnings announcements and calendars:\n\nMarvell:\nhttps://t.co/dCrfy53vUP\n\nCredo:\nhttps://t.co/OOkOCqVyb8\n\nCrowdStrike:\nhttps://t.co/YS3bg1jzjc\n\nMongoDB:\nhttps://t.co/ajFBYKrGyH\n\nSnowflake:\nhttps://t.co/Iu3rhauda5\n\nSalesforce:\nhttps://t.co/MNs5pDUoWP",
-    "url": "https://x.com/TheFrankzy/status/2127414095515177213",
-    "likes": 4,
+    "handle": "RonBohning",
+    "name": "Ron Bohning",
+    "text": "$MNQ Week Ahead (Nov 30–Dec 4)\n\nHigh-impact week: labor data + AI earnings with Fed in blackout ahead of Dec 8-9 (hike heavily priced).\n\nMon: Chicago PMI, Dallas Fed, Nvidia GTC starts, Cyber Monday\nTue: ISM Mfg + JOLTS | Earnings: Marvell, MongoDB, Okta\nWed: ADP | Earnings: Salesforce, Snowflake\nThu: Claims, ISM Services | Possible Huang hearing\nFri: **November NFP** (~+90k consensus) + UMich\n\nSoft jobs → supports Nasdaq. Strong jobs/hot wages → pressure via yields. AI earnings & NVDA headlines add vol.\n\n#MNQ #Nasdaq #NFP #AI",
+    "url": "https://x.com/RonBohning/status/2127073895765119008",
+    "likes": 5,
     "reposts": 0,
-    "ts": "2026-11-30T14:47:00.000Z",
-    "note": "Earnings calendar: MRVL Tue, CRM Wed, plus cyber and software names"
+    "ts": "2026-11-29T16:15:10.000Z",
+    "note": "Day-by-day macro + earnings calendar with the Fed in blackout"
    }
   ],
   "2b5c91a227e0": [
@@ -237,140 +227,96 @@
     "ts": "2026-11-28T22:05:53.000Z",
     "note": "Google's 1,152-TPU shared memory pool as a challenge to Nvidia's architecture"
    }
+  ],
+  "347eaab9bb10": [
+   {
+    "handle": "CNBC",
+    "name": "CNBC",
+    "text": "Nvidia develops GPU system for space that will launch next year with SpaceX https://t.co/KceNXQ7xg1",
+    "url": "https://x.com/CNBC/status/2127706644377145641",
+    "likes": 683,
+    "reposts": 87,
+    "ts": "2026-12-01T10:09:29.000Z",
+    "note": "CNBC: Nvidia's space GPU system launches with SpaceX next year"
+   }
   ]
  },
  "tickers": {
-  "SOXX": [
-   {
-    "handle": "Namzes_G",
-    "name": "Namzes Cycles",
-    "text": "$SOX $SMH Update. I said late May that we are likely in the final leg of DotCom style blow off top and look for market structure to confirm the top. From there we got additional 20% upside over 1 month, then semis topped on June 22.\n-The overlay suggests a counter rally is ahead https://t.co/qzycL4cDGq https://t.co/aADTkOYJYT",
-    "url": "https://x.com/Namzes_G/status/2126106054123536414",
-    "likes": 183,
-    "reposts": 5,
-    "ts": "2026-11-27T00:09:19.000Z",
-    "note": "Widely shared chart read: semis in a dot-com-style blow-off top, watch market structure"
-   },
-   {
-    "handle": "ArthurXBT1",
-    "name": "ARTUR NEWS",
-    "text": "🚨 ASIA TECH REBOUND: Asian equities added ~$549B in value as chipmakers and policy support sparked a sharp bounce after this week's AI sell-off.\n\n• South Korea (+4.34%, ₩171T added) and Japan (+2.11%, ¥25.9T added) led on chip and memory buying (Kioxia, Tokyo Electron, https://t.co/RiG1gJ8uY2",
-    "url": "https://x.com/ArthurXBT1/status/2126226658873028918",
-    "likes": 3,
-    "reposts": 2,
-    "ts": "2026-11-27T08:08:33.000Z",
-    "note": "Asia tech rebound: ~$549B added as chipmakers bounced after the AI sell-off"
-   }
-  ],
   "MRVL": [
    {
-    "handle": "Schulz_Research",
-    "name": "Schulz Duggan",
-    "text": "$MRVL $LITE $AAOI $COHR \n\nMarvell narrowed Q3 revenue to $3.09B-$3.21B four weeks ago, yet shares sit 44% below pre-Lumentum levels at ~19x FY28E. Tuesday's ±16.7% move hinges on the $3.75B Q4 gate, margin floor, and 33% dilution overhang. https://t.co/5S6Smhlrws",
-    "url": "https://x.com/Schulz_Research/status/2126757373670994199",
-    "likes": 11,
-    "reposts": 1,
-    "ts": "2026-11-28T19:17:25.000Z",
-    "note": "Options imply a ±16.7% move Tuesday; the Q4 gate is $3.75B"
+    "handle": "sertoken888",
+    "name": "SHHS Crypto | Onchain & Alpha",
+    "text": "Marvell $MRVL already narrowed its Q3 revenue outlook to $3.15B ±2%, or roughly $3.09B–$3.21B 👀\n\nAt the Dec 1 earnings call (21:30 UTC+0), watch the next quarter’s revenue and gross-margin guidance together\n\nIf the sales outlook rises while the margin outlook falls, each sales dollar is expected to leave less gross profit. Those two numbers tell you more together\n\n#Earnings #Semiconductors",
+    "url": "https://x.com/sertoken888/status/2127152913940410695",
+    "likes": 0,
+    "reposts": 0,
+    "ts": "2026-11-29T21:29:09.000Z",
+    "note": "Marvell already narrowed Q3 revenue to ~$3.15B ±2%; the guide is what matters tonight"
    },
    {
-    "handle": "moomoo",
-    "name": "moomoo",
-    "text": "【Moo News】\n$MRVL reports tomorrow, but Wall Street is already looking beyond Q3.\n\nWith preliminary revenue largely in line with expectations, attention is shifting to Marvell's next phase of AI-driven growth.\n\nThree key areas to watch:\n• Q4 guidance: Wall Street expects $3.73B in revenue, up 68% YoY.\n• AI infrastructure: Can demand for optical interconnects and switching sustain its momentum?\n• FY28 outlook: Marvell is targeting $20B in annual revenue, with consensus estimates already approaching that figure.\n\nFrom custom silicon to optical connectivity, Marvell's earnings could offer a broader read on AI infrastructure demand.\n\nFollow the earnings preview on Moomoo:\nhttps://t.co/dIE9VVzr82\nInvesting is risky. Content provided by Moomoo Technologies Inc.",
-    "url": "https://x.com/moomoo/status/2127417620269859231",
+    "handle": "666LoneRanger",
+    "name": "Lone",
+    "text": "13.8%\nThat's the move options are pricing for Marvell's earnings Tue.\nSalesforce Wed: ±10.4%. Then jobs Fri, Fed Dec 9.\n\nFriday's bounce was the easy part. This week is the exam.",
+    "url": "https://x.com/666LoneRanger/status/2127621269176582356",
     "likes": 1,
     "reposts": 0,
-    "ts": "2026-11-30T15:01:00.000Z",
-    "note": "Prelims were in line, so the focus shifts to the custom-silicon outlook"
-   },
-   {
-    "handle": "WEEX_Official",
-    "name": "WEEX",
-    "text": "Is demand for Marvell’s custom AI chips accelerating? Q3 sales will tell part of the story. Margins and the Q4 outlook may tell us more.\n\n$MRVL reports after the market closes on Dec 1. The earnings call starts at 05:30 (UTC+8) on Dec 2. \nRead the preview: https://t.co/uKKBB0KVUK\n\n🥚 Following earnings through MRVL/USDT perpetuals on WEEX TradFi? Register for Daily Lucky Eggs S3 and complete eligible trading volume tasks to open eggs. Prizes include a position airdrop of up to 20,000 USDT. \n\nJoin:https://t.co/n1Q8wCS4b0\nRewards do not offset or protect against trading losses.\n#WEEX #WEEXTradFi #MRVL #Marvell #Stocks",
-    "url": "https://x.com/WEEX_Official/status/2127333333126496561",
-    "likes": 18,
-    "reposts": 0,
-    "ts": "2026-11-30T09:26:05.000Z",
-    "note": "What to watch: custom AI chip demand, margins and the Q4 guide"
-   }
-  ],
-  "LITE": [
-   {
-    "handle": "KCapitalx",
-    "name": "Killua Capital",
-    "text": "Eoptolink, InnoLight and Yuanjie all closed up ~20% in China. Furukawa gained 9.8% in Japan. In US premarket, $COHR was up 10.3% and $LITE 10.2%.\n\nBeijing helped trigger the rally by pledging more support for the stock market through state-backed funds. \n\nFor optics investors, https://t.co/5JUqyAURE5",
-    "url": "https://x.com/KCapitalx/status/2126261794926625114",
-    "likes": 10,
-    "reposts": 1,
-    "ts": "2026-11-27T10:28:10.000Z",
-    "note": "Optical names ripped in China (Eoptolink, InnoLight +~20%); COHR and LITE +10% premarket"
-   },
-   {
-    "handle": "Morpheu5Watcher",
-    "name": "Morpheu5 Stock Watcher",
-    "text": "LUMENTUM TRADES 19% BELOW MARVELL $MRVL OFFER:\n\nMarvell Technology (MRVL) at $130.93, -$0.64 / -0.49% on Wednesday.\n\nMarvell, a designer of AI and networking chips, reports its October quarter on December 1 after the close, and it has already told investors roughly what sales https://t.co/S1WwgywS2I",
-    "url": "https://x.com/Morpheu5Watcher/status/2126181589994627204",
-    "likes": 0,
-    "reposts": 1,
-    "ts": "2026-11-27T05:09:28.000Z",
-    "note": "Deal spread: Lumentum trades ~19% below Marvell's offer"
-   }
-  ],
-  "COHR": [
-   {
-    "handle": "KCapitalx",
-    "name": "Killua Capital",
-    "text": "Eoptolink, InnoLight and Yuanjie all closed up ~20% in China. Furukawa gained 9.8% in Japan. In US premarket, $COHR was up 10.3% and $LITE 10.2%.\n\nBeijing helped trigger the rally by pledging more support for the stock market through state-backed funds. \n\nFor optics investors, https://t.co/5JUqyAURE5",
-    "url": "https://x.com/KCapitalx/status/2126261794926625114",
-    "likes": 10,
-    "reposts": 1,
-    "ts": "2026-11-27T10:28:10.000Z",
-    "note": "China optical rally spilled into US premarket: COHR +10%"
+    "ts": "2026-12-01T04:30:14.000Z",
+    "note": "Options imply a ~13.8% move on tonight's print"
    }
   ],
   "NVDA": [
    {
-    "handle": "EconomicTimes",
-    "name": "Economic Times",
-    "text": "Chips, China, espionage: Nvidia CEO Jensen Huang to face scrutiny from US Congress\nhttps://t.co/VnbWoxlgsP",
-    "url": "https://x.com/EconomicTimes/status/2126894596131377634",
+    "handle": "ABC",
+    "name": "ABC News",
+    "text": "The Republican chair emeritus of the House Foreign Affairs Committee said Sunday he believes Jensen Huang's alleged actions pose a \"national security risk\" and that President Trump's intervention to get Huang reinstated as CEO at Nvidia was inappropriate. https://t.co/c70rjBo2B5",
+    "url": "https://x.com/ABC/status/2127094329315369337",
+    "likes": 1211,
+    "reposts": 358,
+    "ts": "2026-11-29T17:36:22.000Z",
+    "note": "Former House Foreign Affairs chair calls Huang's alleged actions a national security risk — bipartisan pressure"
+   },
+   {
+    "handle": "NBCNews",
+    "name": "NBC News",
+    "text": "Hours after Nvidia reinstated Jensen Huang as its CEO, the Trump administration blacklisted the Singaporean company that nearly brought him down. https://t.co/3yszmDobR8",
+    "url": "https://x.com/NBCNews/status/2127145629235245349",
+    "likes": 207,
+    "reposts": 68,
+    "ts": "2026-11-29T21:00:13.000Z",
+    "note": "Hours after Huang's reinstatement, the administration blacklisted the Singapore firm at the center of the scandal"
+   },
+   {
+    "handle": "CBSNews",
+    "name": "CBS News",
+    "text": "“It’s like taking Babe Ruth off the Yankees,” President Trump said when asked about Jensen Huang, who was reinstated as Nvidia’s CEO following his resignation earlier this month. Huang is still scheduled to testify before lawmakers this week about his reinstatement, congressional committees confirmed.\n\n“We want Babe Ruth on our side,” Trump said.",
+    "url": "https://x.com/CBSNews/status/2127165687340704052",
+    "likes": 151,
+    "reposts": 42,
+    "ts": "2026-11-29T22:19:55.000Z",
+    "note": "Trump backs Huang: 'like taking Babe Ruth off the Yankees'"
+   },
+   {
+    "handle": "Osint613",
+    "name": "Open Source Intel",
+    "text": "NVIDIA is overhauling its export control and national security compliance one day before Jensen Huang testifies before Congress.\n\nOverseas \"neocloud\" providers must adopt Fleet Intelligence, NVIDIA's tracking system that already monitors over 100,000 data center GPUs. A Chief",
+    "url": "https://x.com/Osint613/status/2127465210180968715",
+    "likes": 292,
+    "reposts": 26,
+    "ts": "2026-11-30T18:10:07.000Z",
+    "note": "Nvidia overhauls export-control compliance a day before Huang's closed-door House session"
+   },
+   {
+    "handle": "josenajarro",
+    "name": "Jose Najarro Stocks",
+    "text": "Cerebras $CBRS just went from Nvidia rival to Nvidia partner, and the stock ripped on it.\n\nIn a joint release at GTC in Washington on Tuesday morning, Cerebras and Nvidia announced a multiyear collaboration on disaggregated inference. Nvidia GB300 NVL72 racks handle prompt processing (prefill), Cerebras CS-3 wafer scale systems handle token generation (decode), and Nvidia's Dynamo software coordinates both. The 2027 roadmap moves to Vera Rubin NVL72 plus Cerebras CS-4 and CS-5, and the two are exploring NVLink Fusion and Nvidia's MGX rack design. It goes live in Cerebras Cloud this year, and deployments in customer data centers have already begun.\n\nWhy the split matters: decode has to read the model from memory for every single token, so it lives or dies on memory bandwidth, and Cerebras keeps that memory as SRAM on one giant wafer. GPUs are better at chewing through long prompts. Cerebras said in November that its production disaggregated setup, then pairing CS-3s with AMD GPUs, delivered 5x the throughput per megawatt of CS-3 alone with no loss in token speed. When power is the bottleneck, tokens per megawatt is the number that matters.\n\nCerebras CTO Sean Lie: \"Reasoning models generate more tokens, and agents carry more context from one step to the next.\"\n\nThe surprise is that Nvidia already sells its own Groq 3 LPX systems built for inference, and still chose to plug Cerebras into its stack. \n\nShares were up about 17% premarket, per MarketWatch, after falling 68% this year through Monday's close.\n\nCaveat: no financial terms, volumes or customer names were disclosed, and NVLink Fusion is still at the exploring stage.\n\n$NVDA $AMD $MU $AVGO $TSM",
+    "url": "https://x.com/josenajarro/status/2127754274314637492",
     "likes": 5,
-    "reposts": 1,
-    "ts": "2026-11-29T04:22:42.000Z",
-    "note": "Huang faces Congress this week on chips, China and espionage after his reinstatement"
-   },
-   {
-    "handle": "unusual_whales",
-    "name": "unusual_whales",
-    "text": "Big Tech’s AI commitments are far bigger than their balance sheets show, the Fed warns.\n\nAmazon, Alphabet, Broadcom, Meta, Microsoft, Nvidia and Oracle have more than $1 trillion in leases that haven’t started yet, plus more than $2 trillion in guarantees and other commitments,",
-    "url": "https://x.com/unusual_whales/status/2126753240159244660",
-    "likes": 1926,
-    "reposts": 279,
-    "ts": "2026-11-28T19:01:00.000Z",
-    "note": "Fed: Big Tech (NVDA incl.) has $1T+ of unstarted leases and $2T+ of commitments off the balance sheet"
-   },
-   {
-    "handle": "Beth_Kindig",
-    "name": "Beth Kindig",
-    "text": "Google has found what may be $NVDA's Achilles Heel, and it can be described in four words: large, shared coherent memory.\n\n$GOOG is using fast interconnects to give 1,152 TPUs access to a single memory pool. $AMD is leaning into the constraint, with 432GB of HBM sitting next to",
-    "url": "https://x.com/Beth_Kindig/status/2126799768630198420",
-    "likes": 559,
-    "reposts": 32,
-    "ts": "2026-11-28T22:05:53.000Z",
-    "note": "Credible semis analyst flags Google's shared-memory TPU design as a risk to Nvidia"
+    "reposts": 0,
+    "ts": "2026-12-01T13:18:45.000Z",
+    "note": "Cerebras goes from Nvidia rival to partner in a joint GTC DC release"
    }
   ],
   "MU": [
-   {
-    "handle": "AIStockSavvy",
-    "name": "Hardik Shah",
-    "text": "Situational Awareness Q3 Letter: Why Memory Is \"the Nvidia of the RL Era\"\n\nLeopold Aschenbrenner's fund on $SKHY, $SNDK, $MU , Kioxia &amp; the memory trade 👇\n\n1️⃣ The core thesis\n\n• AI is shifting to reinforcement learning (RL) + long-running agents\n\n• These workloads are limited https://t.co/RpNFef1QQQ",
-    "url": "https://x.com/AIStockSavvy/status/2126553783551369572",
-    "likes": 196,
-    "reposts": 26,
-    "ts": "2026-11-28T05:48:26.000Z",
-    "note": "Memory-as-RL-bottleneck thesis from Situational Awareness"
-   },
    {
     "handle": "damnang2",
     "name": "Damnang",
@@ -394,24 +340,24 @@
   ],
   "CRM": [
    {
-    "handle": "Benzinga",
-    "name": "Benzinga",
-    "text": "Salesforce Earnings Preview: Can Agentforce Quiet the SaaSpocalypse Fears?\n\nhttps://t.co/odfQASavj5",
-    "url": "https://x.com/Benzinga/status/2127364517784883550",
-    "likes": 2,
+    "handle": "666LoneRanger",
+    "name": "Lone",
+    "text": "13.8%\nThat's the move options are pricing for Marvell's earnings Tue.\nSalesforce Wed: ±10.4%. Then jobs Fri, Fed Dec 9.\n\nFriday's bounce was the easy part. This week is the exam.",
+    "url": "https://x.com/666LoneRanger/status/2127621269176582356",
+    "likes": 1,
     "reposts": 0,
-    "ts": "2026-11-30T11:30:00.000Z",
-    "note": "Agentforce adoption is the swing factor into Dec 2 earnings"
+    "ts": "2026-12-01T04:30:14.000Z",
+    "note": "Options price a ±10.4% Salesforce move on Wednesday's report"
    },
    {
-    "handle": "StockFiVIP",
-    "name": "StockFi",
-    "text": "☁️ Salesforce ($CRM) reports Q3 FY2027 on Dec. 2 after the close.\n\n🎙️ The earnings webcast starts at 5 PM ET.\n\n🤖 Watch for updates on Agentforce adoption.\n\nListen for any change to full-year guidance.\n\nWhat would signal stronger demand?\n\n#StockFi #Salesforce #Earnings",
-    "url": "https://x.com/StockFiVIP/status/2127294053611905339",
-    "likes": 0,
+    "handle": "cgtnamerica",
+    "name": "CGTN America",
+    "text": "$15.1 billion in Cyber Monday spending? That's the forecast. This week also brings Salesforce earnings and the U.S. jobs report — two key tests for the AI trade and the economy. #bizshow #CyberMonday #AI https://t.co/IODFiCsC6D",
+    "url": "https://x.com/cgtnamerica/status/2127560812034420906",
+    "likes": 1,
     "reposts": 0,
-    "ts": "2026-11-30T06:50:00.000Z",
-    "note": "Earnings timing (Dec 2 after close) and what to listen for"
+    "ts": "2026-12-01T00:30:00.000Z",
+    "note": "Salesforce earnings framed as a key test for the AI trade this week"
    }
   ],
   "WDAY": [
@@ -438,70 +384,46 @@
   ],
   "SPCX": [
    {
-    "handle": "rohanpaul_ai",
-    "name": "Rohan Paul",
-    "text": "WSJ just reported SpaceX and Tesla are nearing an all-stock merger that would be the largest corporate deal ever.\n\nElon Musk wants the $1.8 trillion rocket maker and the $1.6 trillion carmaker to share work on AI models, chip design and data centers.\n\nBecause he runs both and https://t.co/ThQKHVMizd",
-    "url": "https://x.com/rohanpaul_ai/status/2127159169690239318",
-    "likes": 245,
-    "reposts": 23,
-    "ts": "2026-11-29T21:54:01.000Z",
-    "note": "WSJ: SpaceX–Tesla all-stock merger nearing"
+    "handle": "zerohedge",
+    "name": "zerohedge",
+    "text": "*SPACEX AND TESLA CLOSE IN ON MERGER: WSJ\n\n*SPACEX, TESLA WORKING OUT THE EXCHANGE RATIO: WSJ\n\n*SPACEX AND TESLA COULD COME TO AGREEMENT BEFORE YR END: WSJ",
+    "url": "https://x.com/zerohedge/status/2127188807254761886",
+    "likes": 7694,
+    "reposts": 469,
+    "ts": "2026-11-29T23:51:47.000Z",
+    "note": "WSJ: SpaceX–Tesla merger talks advancing, exchange ratio being worked out"
    },
    {
-    "handle": "Beth_Kindig",
-    "name": "Beth Kindig",
-    "text": "The FCC is authorizing SpaceX $SPCX to deploy up to 1 million satellites for orbital data centers, with deployment beginning no later than November 2033.\n\n$NVDA $GOOG",
-    "url": "https://x.com/Beth_Kindig/status/2126768077547479288",
-    "likes": 214,
-    "reposts": 14,
-    "ts": "2026-11-28T19:59:57.000Z",
-    "note": "FCC authorizes up to 1M SpaceX satellites for orbital data centers"
+    "handle": "gurgavin",
+    "name": "GURGAVIN",
+    "text": "*SPACEX AND TESLA CLOSE IN ON MERGER TO CONSOLIDATE MUSK’S EMPIRE PER WSJ\n\n94% CHANCE TESLA AND SPACEX MERGE BEFORE NEXT YEAR ENDS ON KALSHI\n\n$TSLA $SPCX https://t.co/LeJIs6kyXU",
+    "url": "https://x.com/gurgavin/status/2127179534479118656",
+    "likes": 732,
+    "reposts": 40,
+    "ts": "2026-11-29T23:14:56.000Z",
+    "note": "Kalshi prices a 94% chance the merger happens before next year ends"
    }
   ],
   "TSLA": [
    {
-    "handle": "TeslaZoa",
-    "name": "TeslaZoa",
-    "text": "CLSA, a leading Asian global investment bank, has raised its Tesla price target by 30%, from $400 to $520.\n\n• Price target: $400 → $520\n• Rating: Hold → Outperform\n• Views a Tesla-SpaceX merger as nearly inevitable\n• Expects a 35% merger premium for Tesla shareholders\n• https://t.co/cyAb5d6DUS",
-    "url": "https://x.com/TeslaZoa/status/2127362941276344641",
-    "likes": 12,
-    "reposts": 0,
-    "ts": "2026-11-30T11:23:44.000Z",
-    "note": "CLSA upgrades TSLA to Outperform, PT $400 to $520"
+    "handle": "zerohedge",
+    "name": "zerohedge",
+    "text": "*SPACEX AND TESLA CLOSE IN ON MERGER: WSJ\n\n*SPACEX, TESLA WORKING OUT THE EXCHANGE RATIO: WSJ\n\n*SPACEX AND TESLA COULD COME TO AGREEMENT BEFORE YR END: WSJ",
+    "url": "https://x.com/zerohedge/status/2127188807254761886",
+    "likes": 7694,
+    "reposts": 469,
+    "ts": "2026-11-29T23:51:47.000Z",
+    "note": "WSJ: SpaceX–Tesla merger could be agreed before year-end"
    },
    {
-    "handle": "Venu_7_",
-    "name": "Venu",
-    "text": "SpaceX $SPCX and Tesla $TSLA merger: How this deal could actually happen.\n\nElon controls roughly 85% of SpaceX’s voting power, but he needs the support of other Tesla shareholders to get this merger approved.\n\nThe real question is: How much of a premium will it take to convince",
-    "url": "https://x.com/Venu_7_/status/2127199977491566593",
-    "likes": 159,
-    "reposts": 14,
-    "ts": "2026-11-30T00:36:10.000Z",
-    "note": "How a SpaceX merger vote could play out for Tesla holders"
-   }
-  ],
-  "CRWD": [
-   {
-    "handle": "SFBusinessTimes",
-    "name": "San Francisco Business Times",
-    "text": "CrowdStrike is buying Zscaler for about $44 billion in stock in one of the biggest cybersecurity acquisitions of all time. The deal would be larger than Google's $32 billion Wiz acquisition and Cisco's $28 billion Splunk purchase. https://t.co/14nwWXoWX4",
-    "url": "https://x.com/SFBusinessTimes/status/2126345415817572638",
-    "likes": 1,
+    "handle": "Vol888",
+    "name": "Vol888",
+    "text": "$TSLA Tesla and SpaceX have named five directors to guide the special committees handling their merger talks. Three are from Tesla, two from SpaceX.\n\nFull daily technical analysis for subscribers",
+    "url": "https://x.com/Vol888/status/2127126058101019060",
+    "likes": 27,
     "reposts": 0,
-    "ts": "2026-11-27T16:00:27.000Z",
-    "note": "~$44B all-stock Zscaler deal, CrowdStrike's biggest ever"
-   }
-  ],
-  "ZS": [
-   {
-    "handle": "SFBusinessTimes",
-    "name": "San Francisco Business Times",
-    "text": "CrowdStrike is buying Zscaler for about $44 billion in stock in one of the biggest cybersecurity acquisitions of all time. The deal would be larger than Google's $32 billion Wiz acquisition and Cisco's $28 billion Splunk purchase. https://t.co/14nwWXoWX4",
-    "url": "https://x.com/SFBusinessTimes/status/2126345415817572638",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-11-27T16:00:27.000Z",
-    "note": "Being acquired by CrowdStrike for ~$44B in stock"
+    "ts": "2026-11-29T19:42:26.000Z",
+    "note": "Special committees named for the merger — 3 Tesla, 2 SpaceX directors"
    }
   ],
   "GOOGL": [
@@ -514,6 +436,74 @@
     "reposts": 32,
     "ts": "2026-11-28T22:05:53.000Z",
     "note": "TPU shared-memory pools seen as Google's edge against Nvidia"
+   }
+  ],
+  "MDB": [
+   {
+    "handle": "TheValueist",
+    "name": "TheValueist",
+    "text": "https://t.co/pyQWVI7Gq8\n\nEARNINGS TODAY, TUESDAY, DECEMBER 1, 2026\n\n5 companies report today.\n\nAFTER THE CLOSE\n• CRDO (Credo Technology Group Holding Ltd)\n• MDB (MongoDB, Inc.)\n• MRVL (Marvell Technology, Inc.)\n• NTAP (NetApp, Inc.)\n• OKTA (Okta) https://t.co/vPgtVd57Mb",
+    "url": "https://x.com/TheValueist/status/2127727418081226842",
+    "likes": 5,
+    "reposts": 1,
+    "ts": "2026-12-01T11:32:02.000Z",
+    "note": "Today's after-the-close reporters: Credo, MongoDB and more"
+   },
+   {
+    "handle": "eWhispers",
+    "name": "Earnings Whispers",
+    "text": "The most anticipated earnings releases for the week of November 30, 2026, are @MarvellTech  $MRVL , @okta  $OKTA , @credosemi  $CRDO , @Snowflake  $SNOW, @MongoDB  $MDB, @Macys  $M, @salesforce  $CRM, @Docusign  $DOCU, @rubrikInc  $RBRK, and @DollarGeneral  $DG.  \n\nhttps://t.co/g9yePkXBvQ  \n\n#mostanticipated #earningscalendar #earningswhispers #marvell #snowflake #mongodb #credo #salesforce #earningswhisper",
+    "url": "https://x.com/eWhispers/status/2127225389806215397",
+    "likes": 66,
+    "reposts": 12,
+    "ts": "2026-11-30T02:17:09.000Z",
+    "note": "MongoDB on the week's most-anticipated earnings list"
+   }
+  ],
+  "SNOW": [
+   {
+    "handle": "eWhispers",
+    "name": "Earnings Whispers",
+    "text": "The most anticipated earnings releases for the week of November 30, 2026, are @MarvellTech  $MRVL , @okta  $OKTA , @credosemi  $CRDO , @Snowflake  $SNOW, @MongoDB  $MDB, @Macys  $M, @salesforce  $CRM, @Docusign  $DOCU, @rubrikInc  $RBRK, and @DollarGeneral  $DG.  \n\nhttps://t.co/g9yePkXBvQ  \n\n#mostanticipated #earningscalendar #earningswhispers #marvell #snowflake #mongodb #credo #salesforce #earningswhisper",
+    "url": "https://x.com/eWhispers/status/2127225389806215397",
+    "likes": 66,
+    "reposts": 12,
+    "ts": "2026-11-30T02:17:09.000Z",
+    "note": "Snowflake among the week's most-anticipated reports"
+   },
+   {
+    "handle": "itsAceOfTrades",
+    "name": "AceofTrades",
+    "text": "Top Earnings This Week 🟢\n\nMarvell $MRVL Tue after close\nSalesforce $CRM Wed after close\nSnowflake $SNOW Wed after close\n\nAlso: MongoDB, Okta (Tue) · Kroger, Dollar General, Ulta (Thu) 👀",
+    "url": "https://x.com/itsAceOfTrades/status/2127423211159924813",
+    "likes": 4,
+    "reposts": 1,
+    "ts": "2026-11-30T15:23:13.000Z",
+    "note": "Snowflake reports Wednesday after the close, same night as Salesforce"
+   }
+  ],
+  "HOOD": [
+   {
+    "handle": "TheDeFinvestor",
+    "name": "The DeFi Investor 🔎",
+    "text": "Base flipped Robinhood L2 in tokenized stock trading volume. \n\nAlthough Robinhood initially had a big lead, Base has been catching up fast.\n\nCoinbase has done a good job with its L2. https://t.co/iE8nqA1tlY",
+    "url": "https://x.com/TheDeFinvestor/status/2127379093352263745",
+    "likes": 109,
+    "reposts": 8,
+    "ts": "2026-11-30T12:27:55.000Z",
+    "note": "Base overtook Robinhood's L2 in tokenized-stock volume"
+   }
+  ],
+  "COIN": [
+   {
+    "handle": "TheDeFinvestor",
+    "name": "The DeFi Investor 🔎",
+    "text": "Base flipped Robinhood L2 in tokenized stock trading volume. \n\nAlthough Robinhood initially had a big lead, Base has been catching up fast.\n\nCoinbase has done a good job with its L2. https://t.co/iE8nqA1tlY",
+    "url": "https://x.com/TheDeFinvestor/status/2127379093352263745",
+    "likes": 109,
+    "reposts": 8,
+    "ts": "2026-11-30T12:27:55.000Z",
+    "note": "Coinbase's Base chain flipped Robinhood in tokenized-stock trading volume"
    }
   ]
  },
