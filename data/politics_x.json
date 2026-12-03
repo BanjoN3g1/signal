@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:00:38Z",
+ "updated": "2026-12-03T15:08:10Z",
  "note": "Balanced curated accounts; leans describe the account, not each post. Midterms 2026 post-election window.",
  "leans": {
   "left": "Left / Democratic-leaning",
@@ -184,6 +184,164 @@
   }
  ],
  "posts": [
+  {
+   "handle": "Redistrict",
+   "name": "Dave Wasserman",
+   "text": "New @CookPolitical: with more than 119.3 million votes counted, Dems' lead in the national House vote is up to 14.2 points. https://t.co/wFFnXPyHfl https://t.co/boW40kruyf",
+   "url": "https://x.com/Redistrict/status/2128172801190412384",
+   "likes": 1791,
+   "reposts": 285,
+   "ts": "2026-12-02T17:01:49.000Z",
+   "note": "Cook's Wasserman: Dems' national House vote lead grows to 14.2 pts with 119.3M votes counted.",
+   "lean": "analyst",
+   "race": "house-control",
+   "role": "Cook Political Report"
+  },
+  {
+   "handle": "Redistrict",
+   "name": "Dave Wasserman",
+   "text": "New: at certification, New York City reports 119,605 additional votes, including 96,132 for Dem House candidates and 21,043 for GOP House candidates. This pushes Dems' lead in the national House vote up to 14.2 points.",
+   "url": "https://x.com/Redistrict/status/2128170736242319733",
+   "likes": 1122,
+   "reposts": 94,
+   "ts": "2026-12-02T16:53:37.000Z",
+   "note": "NYC certification adds ~120K votes, mostly Dem, which widens the national House margin.",
+   "lean": "analyst",
+   "race": "house-control",
+   "role": "Cook Political Report"
+  },
+  {
+   "handle": "atrupar",
+   "name": "Aaron Rupar",
+   "text": "Tom Cotton: \"We definitely have a problem with national security, and we have had for some time ... there's grave bipartisan concern about exactly who knew what and when in Nvidia, and how these chips got in the hands of Chinese front companies.\" https://t.co/dhxZHJ6Z7j",
+   "url": "https://x.com/atrupar/status/2128484424861749749",
+   "likes": 317,
+   "reposts": 87,
+   "ts": "2026-12-03T13:40:06.000Z",
+   "note": "Cotton (R) on the Nvidia chip-diversion probe at the Huang hearing.",
+   "lean": "left",
+   "role": "Public Notice"
+  },
+  {
+   "handle": "atrupar",
+   "name": "Aaron Rupar",
+   "text": "SORKIN: If the administration also knew the chips were going to places they shouldn't be going -- if you're doing it with the tacit approval of the administration, how does that change the legal dynamic?\n\nELIZABETH WARREN: I'm sorry -- is the question is it okay to sell out US national security so long as someone in the administration is also okay with that? There are laws",
+   "url": "https://x.com/atrupar/status/2128490042070868241",
+   "likes": 710,
+   "reposts": 164,
+   "ts": "2026-12-03T14:02:26.000Z",
+   "note": "Sorkin presses on whether the administration tacitly allowed chips to reach China.",
+   "lean": "left",
+   "role": "Public Notice"
+  },
+  {
+   "handle": "atrupar",
+   "name": "Aaron Rupar",
+   "text": "Trump: \"The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a 'Bad Ass,' but actually, for the position of Secretary of War, that is exactly what I want. Pete is smart (A great student at Princeton & Harvard!), tough, and truly loves the USA. We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly. I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING! President DJT\"",
+   "url": "https://x.com/atrupar/status/2128479565370552791",
+   "likes": 347,
+   "reposts": 66,
+   "ts": "2026-12-03T13:20:48.000Z",
+   "note": "Trump denies a WaPo report that he's looking to replace Hegseth.",
+   "lean": "left",
+   "role": "Public Notice"
+  },
+  {
+   "handle": "EWErickson",
+   "name": "Erick Erickson",
+   "text": "We're starting to see congressional Republicans break with the White House over foreign policy and Howard Lutnick is going to become the fall guy.  https://t.co/pd2eA37L8Z",
+   "url": "https://x.com/EWErickson/status/2128218897765777570",
+   "likes": 81,
+   "reposts": 5,
+   "ts": "2026-12-02T20:05:00.000Z",
+   "note": "Erickson: congressional Republicans are breaking with the White House on foreign policy, with Lutnick as the fall guy.",
+   "lean": "right",
+   "role": "Conservative commentator"
+  },
+  {
+   "handle": "EWErickson",
+   "name": "Erick Erickson",
+   "text": "Prime Minister of Spain's party loses a major election and he is not only out of a job, but he resigns his Parliament seat.  Meanwhile, in the US, the GOP gets wiped out and the RNC Chairman doubles down on keeping his job. https://t.co/CAVV9Ftbn7",
+   "url": "https://x.com/EWErickson/status/2127539051725267027",
+   "likes": 171,
+   "reposts": 23,
+   "ts": "2026-11-30T23:03:32.000Z",
+   "note": "Erickson on the GOP midterm wipeout and the RNC chair keeping his job.",
+   "lean": "right",
+   "role": "Conservative commentator"
+  },
+  {
+   "handle": "EWErickson",
+   "name": "Erick Erickson",
+   "text": "Reality is I encounter far more people in the real world who prefer Rubio to Vance, even among diehard Trump supporters, but I think either would struggle in 2028 to put distance between themselves and Trump short of a public break. https://t.co/Nsf5Dc6Enj",
+   "url": "https://x.com/EWErickson/status/2127820090368536663",
+   "likes": 255,
+   "reposts": 23,
+   "ts": "2026-12-01T17:40:17.000Z",
+   "note": "Erickson on early 2028 positioning: Rubio vs. Vance.",
+   "lean": "right",
+   "role": "Conservative commentator"
+  },
+  {
+   "handle": "MZHemingway",
+   "name": "Mollie Hemingway",
+   "text": "Kind of insane that at a time when awareness of how rampant fraud is has increased dramatically that Democrats are pushing another massive program that will be prone to even more fraud. https://t.co/1jHSV7hNC1",
+   "url": "https://x.com/MZHemingway/status/2128503224911253815",
+   "likes": 86,
+   "reposts": 21,
+   "ts": "2026-12-03T14:54:49.000Z",
+   "note": "Hemingway criticizes a new Democratic spending push as prone to fraud.",
+   "lean": "right",
+   "role": "The Federalist"
+  },
+  {
+   "handle": "politico",
+   "name": "POLITICO",
+   "text": "Sen. Katie Britt said China has been “undermining us at every turn.”\n\nAhead of Jensen Huang’s highly-anticipated hearing, the member of the Senate Banking Committee said she’ll be asking “the questions that we need to keep [Americans] safe.”\n\n🔗 https://t.co/OG6nxEoTF9 https://t.co/waB6d8QLw1",
+   "url": "https://x.com/politico/status/2128444143336563027",
+   "likes": 14,
+   "reposts": 5,
+   "ts": "2026-12-03T11:00:03.000Z",
+   "note": "Sen. Britt previews hard China questions for Huang at Senate Banking.",
+   "lean": "center",
+   "role": "Politics news"
+  },
+  {
+   "handle": "PunchbowlNews",
+   "name": "Punchbowl News",
+   "text": "IN PUNCHBOWL NEWS AM ☀️\n\nNvidia CEO Jensen Huang will publicly face a Senate Banking Committee today full of senators out for blood over his extramarital affair with an alleged Chinese spy.\n\n@Dareasmunhoz, @BenBrodyDC &amp; @bresreports with more: https://t.co/DbWTuhbJ1a https://t.co/fN0nGRPDWT",
+   "url": "https://x.com/PunchbowlNews/status/2128459238389207167",
+   "likes": 12,
+   "reposts": 6,
+   "ts": "2026-12-03T12:00:01.000Z",
+   "note": "Punchbowl's morning brief on why senators are gunning for Huang today.",
+   "lean": "center",
+   "role": "Congress"
+  },
+  {
+   "handle": "politico",
+   "name": "POLITICO",
+   "text": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows https://t.co/vxc9fISxCf",
+   "url": "https://x.com/politico/status/2128487796771819799",
+   "likes": 13,
+   "reposts": 6,
+   "ts": "2026-12-03T13:53:30.000Z",
+   "note": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows.",
+   "lean": "center",
+   "role": "Politics news"
+  },
+  {
+   "handle": "PunchbowlNews",
+   "name": "Punchbowl News",
+   "text": "INVESTIGATION NATION:\n\nReps. Jamie Raskin (D-Md.) and Pramila Jayapal (D-Wash.) are launching their first immigration-related oversight probes ahead of the new Congress.\n\nMore from @maxpcohen: https://t.co/szqE4xwjJI https://t.co/uUBUTbLRN6",
+   "url": "https://x.com/PunchbowlNews/status/2128474333316280396",
+   "likes": 13,
+   "reposts": 4,
+   "ts": "2026-12-03T13:00:00.000Z",
+   "note": "House Dems Raskin and Jayapal open immigration oversight probes ahead of the new Congress.",
+   "lean": "center",
+   "role": "Congress"
+  },
   {
    "handle": "DecisionDeskHQ",
    "name": "Decision Desk HQ",
@@ -386,72 +544,6 @@
    "reposts": 117,
    "ts": "2026-12-01T13:25:01.000Z",
    "role": "Public Notice"
-  },
-  {
-   "handle": "atrupar",
-   "name": "Aaron Rupar",
-   "lean": "left",
-   "text": "Stephen Miller on the next two years: \"I think it's gonna be the two greatest years we're ever had in this country.\" https://t.co/9DeLF07lnn",
-   "url": "https://x.com/atrupar/status/2127592845582168454",
-   "likes": 520,
-   "reposts": 70,
-   "ts": "2026-12-01T02:37:17.000Z",
-   "role": "Public Notice"
-  },
-  {
-   "handle": "guypbenson",
-   "name": "Guy Benson",
-   "lean": "right",
-   "text": "Correct. Their abject recklessness and governing failures will become all of our problems if Dems win the trifecta &amp; the (unadvertised to voters) bailouts follow. https://t.co/pguOtnMXAP",
-   "url": "https://x.com/guypbenson/status/2127588307643367744",
-   "likes": 412,
-   "reposts": 69,
-   "ts": "2026-12-01T02:19:15.000Z",
-   "role": "Fox News"
-  },
-  {
-   "handle": "ByronYork",
-   "name": "Byron York",
-   "lean": "right",
-   "text": "Can't allow House Democrats the chance to support a commonsense bill, as 14 Senate Democrats did. https://t.co/pLQxAduSUF",
-   "url": "https://x.com/ByronYork/status/2127577416575107373",
-   "likes": 170,
-   "reposts": 17,
-   "ts": "2026-12-01T01:35:59.000Z",
-   "role": "Washington Examiner"
-  },
-  {
-   "handle": "politico",
-   "name": "POLITICO",
-   "lean": "center",
-   "text": "Democrats will cast their ballots in a closed-door election for Senate leader this morning. \n\nSen. Chuck Schumer says he has enough votes to fend off challenger Chris Van Hollen. But is Van Hollen playing a longer game with his sights set on 2028?\n\n🎧 Playbook Pod: https://t.co/9in4dDFe6o",
-   "url": "https://x.com/politico/status/2127754811332329713",
-   "likes": 17,
-   "reposts": 8,
-   "ts": "2026-12-01T13:20:53.000Z",
-   "role": "Politics news"
-  },
-  {
-   "handle": "politico",
-   "name": "POLITICO",
-   "lean": "center",
-   "text": "“The level of dependency of Nvidia is very very high.”\n\nOur @alexanderburns talked to French President Emmanuel Macron, who said that he sees concern around the future of Nvidia as all the more reason to diversify — and in particular to rely more on European companies.\n\nMacron’s https://t.co/DSKK89Tsi7",
-   "url": "https://x.com/politico/status/2127757110511616266",
-   "likes": 11,
-   "reposts": 6,
-   "ts": "2026-12-01T13:30:01.000Z",
-   "role": "Politics news"
-  },
-  {
-   "handle": "axios",
-   "name": "Axios",
-   "lean": "center",
-   "text": "JUST IN: Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot https://t.co/tzJey0toxR",
-   "url": "https://x.com/axios/status/2127765059984339213",
-   "likes": 44,
-   "reposts": 9,
-   "ts": "2026-12-01T14:01:36.000Z",
-   "role": "News"
   }
  ]
 }
