@@ -1,196 +1,208 @@
 {
- "updated": "2026-12-09T15:04:47.094Z",
+ "updated": "2026-12-10T15:04:16.424Z",
  "stories": {
-  "24f000885a3f": [
+  "081a772df600": [
    {
-    "handle": "barronsonline",
-    "name": "Barron's",
-    "text": "Gamestop, Adobe, Planet Labs, and Campbell’s will also report earnings. Economic data releases this week will also include the consumer price index and a survey of small businesses. https://t.co/nPKuNaD4Hu",
-    "url": "https://x.com/barronsonline/status/2129652890004238813",
-    "likes": 41,
-    "reposts": 4,
-    "ts": "2026-12-06T19:03:10.000Z",
-    "note": "Barron's: Adobe reports this week alongside GME and COST"
+    "handle": "wallstengine",
+    "name": "Wall St Engine",
+    "text": "BROADCOM $AVGO CEO HOCK TAN SAYS ABOUT 40 AI DATA CENTER SITES ARE SLATED FOR 2028, BUT BROADCOM ONLY ASSUMES ABOUT 60% OF THEM GET DEPLOYED THAT YEAR IN ITS FORECAST",
+    "url": "https://x.com/wallstengine/status/2130794962098999495",
+    "likes": 320,
+    "reposts": 17,
+    "ts": "2026-12-09T22:41:21.000Z",
+    "note": "Hock Tan's 2028 data-center site math: Broadcom haircuts its own AI forecast to ~60% deployment"
    },
    {
-    "handle": "timoassi",
-    "name": "Timothy 🟢 | Panic Drop",
-    "text": "Mohnish Pabrai: \"Heads, I win. Tails, I don't lose much.\"\n\n7 businesses with wide moats at low multiples 🧵\n\n1/7 Adobe\nMoat score 7/10, net cash $0.9B\nJust 8.1x forward earnings! https://t.co/4l6oeiCByC",
-    "url": "https://x.com/timoassi/status/2129659677860327569",
-    "likes": 82,
-    "reposts": 11,
-    "ts": "2026-12-06T19:30:09.000Z",
-    "note": "Value angle: ADBE at ~8x forward earnings on a wide-moat screen"
+    "handle": "Mariusz_Invest",
+    "name": "Mariusz | Investing in the UK 🇬🇧",
+    "text": "I said watch the guide. Here it is.\n\n$AVGO Q1 AI revenue guide: $26.0B.\nThe bar was about $24.2B.\n\nTotal revenue guide: ~$38.7B vs $37.21B expected. Up 100% YoY.\n\nThe $115B fiscal 2027 AI target just got easier, not harder.\n\nI hold $AVGO. https://t.co/AMOUf2pEsP",
+    "url": "https://x.com/Mariusz_Invest/status/2130774570806440063",
+    "likes": 20,
+    "reposts": 2,
+    "ts": "2026-12-09T21:20:20.000Z",
+    "note": "Q1 AI revenue guide $26.0B vs ~$24.2B bar; total ~$38.7B vs $37.2B consensus"
    },
    {
-    "handle": "EmmanuelInvest",
-    "name": "Emmanuel | Big Tech, AI & Semis Investor",
-    "text": "BROADCOM, ADOBE AND SYNOPSYS REPORT THIS WEEK. THREE VERY DIFFERENT BUSINESSES, BUT ALL THREE COULD TELL US SOMETHING IMPORTANT ABOUT THE ECONOMICS OF AI.\nHere are the most notable earnings I'm watching this week:\n▸ Monday: $TOL $MOMO\n▸ Tuesday: $GME $SAIL $AZO $AVAV $LULU",
-    "url": "https://x.com/EmmanuelInvest/status/2129643404493488169",
-    "likes": 2,
+    "handle": "SuperEx",
+    "name": "SuperEx",
+    "text": "$AVGO Broadcom Q4 FY2026 earnings are out!\n\n・Revenue: $35.4B, +97% YoY, a new record\n・AI semiconductor revenue: $22.3B, +245% YoY\n・Adj. EPS: $3.91, +101% YoY\n・Q1 revenue guidance: $38.7B, ~+100% YoY\n・FY27 AI revenue outlook raised to $125B\n\nIt beat on revenue, earnings and https://t.co/gUrfmqa11z",
+    "url": "https://x.com/SuperEx/status/2131032317867241745",
+    "likes": 3,
     "reposts": 0,
-    "ts": "2026-12-06T18:25:29.000Z",
-    "note": "What to watch in ADBE's print for AI monetization"
-   }
-  ],
-  "3ea5d48aa7a9": [
-   {
-    "handle": "stockmindsweb",
-    "name": "Stockmindsweb",
-    "text": "The S&amp;P 500 $SPY is down 1.02% and the Nasdaq 100 $QQQ is down 1.49% as AI spending concerns weigh on megacap tech ahead of the Fed meeting, which is expected to deliver a rate hike. https://t.co/vo7ESFouiZ",
-    "url": "https://x.com/stockmindsweb/status/2130082267011928283",
-    "likes": 23,
-    "reposts": 1,
-    "ts": "2026-12-07T23:29:22.000Z",
-    "note": "Tape check: megacap tech led Monday's drop on AI-spend worries into the Fed."
+    "ts": "2026-12-10T14:24:31.000Z",
+    "note": "Quick tally of the print: AI semis revenue $22.3B, +245% YoY"
    },
    {
-    "handle": "dividendbuff",
-    "name": "Dividend Buff",
-    "text": "Tech is getting hit again today 📉\n\nS&amp;P 500 down 1.04% and the Nasdaq off 1.6% with $NVDA down 6%.\n\nMeanwhile staples, REITs and energy are basically flat.\n\nFed decides Wednesday and a rate hike looks likely, with the 10-year already above 5%. Big one to watch.",
-    "url": "https://x.com/dividendbuff/status/2129989641637879974",
-    "likes": 7,
+    "handle": "JungleReportFi",
+    "name": "Banana Republic",
+    "text": "$AVGO keeps beating its own AI guide. How much it beats by is now the only story.\n\n→ FQ1: $8.4B vs $8.2B guided  \n→ FQ2: $10.8B vs $10.7B  \n→ FQ3: $16.7B vs $16.0B (+4.4%)  \n→ FQ4 guide: $21.7B. A repeat of that 4.4% beat ≈ $22.65B\n\nBearish sentiment on Earnings Whispers",
+    "url": "https://x.com/JungleReportFi/status/2130240464460673143",
+    "likes": 15,
     "reposts": 0,
-    "ts": "2026-12-07T17:21:18.000Z",
-    "note": "Shows the rotation: NVDA -6% while staples, REITs and energy sat flat."
-   },
-   {
-    "handle": "TslaGroupie",
-    "name": "TslaGroupie",
-    "text": "🚨Stock market today: Dow, S&amp;P 500, Nasdaq open higher as chip stocks recover, Fed meeting looms!\n\nUS stocks opened higher on Tuesday, led by tech and chip stocks, as investors look ahead to Wednesday's Federal Reserve interest rate decision.\nThe Dow Jones Industrial Average",
-    "url": "https://x.com/TslaGroupie/status/2130311062637428996",
-    "likes": 16,
-    "reposts": 1,
-    "ts": "2026-12-08T14:38:31.000Z",
-    "note": "Tuesday's bounce: chips led the rebound ahead of the Fed."
+    "ts": "2026-12-08T09:57:59.000Z",
+    "note": "Track record: Broadcom has beaten its own AI guide every quarter; the size of the beat is the story"
    }
   ],
   "ddbe8b7f48e9": [
    {
-    "handle": "JustinPulitzer",
-    "name": "Justin Pulitzer",
-    "text": "Nvidia is weighing another delay to its 10-Q, per Semafor, as it works through questions on revenue tied to Megaspeed. Today is the deadline after the five-day extension, and sources say it still expects to finalize the report today.\n\n$NVDA $132.28 premarket (closed $129.86).",
-    "url": "https://x.com/JustinPulitzer/status/2130653695561896102",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-12-09T13:20:01.000Z",
-    "note": "Key update: Nvidia may delay the 10-Q again over Megaspeed-linked revenue; today is the extension deadline."
+    "handle": "911NewsBreaks",
+    "name": "TRENDING ➞ 911",
+    "text": "BREAKING: 🚨   Nvidia OFFICIALLY FILES  10-Q report after deadline delay. https://t.co/1L7gaCqskB",
+    "url": "https://x.com/911NewsBreaks/status/2130785373051666892",
+    "likes": 58,
+    "reposts": 9,
+    "ts": "2026-12-09T22:03:15.000Z",
+    "note": "Nvidia filed the delayed 10-Q, closing out the filing-delay overhang"
    },
    {
-    "handle": "MyDaebakCafe",
-    "name": "Daebak 앤디",
-    "text": "Everyone sharing the NYT headline needs to actually read shao_indictment.pdf on the DOJ site:\n\n- neither Nvidia, Jensen Huang, nor Alice Huang is charged. The defendants are two former OEM employees (Liaw and Chang) and a middleman (Shao).\n- the OEM put a compliance hold on https://t.co/GW8Y78JTAs",
-    "url": "https://x.com/MyDaebakCafe/status/2130669299098337541",
-    "likes": 30,
-    "reposts": 3,
-    "ts": "2026-12-09T14:22:01.000Z",
-    "note": "Reads the DOJ indictment: Nvidia and Huang aren't charged; useful corrective to the headlines."
-   },
-   {
-    "handle": "learner_air",
-    "name": "Piyush Parmar",
-    "text": "🔴 BREAKING - US Futures Drop, Trump Demands Rate Cuts Ahead Of Fed\n\n📊 Dow futures -0.4%, S&amp;P 500 futures -0.6%, Nasdaq-100 futures -1.1% overnight, reversing Tue's US rebound\n\n🚨Fed decision today 2 PM ET, 25 bps hike fully priced in, with markets now seeing another hike likely",
-    "url": "https://x.com/learner_air/status/2130524257822335204",
-    "likes": 9,
+    "handle": "axios",
+    "name": "Axios",
+    "text": "Nvidia sticks with its numbers, for now https://t.co/60DSSN7fN4",
+    "url": "https://x.com/axios/status/2131002493450494109",
+    "likes": 10,
     "reposts": 1,
-    "ts": "2026-12-09T04:45:40.000Z",
-    "note": "Futures context: Nasdaq-100 futures -1.1% overnight as Trump presses the Fed before a possible hike."
+    "ts": "2026-12-10T12:26:01.000Z",
+    "note": "Axios: Nvidia keeps its reported numbers unchanged in the filing"
    },
    {
-    "handle": "politico",
-    "name": "POLITICO",
-    "text": "‘Totally political’: Trump ramps up attacks on Fed as rate hike looms https://t.co/FgCYO6BAoZ",
-    "url": "https://x.com/politico/status/2130666690484621485",
-    "likes": 11,
-    "reposts": 4,
-    "ts": "2026-12-09T14:11:39.000Z",
-    "note": "Politics angle on the Fed: Trump escalates attacks as a rate hike looms."
+    "handle": "SeekingAlpha",
+    "name": "Seeking Alpha",
+    "text": "Nvidia: 10-Q Delay Wash Out $NVDA #stockmarket #finance #economy https://t.co/Kcn2Bjz7kL",
+    "url": "https://x.com/SeekingAlpha/status/2130506481019814100",
+    "likes": 9,
+    "reposts": 0,
+    "ts": "2026-12-09T03:35:02.000Z",
+    "note": "Seeking Alpha frames the 10-Q delay as a wash-out for the stock"
    }
   ],
-  "1892f83a0c49": [
+  "72f0107d03cb": [
+   {
+    "handle": "NoLimitGains",
+    "name": "NoLimit",
+    "text": "🚨 Insuring Oracle's debt now costs more than it did in 2008.\n\nIts 5 year credit default swaps just broke 400 bps, a record. a year ago they were around 50.\n\nThe market is pricing Oracle worse than the average junk company. officially it's still investment grade, one step above https://t.co/a3PH3C46My",
+    "url": "https://x.com/NoLimitGains/status/2130994660139024443",
+    "likes": 339,
+    "reposts": 36,
+    "ts": "2026-12-10T11:54:53.000Z",
+    "note": "Most-shared take: Oracle 5Y CDS above 400 bps, a record, vs ~50 a year ago; AI capex debt worry"
+   },
+   {
+    "handle": "MilkRoadAI",
+    "name": "Milk Road AI",
+    "text": "$ORCL default insurance just hit a record.\n\nThis Bloomberg chart tracks Oracle's five year credit default swap spread going back to 2003 and it closed Tuesday at about 405 basis points, the highest on the chart.\n\nThat means it costs about $4.05 million a year to insure $100 https://t.co/3TcsZkoIZ2 https://t.co/GOCkBuf9QA",
+    "url": "https://x.com/MilkRoadAI/status/2130686254438351141",
+    "likes": 11,
+    "reposts": 1,
+    "ts": "2026-12-09T15:29:23.000Z",
+    "note": "Bloomberg chart of Oracle CDS back to 2003; credit is the bear case into earnings"
+   },
+   {
+    "handle": "BacklogAlpha",
+    "name": "Backlog Alpha",
+    "text": "🚨 $ORCL IS HEADING INTO A MASSIVE EARNINGS EVENT.\n\nOptions traders are pricing in a potential 15% move in either direction — reportedly Oracle’s largest implied earnings move since 2011.\n\nHere’s what I’ll be watching:\n\n• Cloud infrastructure revenue growth\n• Conversion of AI https://t.co/CgWUNj5tev",
+    "url": "https://x.com/BacklogAlpha/status/2130768374032748955",
+    "likes": 19,
+    "reposts": 0,
+    "ts": "2026-12-09T20:55:42.000Z",
+    "note": "Options imply ~15% move on earnings (12/14 AH), reportedly its largest ever"
+   },
+   {
+    "handle": "TopStockAlerts1",
+    "name": "Top Stock Alerts",
+    "text": "Oracle shares rose, extending their recovery from 52-week lows after Truist Securities initiated coverage with a Buy rating and a $150 price target, arguing the stock is undervalued relative to its long-term AI data-center expansion plans. Oracle aims to add approximately 6",
+    "url": "https://x.com/TopStockAlerts1/status/2130687229664100520",
+    "likes": 1,
+    "reposts": 0,
+    "ts": "2026-12-09T15:33:16.000Z",
+    "note": "Truist initiates at Buy, $150 PT; stock bouncing off 52-week lows"
+   }
+  ],
+  "24f000885a3f": [
+   {
+    "handle": "Zhou_financial",
+    "name": "Philip Went",
+    "text": "$ADBE \nShould we buy the dip?\n\nThe Beat That Didn’t Feel Like a Beat\nAdobe just reported the kind of quarter that, a few years ago, probably would have been celebrated.\n\nRevenue reached a record $6.87 billion, up 11% year over year. Non-GAAP EPS came in at $6.38, up from $5.50 a https://t.co/5ITK4Fcxq8",
+    "url": "https://x.com/Zhou_financial/status/2130928083989307880",
+    "likes": 28,
+    "reposts": 11,
+    "ts": "2026-12-10T07:30:20.000Z",
+    "note": "'The beat that didn't feel like a beat': why the print didn't fix the AI-disruption narrative"
+   },
+   {
+    "handle": "inthepixels",
+    "name": "Brian Cohen",
+    "text": "Adobe Below $200: Has Microsoft’s Next Mega-Acquisition Just Become Affordable?\n\nWith Adobe ( $ADBE ) falling below $200 per share and its market capitalization slipping beneath $100 billion, an acquisition that was once financially prohibitive for Microsoft ( $MSFT ) now",
+    "url": "https://x.com/inthepixels/status/2130872169135513947",
+    "likes": 31,
+    "reposts": 2,
+    "ts": "2026-12-10T03:48:09.000Z",
+    "note": "With ADBE under $200, M&A chatter: is Adobe now an affordable mega-target?"
+   },
+   {
+    "handle": "EmmaStockNotes",
+    "name": "Emma",
+    "text": "Adobe $ADBE reports after markets close. One of the market’s highest-quality software businesses now trades at just 12x earnings as investors question its competitive advantage in the AI era.\n\nStock: down 37.0% YTD | down 7.8% over 1 month | down 1% at last earnings\n\nWHAT https://t.co/ElNy7uDmkc",
+    "url": "https://x.com/EmmaStockNotes/status/2130649593939382458",
+    "likes": 17,
+    "reposts": 1,
+    "ts": "2026-12-09T13:03:43.000Z",
+    "note": "Valuation context: ~12x earnings as investors question its moat vs gen-AI tools"
+   }
+  ],
+  "2a14a0dcee7e": [
+   {
+    "handle": "MATIIPET",
+    "name": "Global Markets",
+    "text": "If you own $SPCX, don't mistake a green trading session for the end of the selling pressure. The real test for SpaceX is only beginning.\n\nNearly 798 million shares have become eligible for sale. That's roughly 6% of SpaceX's outstanding shares, representing approximately $102 billion at the price before the lock-up expiration.\n\nYet the stock has shown resilience.\n\nThe chart below shows $SPCX at $138.54, up 2.53% from its previous close of $135.13.\n\nThat's interesting. But here's what I think the market is missing:\n\nThe biggest risk to SpaceX isn't necessarily the shares becoming available. It's whether future earnings can justify the enormous expectations already built into the stock.\n\nLet's look beneath the headline numbers.\n\nSpaceX reported $14.6 billion in Q3 2026 revenue, up 161.4% year over year.\n\nThat looks extraordinary.\n\nBut the composition of that growth matters more than the headline.\n\nApproximately $6.75 billion of the year-over-year revenue increase came from its SI segment, primarily driven by infrastructure contracts and additional revenue recognized from Cursor following its acquisition.\n\nMeanwhile, Connectivity revenue, driven by Starlink, increased approximately $2.15 billion, or 69.5%.\n\nThis is where the long-term opportunity gets interesting.\n\nStarlink's consumer subscriber base grew 88.9% year over year to 13.6 million.\n\nBut consumer ARPU fell from $83 to $69 per month, a 16.9% decline.\n\nWhy does that matter?\n\nBecause subscriber growth alone doesn't tell us whether the business is becoming more profitable.\n\nSpaceX is expanding its customer base aggressively, but investors need to watch monetization, operating margins and the cost of maintaining that growth.\n\nAnd don't overlook the capital intensity.\n\nSatellite deployment, launch infrastructure, AI computing and next-generation technology all require enormous investment.\n\nThe bull case is powerful: Starlink can become a global connectivity cash engine while SpaceX builds a much broader AI and space infrastructure business.\n\nThe bear case is equally important: massive revenue growth doesn't automatically translate into sustainable free cash flow or justify any valuation.\n\nHere's my position.\n\nI'm bullish on SpaceX's long-term business, but I refuse to confuse an exceptional company with an undervalued stock.\n\nThe lock-up expiration is a supply test.\n\nThe next earnings reports will be a profitability test.\n\nAnd the valuation will ultimately be an expectations test.\n\nIf $SPCX can absorb additional selling pressure while continuing to demonstrate stronger underlying earnings power, the long-term bull thesis becomes much harder to dismiss.\n\nBut if growth starts slowing while capital requirements keep rising, even the strongest SpaceX narrative won't protect the stock from a valuation reset.\n\nWhat matters more to you right now: SpaceX's long-term growth potential, or the risk that investors have already priced in too much of its future?",
+    "url": "https://x.com/MATIIPET/status/2130705945085034991",
+    "likes": 20,
+    "reposts": 11,
+    "ts": "2026-12-09T16:47:38.000Z",
+    "note": "Supply overhang: ~798M SpaceX shares coming free; the 'real test' after the first earnings"
+   },
+   {
+    "handle": "TopStockAlerts1",
+    "name": "Top Stock Alerts",
+    "text": "Tesla faces renewed pressure to demonstrate growth after ending merger talks with SpaceX, removing a potential catalyst for its valuation. Shares plunged 10.36% Monday to $368.12, while the stock has remained largely flat over five years. Automotive revenue peaked in 2023 and declined over the following two years amid intensifying EV competition, with Cybertruck production set to wind down in mid-2027 and Model S and X production discontinued. \nCEO Elon Musk is betting on autonomous driving, Cybercab and Optimus humanoid robots, which he expects could eventually account for 95% of Tesla’s revenue. However, Optimus remains in development and Cybercab operations are limited to Austin and Dallas, where Alphabet’s Waymo maintains a competitive lead. Analysts project revenue growth of 13% in 2026, 12% in 2027 and 15% in 2028, accelerating to 30% in 2029. \nTesla trades at more than 184 times forward earnings, while Baird expects substantial capex spending to continue.  \n$TSLA  $SPCX #Tesla",
+    "url": "https://x.com/TopStockAlerts1/status/2130105914715680972",
+    "likes": 1,
+    "reposts": 0,
+    "ts": "2026-12-08T01:03:20.000Z",
+    "note": "Tesla ended SpaceX merger talks; TSLA -10% Monday"
+   }
+  ],
+  "e77f6aa2a921": [
+   {
+    "handle": "rohanpaul_ai",
+    "name": "Rohan Paul",
+    "text": "UK GPU cloud Nscale has scrapped its $1.65B all-stock takeover of Anyscale, the Ray developer, as cash runs short.\n\nRay spreads AI workloads across thousands of GPUs, and owning its creator would have moved Nscale from renting chips into higher-margin software.\n\nAnyscale had anchored Nscale's IPO pitch, yet the companies will now settle for a partnership.\n\nThat arrangement brings an Anyscale inference service, running on Nscale hardware, to OpenRouter, while the startup signs its own GPU deals.\n\nThe retreat follows debt rising from $137.4M at end-June to $5.5B by September 30 and an IPO pushed into 2027.",
+    "url": "https://x.com/rohanpaul_ai/status/2130810090462831048",
+    "likes": 10,
+    "reposts": 1,
+    "ts": "2026-12-09T23:41:28.000Z",
+    "note": "Why it matters: Anyscale makes Ray; Nscale drops the $1.65B all-stock deal as cash runs short"
+   },
+   {
+    "handle": "KalshiAI",
+    "name": "Kalshi AI",
+    "text": "JUST IN: Nvidia-backed AI cloud provider Nscale has dropped its $1.65B all-stock deal for Anyscale amid a cash crunch, after delays in a credit backstop with Nvidia and a pushed-back IPO. The two will team up on a joint service launching this week instead",
+    "url": "https://x.com/KalshiAI/status/2130630591787741497",
+    "likes": 15,
+    "reposts": 1,
+    "ts": "2026-12-09T11:48:12.000Z",
+    "note": "Detail: delays in an Nvidia credit backstop behind the cash crunch"
+   }
+  ],
+  "336ca6968140": [
    {
     "handle": "CNBC",
     "name": "CNBC",
     "text": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off https://t.co/70O1tVqaUs",
     "url": "https://x.com/CNBC/status/2130463634635518253",
-    "likes": 22,
-    "reposts": 5,
-    "ts": "2026-12-09T00:44:47.000Z",
-    "note": "The headline itself: Murphy defends the Lumentum deal after the sell-off."
-   },
-   {
-    "handle": "Schulz_Research",
-    "name": "Schulz Duggan",
-    "text": "Marvell's all-stock Lumentum deal has no price collar, so every dollar Marvell drops wipes out $4.50.\n\nHeadlines celebrated a $115 billion takeover valuing Lumentum at $1,132 a share, a 23.9% premium to October 28 prices. Because the exchange ratio is locked at 4.5 Marvell shares https://t.co/BTpdm3YCQ8 https://t.co/HafVnDXgar",
-    "url": "https://x.com/Schulz_Research/status/2130190039904882813",
-    "likes": 9,
-    "reposts": 1,
-    "ts": "2026-12-08T06:37:37.000Z",
-    "note": "Deal mechanics: all-stock with no collar, so MRVL weakness directly cuts the price LITE holders get."
-   },
-   {
-    "handle": "TheEquityHub",
-    "name": "TheEquityHub",
-    "text": "$MRVL holders can vote down the $LITE deal without that alone costing Marvell the $5.8B termination fee, and I'm happy to see the merger agreement give them that room.\n\nUnder the agreement, a failed Marvell vote triggers the fee only if the board had already backed off its",
-    "url": "https://x.com/TheEquityHub/status/2130295668744872210",
-    "likes": 2,
-    "reposts": 0,
-    "ts": "2026-12-08T13:37:21.000Z",
-    "note": "Vote dynamics: MRVL holders can reject the deal without automatically triggering the $5.8B fee."
-   }
-  ],
-  "234f962be2a5": [
-   {
-    "handle": "blockspace",
-    "name": "Blockspace",
-    "text": "Bloomberg Intelligence cuts neocloud capex forecast 40% to ~$755 billion\n\nWhat this means for $IREN $NBIS $CRWV https://t.co/3hPnN5oGSE",
-    "url": "https://x.com/blockspace/status/2130058120101814288",
-    "likes": 18,
-    "reposts": 0,
-    "ts": "2026-12-07T21:53:25.000Z",
-    "note": "Puts numbers on the cut (~$755B) and flags exposed neoclouds (IREN, NBIS, CRWV)."
-   },
-   {
-    "handle": "wealthy_expat",
-    "name": "Javier | Long-term investor",
-    "text": "@borex_investing Not irony, two different businesses. For Google, capex is a cost, so less spending is good news. For a neocloud, capex IS the growth. Bloomberg Intelligence just cut its 2027-30 neocloud capex forecast by 40%.",
-    "url": "https://x.com/wealthy_expat/status/2130232403910348966",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-12-08T09:25:57.000Z",
-    "note": "Good framing: lower capex helps hyperscalers' margins but is lost growth for neoclouds."
-   },
-   {
-    "handle": "BrianMiller_8",
-    "name": "Brian Miller",
-    "text": "Bloomberg Intelligence cut its 2027 to 2030 neocloud capex forecast from $1.27 trillion to $754.8 billion, a roughly 41% reduction. Separately, CoreWeave arranged a $3 billion offering involving shares and warrants, with Jane Street buying the securities through the underwriting",
-    "url": "https://x.com/BrianMiller_8/status/2130456071127089618",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-12-09T00:14:43.000Z",
-    "note": "Pairs the forecast cut with CoreWeave's new financing, which shows funding pressure."
-   }
-  ],
-  "2a14a0dcee7e": [
-   {
-    "handle": "MartynInvestor",
-    "name": "Martyn Lucas Investor",
-    "text": "SpaceX reported $14.575B in third-quarter 2026 revenue, up 161% year over year. But explosive growth comes with a steep price: the company is valued at roughly 800 times earnings. #SpaceX #Investing https://t.co/hQOGAYsnoL",
-    "url": "https://x.com/MartynInvestor/status/2130474127886541213",
-    "likes": 2,
-    "reposts": 0,
-    "ts": "2026-12-09T01:26:29.000Z",
-    "note": "The print: Q3 revenue of $14.6B, up 161% y/y, against a ~800x earnings valuation."
-   },
-   {
-    "handle": "FindleysFinance",
-    "name": "FindleysFinance",
-    "text": "Hey @Grok, The $3.4T Tesla-SpaceX merger is dead.\n\nSo Tesla stands alone: a car company at 400x trailing earnings, a 3.5% operating margin, and $104B in revenue after 3 years of no growth.\n\n$TSLA is down 11% today to $365. \n\nWhat's stopping the stock from being priced 75% lower https://t.co/m4T0zs6A6F",
-    "url": "https://x.com/FindleysFinance/status/2129994333470200259",
-    "likes": 133,
+    "likes": 23,
     "reposts": 6,
-    "ts": "2026-12-07T17:39:57.000Z",
-    "note": "Most-engaged take: with the merger off, Tesla's standalone valuation is under scrutiny."
+    "ts": "2026-12-09T00:44:47.000Z",
+    "note": "Marvell CEO defends the Lumentum deal despite the stock sell-off"
    }
   ],
   "438fb86eaa81": [
@@ -214,249 +226,161 @@
     "ts": "2026-12-09T11:38:26.000Z",
     "note": "Flow read: retail rotating from TSLA into SpaceX for Musk exposure."
    }
-  ],
-  "72f0107d03cb": [
-   {
-    "handle": "FIREDUpWealth",
-    "name": "FIRED Up Wealth",
-    "text": "Oracle $ORCL stock kept selling off hard last week, closing at $97.52—lowest since May 2023—and the market cap collapsed from $875B to $303B. Earnings are next, so the focus is revenue growth and the big debt load (approximately $125B, nearly $160B with leases), even though demand is strong and RPO hit $664B. The worries are backlog quality (especially OpenAI deals), negative free cash flow that won’t flip positive until H2 2028, and analysts looking for +32.8% revenue to $21.3B but EPS dropping to $1.89. Weekly chart is close to a death cross after breaking support; could still slide under $90 (S3 at $82.09) with daily RSI around 33.65, not yet oversold.\n\nA lot of the bad news already looks priced in after the massive drop. Bull case is the $664B RPO (approximately 9x trailing revenue of approximately $72B), cloud infra growing triple digits, and the valuation getting cheap: trailing P/E approximately 15x (way below the 5-year average near 33x), forward P/E approximately 10-11x, while average analyst targets are still $230-250. High margins (approximately 26% net), solid operating cash flow, and the path to free-cash-flow positive in H2 2028 give it a shot if the AI spend actually converts.",
-    "url": "https://x.com/FIREDUpWealth/status/2129960936358215890",
-    "likes": 50,
-    "reposts": 2,
-    "ts": "2026-12-07T15:27:14.000Z",
-    "note": "Scale of the drawdown: ORCL at a May 2023 low and market cap down from $875B to $303B before earnings."
-   }
-  ],
-  "081a772df600": [
-   {
-    "handle": "gotchiwarrior",
-    "name": "TamagochiWarrior",
-    "text": "two reads on ai demand sit on this calendar: broadcom on dec 9, the same day as the fed, and micron on dec 17.\n\nwalt's framing is whether ai infrastructure demand is holding up after november's selloff.\n\na 2pm rate decision followed by an after hours ai print means chip names can swing twice in one session.\n\nthe fed sets how much investors will pay for ai earnings, and broadcom sets the earnings.\n\nit's rare to get both on one day.",
-    "url": "https://x.com/gotchiwarrior/status/2129973152830959693",
-    "likes": 23,
-    "reposts": 2,
-    "ts": "2026-12-07T16:15:47.000Z",
-    "note": "Frames AVGO (tonight) and MU (Dec 17) as the two AI-demand checks on this calendar."
-   },
-   {
-    "handle": "NedBulls",
-    "name": "NBInvest",
-    "text": "🚨 TONIGHT COULD BE HUGE FOR THE AI TRADE.\n\n$AVGO (Broadcom) reports earnings after the market close.\n\nWall Street is watching one thing closely:\n\nCan AI spending keep accelerating into 2027?\n\nBroadcom is expected to generate around $21.7B in AI semiconductor revenue this quarter.\n\nOne earnings report could move the entire AI sector.\n\nAre you bullish or bearish on $AVGO? 👀",
-    "url": "https://x.com/NedBulls/status/2130596253620744658",
-    "likes": 11,
-    "reposts": 2,
-    "ts": "2026-12-09T09:31:46.000Z",
-    "note": "Sets up tonight's print as a referendum on whether AI spend keeps accelerating."
-   }
   ]
  },
  "tickers": {
-  "TSLA": [
-   {
-    "handle": "TheCaptainEli",
-    "name": "Captain Eli",
-    "text": "Tesla and SpaceX never promised a merger.\n\nElon said it would be a good idea, then stepped aside because he sits on both sides. On Thursday, Tesla chair Robyn Denholm told shareholders straight: \"we cannot guarantee that we will\" reach a deal.\n\nBoth companies said it clearly. The market heard what it wanted.\n\nNow the talks are off and people act like the sky is falling. Nothing fell. Tesla is still building FSD, Robotaxi, Cybercab and Optimus. SpaceX is still flying Starship and connecting the world with Starlink. Same leader, same teams, same mission.\n\nI own $TSLA and $SPCX because of Elon and the people he builds with. A deal or no deal, that hasn't changed.\n\nIf you sold today because a merger didn't happen, you were holding a rumor. I'm holding the companies.",
-    "url": "https://x.com/TheCaptainEli/status/2130196258178412665",
-    "likes": 76,
-    "reposts": 9,
-    "ts": "2026-12-08T07:02:19.000Z",
-    "note": "Bull rebuttal after the merger collapse and the 10% drop"
-   },
-   {
-    "handle": "DavidTeslaTech_",
-    "name": "David | Tesla Tech & SpaceX",
-    "text": "$TSLA Wall St is downgrading after the SpaceX deal ended. Meanwhile Tesla is expanding Robotaxi, lining up Cybercab in Miami, and rolling out FSD in Europe. The merger premium is gone, but the mission isn't. I'm watching execution, not headlines ⚡ $TSLA",
-    "url": "https://x.com/DavidTeslaTech_/status/2130301387112087910",
-    "likes": 8,
-    "reposts": 0,
-    "ts": "2026-12-08T14:00:04.000Z",
-    "note": "Street downgrades after the SpaceX deal ended; Robotaxi/FSD expansion continues"
-   }
-  ],
   "AVGO": [
    {
-    "handle": "EmmanuelInvest",
-    "name": "Emmanuel | Big Tech, AI & Semis Investor",
-    "text": "OPTIONS TRADERS ARE PRICING IN A 9% MOVE FOR BROADCOM $AVGO AND AN 8.4% MOVE FOR ADOBE $ADBE AS BOTH COMPANIES REPORT EARNINGS AFTER TODAY'S FED DECISION.\nIt's shaping up to be a volatile day for investors.\nTODAY'S EARNINGS — IMPLIED MOVES\nBEFORE MARKET OPEN\n▸ Chewy $CHWY: ±8.20%\n▸ Campbell's $CPB: ±5.00%\n▸ Cognyte $CGNT: ±10.80%\n▸ Photronics $PLAB: ±12.50%\n▸ J.Jill $JILL: N/A\nAFTER MARKET CLOSE\n▸ Broadcom $AVGO: ±9.00%\n▸ Adobe $ADBE: ±8.40%\n▸ Vail Resorts $MTN: ±7.30%\n▸ Daktronics $DAKT: ±13.40%\n▸ Oxford Industries $OXM: N/A\nBroadcom and Adobe are my two biggest earnings priorities today.\nFor Broadcom, I want to see custom AI chip demand, networking growth, margins and free cash flow.\nFor Adobe, I want evidence that AI is generating meaningful additional revenue rather than simply protecting its existing business from competitors.\nBoth companies could beat earnings expectations and still fall if their guidance disappoints.\nWhich company do you think will deliver the bigger positive surprise tonight — Broadcom or Adobe?\n— EMMANUELINVEST",
-    "url": "https://x.com/EmmanuelInvest/status/2130608293475135770",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-12-09T10:19:36.000Z",
-    "note": "Options imply ~9% for AVGO and ~8.4% for ADBE, both reporting after today's Fed decision."
+    "handle": "wallstengine",
+    "name": "Wall St Engine",
+    "text": "BROADCOM $AVGO CEO HOCK TAN SAYS ABOUT 40 AI DATA CENTER SITES ARE SLATED FOR 2028, BUT BROADCOM ONLY ASSUMES ABOUT 60% OF THEM GET DEPLOYED THAT YEAR IN ITS FORECAST",
+    "url": "https://x.com/wallstengine/status/2130794962098999495",
+    "likes": 320,
+    "reposts": 17,
+    "ts": "2026-12-09T22:41:21.000Z",
+    "note": "Hock Tan's 2028 data-center site math: Broadcom haircuts its own AI forecast to ~60% deployment"
    },
    {
-    "handle": "VladMarkets",
-    "name": "Vlad | Markets & Crypto",
-    "text": "TWO AI STOCKS. TWO VERY DIFFERENT TESTS. ONE BIG NIGHT.\n\nWednesday, $AVGO and $ADBE report earnings.\n\nHere's what Wall Street is watching:\n\n🔹 Broadcom $AVGO\n• Revenue estimate: $34.9B\n• Management's AI semiconductor revenue benchmark: $21.7B\n\n🔹 Adobe $ADBE\n• Revenue estimate: $6.83B\n• EPS estimate: $6.33\n\nCombined expected revenue: $41.73 BILLION.\n\nBut the real question isn't whether they beat estimates.\n\nFor Broadcom: is AI infrastructure demand still accelerating?\n\nFor Adobe: is AI actually translating into stronger customer spending?\n\nOne sells the infrastructure. The other sells the tools.\n\nWhich earnings report will move the market more?\n\n$AVGO or $ADBE?",
-    "url": "https://x.com/VladMarkets/status/2130233429039997172",
-    "likes": 13,
-    "reposts": 1,
-    "ts": "2026-12-08T09:30:01.000Z",
-    "note": "Side-by-side preview of what the Street wants from AVGO and ADBE tonight."
-   },
-   {
-    "handle": "gotchiwarrior",
-    "name": "TamagochiWarrior",
-    "text": "two reads on ai demand sit on this calendar: broadcom on dec 9, the same day as the fed, and micron on dec 17.\n\nwalt's framing is whether ai infrastructure demand is holding up after november's selloff.\n\na 2pm rate decision followed by an after hours ai print means chip names can swing twice in one session.\n\nthe fed sets how much investors will pay for ai earnings, and broadcom sets the earnings.\n\nit's rare to get both on one day.",
-    "url": "https://x.com/gotchiwarrior/status/2129973152830959693",
-    "likes": 23,
+    "handle": "Mariusz_Invest",
+    "name": "Mariusz | Investing in the UK 🇬🇧",
+    "text": "I said watch the guide. Here it is.\n\n$AVGO Q1 AI revenue guide: $26.0B.\nThe bar was about $24.2B.\n\nTotal revenue guide: ~$38.7B vs $37.21B expected. Up 100% YoY.\n\nThe $115B fiscal 2027 AI target just got easier, not harder.\n\nI hold $AVGO. https://t.co/AMOUf2pEsP",
+    "url": "https://x.com/Mariusz_Invest/status/2130774570806440063",
+    "likes": 20,
     "reposts": 2,
-    "ts": "2026-12-07T16:15:47.000Z",
-    "note": "AVGO is the first of two AI-infrastructure demand reads (MU follows Dec 17)."
-   }
-  ],
-  "ADBE": [
-   {
-    "handle": "MMatters22596",
-    "name": "The Analyst",
-    "text": "$ADBE – EARNINGS COULD CHANGE EVERYTHING\n\nAdobe reports Q4 earnings on December 9.\n\nHere's what investors should watch:\n\n→ AI monetization: Is Adobe turning growing AI adoption into meaningful revenue?\n\n→ ARR growth: Can recurring revenue maintain momentum despite increasing competition?\n\n→ 2027 guidance: Does management expect growth to accelerate or slow further?\n\nDespite my longer-term bearish outlook, I see potential for a significant rebound toward $342–$389.\n\nHowever, I don't expect $ADBE to sustainably break above $389.\n\nMy primary scenario remains bearish, with another correction toward $150 before a sustainable long-term reversal.\n\nThe alternative (33% probability):\nA sustained breakout above $389 could signal a much stronger bullish reversal, potentially opening the door toward $434 and higher.\n\nAre you bullish or bearish on $ADBE?",
-    "url": "https://x.com/MMatters22596/status/2129977737574298080",
-    "likes": 74,
-    "reposts": 5,
-    "ts": "2026-12-07T16:34:00.000Z",
-    "note": "Most-engaged ADBE preview: focus on AI monetization in tonight's Q4."
+    "ts": "2026-12-09T21:20:20.000Z",
+    "note": "Q1 AI revenue guide $26.0B vs ~$24.2B bar; total ~$38.7B vs $37.2B consensus"
    },
    {
-    "handle": "SchwabNetwork",
-    "name": "Schwab Network",
-    "text": "John Blank of @ZacksResearch unpacks what to watch for in $ADBE's Q4 earnings report and what's next for its AI adoption.\n\n\"I would be a buyer of Adobe,\" he tells @NPetallides when discussing the company's fundamentals.\n\nFor more market news, tune in at: https://t.co/tpHuY0HuM9 https://t.co/GJ3CRpl9tF",
-    "url": "https://x.com/SchwabNetwork/status/2130021736645067247",
-    "likes": 7,
-    "reposts": 2,
-    "ts": "2026-12-07T19:28:50.000Z",
-    "note": "Zacks' John Blank is a buyer into the print and highlights AI adoption."
-   },
-   {
-    "handle": "EmmanuelInvest",
-    "name": "Emmanuel | Big Tech, AI & Semis Investor",
-    "text": "OPTIONS TRADERS ARE PRICING IN A 9% MOVE FOR BROADCOM $AVGO AND AN 8.4% MOVE FOR ADOBE $ADBE AS BOTH COMPANIES REPORT EARNINGS AFTER TODAY'S FED DECISION.\nIt's shaping up to be a volatile day for investors.\nTODAY'S EARNINGS — IMPLIED MOVES\nBEFORE MARKET OPEN\n▸ Chewy $CHWY: ±8.20%\n▸ Campbell's $CPB: ±5.00%\n▸ Cognyte $CGNT: ±10.80%\n▸ Photronics $PLAB: ±12.50%\n▸ J.Jill $JILL: N/A\nAFTER MARKET CLOSE\n▸ Broadcom $AVGO: ±9.00%\n▸ Adobe $ADBE: ±8.40%\n▸ Vail Resorts $MTN: ±7.30%\n▸ Daktronics $DAKT: ±13.40%\n▸ Oxford Industries $OXM: N/A\nBroadcom and Adobe are my two biggest earnings priorities today.\nFor Broadcom, I want to see custom AI chip demand, networking growth, margins and free cash flow.\nFor Adobe, I want evidence that AI is generating meaningful additional revenue rather than simply protecting its existing business from competitors.\nBoth companies could beat earnings expectations and still fall if their guidance disappoints.\nWhich company do you think will deliver the bigger positive surprise tonight — Broadcom or Adobe?\n— EMMANUELINVEST",
-    "url": "https://x.com/EmmanuelInvest/status/2130608293475135770",
-    "likes": 1,
+    "handle": "SuperEx",
+    "name": "SuperEx",
+    "text": "$AVGO Broadcom Q4 FY2026 earnings are out!\n\n・Revenue: $35.4B, +97% YoY, a new record\n・AI semiconductor revenue: $22.3B, +245% YoY\n・Adj. EPS: $3.91, +101% YoY\n・Q1 revenue guidance: $38.7B, ~+100% YoY\n・FY27 AI revenue outlook raised to $125B\n\nIt beat on revenue, earnings and https://t.co/gUrfmqa11z",
+    "url": "https://x.com/SuperEx/status/2131032317867241745",
+    "likes": 3,
     "reposts": 0,
-    "ts": "2026-12-09T10:19:36.000Z",
-    "note": "Implied move: ~8.4% for ADBE after the close."
+    "ts": "2026-12-10T14:24:31.000Z",
+    "note": "Quick tally of the print: AI semis revenue $22.3B, +245% YoY"
    }
   ],
   "NVDA": [
    {
-    "handle": "JustinPulitzer",
-    "name": "Justin Pulitzer",
-    "text": "Nvidia is weighing another delay to its 10-Q, per Semafor, as it works through questions on revenue tied to Megaspeed. Today is the deadline after the five-day extension, and sources say it still expects to finalize the report today.\n\n$NVDA $132.28 premarket (closed $129.86).",
-    "url": "https://x.com/JustinPulitzer/status/2130653695561896102",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-12-09T13:20:01.000Z",
-    "note": "Today is the 10-Q deadline; Semafor says a further delay is possible."
+    "handle": "911NewsBreaks",
+    "name": "TRENDING ➞ 911",
+    "text": "BREAKING: 🚨   Nvidia OFFICIALLY FILES  10-Q report after deadline delay. https://t.co/1L7gaCqskB",
+    "url": "https://x.com/911NewsBreaks/status/2130785373051666892",
+    "likes": 58,
+    "reposts": 9,
+    "ts": "2026-12-09T22:03:15.000Z",
+    "note": "Nvidia filed the delayed 10-Q, closing out the filing-delay overhang"
    },
    {
-    "handle": "darlenenet404",
-    "name": "darlene.net",
-    "text": "🚨🇨🇳 U.S. prosecutors unsealed an indictment alleging three intermediaries diverted roughly $2.5B of Nvidia B200/H200 server GPUs to Megaspeed in China.\n\nThe defendants named are Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang, the indictment says. It https://t.co/jSaRTykFjV",
-    "url": "https://x.com/darlenenet404/status/2130552559848841607",
-    "likes": 4,
-    "reposts": 3,
-    "ts": "2026-12-09T06:38:08.000Z",
-    "note": "Indictment detail: ~$2.5B of B200/H200 servers allegedly diverted to Megaspeed in China."
-   },
-   {
-    "handle": "MyDaebakCafe",
-    "name": "Daebak 앤디",
-    "text": "Everyone sharing the NYT headline needs to actually read shao_indictment.pdf on the DOJ site:\n\n- neither Nvidia, Jensen Huang, nor Alice Huang is charged. The defendants are two former OEM employees (Liaw and Chang) and a middleman (Shao).\n- the OEM put a compliance hold on https://t.co/GW8Y78JTAs",
-    "url": "https://x.com/MyDaebakCafe/status/2130669299098337541",
-    "likes": 30,
-    "reposts": 3,
-    "ts": "2026-12-09T14:22:01.000Z",
-    "note": "Nuance: the indictment doesn't charge Nvidia or Huang."
-   },
-   {
-    "handle": "atrupar",
-    "name": "Aaron Rupar",
-    "text": "New in PN: Jensen Huang is Trump’s problem now\n\n\"The more salient effect of Trump’s intervention has been to turn this clusterf*ck into a proxy fight over his own rudderless leadership and flagrant corruption. Republican politicians, eager to put some distance between themselves",
-    "url": "https://x.com/atrupar/status/2130649663015395370",
-    "likes": 306,
-    "reposts": 85,
-    "ts": "2026-12-09T13:03:59.000Z",
-    "note": "Political overhang: Trump's involvement turns the Nvidia probe into a proxy fight."
+    "handle": "axios",
+    "name": "Axios",
+    "text": "Nvidia sticks with its numbers, for now https://t.co/60DSSN7fN4",
+    "url": "https://x.com/axios/status/2131002493450494109",
+    "likes": 10,
+    "reposts": 1,
+    "ts": "2026-12-10T12:26:01.000Z",
+    "note": "Axios: Nvidia keeps its reported numbers unchanged in the filing"
    }
   ],
-  "MRVL": [
+  "ORCL": [
    {
-    "handle": "Schulz_Research",
-    "name": "Schulz Duggan",
-    "text": "Marvell's all-stock Lumentum deal has no price collar, so every dollar Marvell drops wipes out $4.50.\n\nHeadlines celebrated a $115 billion takeover valuing Lumentum at $1,132 a share, a 23.9% premium to October 28 prices. Because the exchange ratio is locked at 4.5 Marvell shares https://t.co/BTpdm3YCQ8 https://t.co/HafVnDXgar",
-    "url": "https://x.com/Schulz_Research/status/2130190039904882813",
-    "likes": 9,
-    "reposts": 1,
-    "ts": "2026-12-08T06:37:37.000Z",
-    "note": "No collar on the all-stock LITE deal, so MRVL weakness flows straight into the deal value."
+    "handle": "NoLimitGains",
+    "name": "NoLimit",
+    "text": "🚨 Insuring Oracle's debt now costs more than it did in 2008.\n\nIts 5 year credit default swaps just broke 400 bps, a record. a year ago they were around 50.\n\nThe market is pricing Oracle worse than the average junk company. officially it's still investment grade, one step above https://t.co/a3PH3C46My",
+    "url": "https://x.com/NoLimitGains/status/2130994660139024443",
+    "likes": 339,
+    "reposts": 36,
+    "ts": "2026-12-10T11:54:53.000Z",
+    "note": "Most-shared take: Oracle 5Y CDS above 400 bps, a record, vs ~50 a year ago; AI capex debt worry"
    },
+   {
+    "handle": "MilkRoadAI",
+    "name": "Milk Road AI",
+    "text": "$ORCL default insurance just hit a record.\n\nThis Bloomberg chart tracks Oracle's five year credit default swap spread going back to 2003 and it closed Tuesday at about 405 basis points, the highest on the chart.\n\nThat means it costs about $4.05 million a year to insure $100 https://t.co/3TcsZkoIZ2 https://t.co/GOCkBuf9QA",
+    "url": "https://x.com/MilkRoadAI/status/2130686254438351141",
+    "likes": 11,
+    "reposts": 1,
+    "ts": "2026-12-09T15:29:23.000Z",
+    "note": "Bloomberg chart of Oracle CDS back to 2003; credit is the bear case into earnings"
+   },
+   {
+    "handle": "BacklogAlpha",
+    "name": "Backlog Alpha",
+    "text": "🚨 $ORCL IS HEADING INTO A MASSIVE EARNINGS EVENT.\n\nOptions traders are pricing in a potential 15% move in either direction — reportedly Oracle’s largest implied earnings move since 2011.\n\nHere’s what I’ll be watching:\n\n• Cloud infrastructure revenue growth\n• Conversion of AI https://t.co/CgWUNj5tev",
+    "url": "https://x.com/BacklogAlpha/status/2130768374032748955",
+    "likes": 19,
+    "reposts": 0,
+    "ts": "2026-12-09T20:55:42.000Z",
+    "note": "Options imply ~15% move on earnings (12/14 AH), reportedly its largest ever"
+   }
+  ],
+  "ADBE": [
+   {
+    "handle": "Zhou_financial",
+    "name": "Philip Went",
+    "text": "$ADBE \nShould we buy the dip?\n\nThe Beat That Didn’t Feel Like a Beat\nAdobe just reported the kind of quarter that, a few years ago, probably would have been celebrated.\n\nRevenue reached a record $6.87 billion, up 11% year over year. Non-GAAP EPS came in at $6.38, up from $5.50 a https://t.co/5ITK4Fcxq8",
+    "url": "https://x.com/Zhou_financial/status/2130928083989307880",
+    "likes": 28,
+    "reposts": 11,
+    "ts": "2026-12-10T07:30:20.000Z",
+    "note": "'The beat that didn't feel like a beat': why the print didn't fix the AI-disruption narrative"
+   },
+   {
+    "handle": "inthepixels",
+    "name": "Brian Cohen",
+    "text": "Adobe Below $200: Has Microsoft’s Next Mega-Acquisition Just Become Affordable?\n\nWith Adobe ( $ADBE ) falling below $200 per share and its market capitalization slipping beneath $100 billion, an acquisition that was once financially prohibitive for Microsoft ( $MSFT ) now",
+    "url": "https://x.com/inthepixels/status/2130872169135513947",
+    "likes": 31,
+    "reposts": 2,
+    "ts": "2026-12-10T03:48:09.000Z",
+    "note": "With ADBE under $200, M&A chatter: is Adobe now an affordable mega-target?"
+   }
+  ],
+  "MU": [
+   {
+    "handle": "CryptoSavingExp",
+    "name": "CryptoSavingExpert ®",
+    "text": "Bernstein is warning that the global memory boom could be approaching its peak, and it's becoming more selective about which companies stand to benefit.\n\nThe firm has downgraded Micron from Outperform to Market-Perform, cutting its price target from $1,300 to $760. https://t.co/49k2GT4RMq",
+    "url": "https://x.com/CryptoSavingExp/status/2130335343610356106",
+    "likes": 94,
+    "reposts": 16,
+    "ts": "2026-12-08T16:15:00.000Z",
+    "note": "Bernstein warns the memory boom may be near peak and gets more selective"
+   },
+   {
+    "handle": "MarcusWallStX",
+    "name": "MarcusWallSt",
+    "text": "🚨If you own MU, keep this one. It is long for a reason.\n\nI know the pattern. A long post appears, most people keep scrolling, and I do not blame them. But I went through the quarter, the earnings call, the product launches, the customer contracts, and the footnotes, because that https://t.co/jN0UGC0BEY",
+    "url": "https://x.com/MarcusWallStX/status/2130344906787057676",
+    "likes": 490,
+    "reposts": 50,
+    "ts": "2026-12-08T16:53:00.000Z",
+    "note": "Viral long bull thread on MU after the sell-off; retail sentiment gauge"
+   },
+   {
+    "handle": "thequeennnz",
+    "name": "Infinity",
+    "text": "$MU  is trading at a 3.8x adjusted P/E — and most people are still treating it like a normal cyclical stock.\n\nAt this valuation, annual earnings are roughly 25% of the market cap.\n\nThe market is pricing in a heavy cyclical downturn.\n\nBut this is a company supplying critical HBM https://t.co/IEkQs753dl",
+    "url": "https://x.com/thequeennnz/status/2130626454920507646",
+    "likes": 27,
+    "reposts": 1,
+    "ts": "2026-12-09T11:31:46.000Z",
+    "note": "Bull case on valuation: ~3.8x adjusted P/E, priced like a peak-cycle stock"
+   }
+  ]
+ },
+ "filings": {
+  "0001104659-26-133358": [
    {
     "handle": "CNBC",
     "name": "CNBC",
     "text": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off https://t.co/70O1tVqaUs",
     "url": "https://x.com/CNBC/status/2130463634635518253",
-    "likes": 22,
-    "reposts": 5,
+    "likes": 23,
+    "reposts": 6,
     "ts": "2026-12-09T00:44:47.000Z",
-    "note": "CEO Matt Murphy defends the deal's earnings accretion."
-   }
-  ],
-  "ORCL": [
-   {
-    "handle": "FIREDUpWealth",
-    "name": "FIRED Up Wealth",
-    "text": "Oracle $ORCL stock kept selling off hard last week, closing at $97.52—lowest since May 2023—and the market cap collapsed from $875B to $303B. Earnings are next, so the focus is revenue growth and the big debt load (approximately $125B, nearly $160B with leases), even though demand is strong and RPO hit $664B. The worries are backlog quality (especially OpenAI deals), negative free cash flow that won’t flip positive until H2 2028, and analysts looking for +32.8% revenue to $21.3B but EPS dropping to $1.89. Weekly chart is close to a death cross after breaking support; could still slide under $90 (S3 at $82.09) with daily RSI around 33.65, not yet oversold.\n\nA lot of the bad news already looks priced in after the massive drop. Bull case is the $664B RPO (approximately 9x trailing revenue of approximately $72B), cloud infra growing triple digits, and the valuation getting cheap: trailing P/E approximately 15x (way below the 5-year average near 33x), forward P/E approximately 10-11x, while average analyst targets are still $230-250. High margins (approximately 26% net), solid operating cash flow, and the path to free-cash-flow positive in H2 2028 give it a shot if the AI spend actually converts.",
-    "url": "https://x.com/FIREDUpWealth/status/2129960936358215890",
-    "likes": 50,
-    "reposts": 2,
-    "ts": "2026-12-07T15:27:14.000Z",
-    "note": "Sets up Dec 14 earnings: stock at a 2023 low, market cap down ~65% from the peak."
-   }
-  ]
- },
- "filings": {
-  "0001628280-26-072484": [
-   {
-    "handle": "BoxLongs",
-    "name": "BoxLongs",
-    "text": "$ANT stock release schedule. \n\nBottom Line \n\n• Next release: Tue 12/15/2026, 6:00 AM ET, up to 303M shares (day 27). Four dated tranches total 1,312M by 2/2/2027. \n\n• Up to 15,168M new shares can become eligible over 22 remaining tranches through ~11/2027, about 10.5x today's float of 1,442M (980M IPO + 147M greenshoe + 315M day-one release). \n\n• Largest steps: 1,700M two trading days after FY26 results (~2/26/27) and 3,000M at Q1'27 results or day 180 (latest eligible 5/18/27). \n\n• Corrections to the 11/20 combined memo: the 147M greenshoe was fully exercised 11/20 (float 1,442M, not 1,295M; multiple 10.5x, not 11.7x). The private placement is 313.25M Class N shares, not 351.35M, and it carries no lock-up. It is restricted stock, saleable via Rule 144 or registration, outside this ladder.\n\n• Dates without ~ are fixed. ~ dates assume reports on 2/24, 5/12, 8/11 and 11/10/27; offsets count from the report date. A later FY26 report shifts tranches 6 to 11 day for day. \n\n• All figures are 'up to' ceilings set in the 424B4, not sales forecasts. Bold rows are tranches of 1.5B+ shares. \n\n• Sources: Anthropic 424B4 and S-1 (Lock-Up and Market Standoff Agreements); Anthropic greenshoe release, 11/20/26; ValueAdd VC lock-up table; SPCX + ANT Combined Lock-Up Release Memo 112026",
-    "url": "https://x.com/BoxLongs/status/2129974245618807246",
-    "likes": 10,
-    "reposts": 2,
-    "ts": "2026-12-07T16:20:07.000Z",
-    "note": "Anthropic ($ANT) share-release schedule: the next tranche of up to 303M shares unlocks 12/15"
-   }
-  ],
-  "0001104659-26-133358": [
-   {
-    "handle": "Schulz_Research",
-    "name": "Schulz Duggan",
-    "text": "Marvell's all-stock Lumentum deal has no price collar, so every dollar Marvell drops wipes out $4.50.\n\nHeadlines celebrated a $115 billion takeover valuing Lumentum at $1,132 a share, a 23.9% premium to October 28 prices. Because the exchange ratio is locked at 4.5 Marvell shares https://t.co/BTpdm3YCQ8 https://t.co/HafVnDXgar",
-    "url": "https://x.com/Schulz_Research/status/2130190039904882813",
-    "likes": 9,
-    "reposts": 1,
-    "ts": "2026-12-08T06:37:37.000Z",
-    "note": "S-4 terms: fixed exchange ratio with no collar, which explains the arb pressure."
-   },
-   {
-    "handle": "TheEquityHub",
-    "name": "TheEquityHub",
-    "text": "$MRVL holders can vote down the $LITE deal without that alone costing Marvell the $5.8B termination fee, and I'm happy to see the merger agreement give them that room.\n\nUnder the agreement, a failed Marvell vote triggers the fee only if the board had already backed off its",
-    "url": "https://x.com/TheEquityHub/status/2130295668744872210",
-    "likes": 2,
-    "reposts": 0,
-    "ts": "2026-12-08T13:37:21.000Z",
-    "note": "Proxy mechanics: a MRVL shareholder 'no' vote doesn't by itself trigger the $5.8B termination fee."
-   },
-   {
-    "handle": "Schulz_Research",
-    "name": "Schulz Duggan",
-    "text": "Lumentum grew revenue 136.5% amid severe laser shortages, yet all-stock merger arbitrage keeps pinning its shares.\n\nFundamentals across both businesses are accelerating far faster than the stock charts imply. Marvell just grew third-quarter data center revenue 75% and raised its https://t.co/se7ZuQnhgq https://t.co/g6hJUXkdwm",
-    "url": "https://x.com/Schulz_Research/status/2130198712463032383",
-    "likes": 5,
-    "reposts": 0,
-    "ts": "2026-12-08T07:12:04.000Z",
-    "note": "Spread read: LITE fundamentals are accelerating, but merger arb keeps the shares pinned."
+    "note": "CEO pushback on the Lumentum deal as shares slide: the S-4's strategic case in his words"
    }
   ]
  }
