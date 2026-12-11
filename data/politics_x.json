@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:04:16.424Z",
+ "updated": "2026-12-11T15:02:05.945Z",
  "note": "Balanced curated accounts; leans describe the account, not each post. Midterms 2026 post-election window.",
  "leans": {
   "left": "Left / Democratic-leaning",
@@ -185,15 +185,161 @@
  ],
  "posts": [
   {
-   "handle": "gelliottmorris",
-   "name": "G Elliott Morris",
+   "handle": "kkondik",
+   "name": "Kyle Kondik",
    "lean": "analyst",
-   "role": "Strength In Numbers / FiftyPlusOne",
-   "text": "Who will AOC's presidential primary supporters move toward now? When we polled the primary last month, we asked Democrats who they were considering voting for in second place so we could answer EXACTLY this question! \nResults, free to read, here: https://t.co/CDAAAs91Ml",
-   "url": "https://x.com/gelliottmorris/status/2130637438208930074",
-   "likes": 38,
-   "reposts": 7,
-   "ts": "2026-12-09T12:15:25.000Z"
+   "role": "Sabato's Crystal Ball",
+   "text": "New Crystal Ball: Despite huge 2026 House gains, Dems don't actually control a majority of House delegations -- they are up 25-22 w/ 3 ties.\n\nMajority control would matter if the House ever had to break an Elec College tie (if that happened in 2028, the 2029 House would decide) https://t.co/2QWC9ggDPQ",
+   "url": "https://x.com/kkondik/status/2131090061475127478",
+   "likes": 364,
+   "reposts": 31,
+   "ts": "2026-12-10T18:13:59.000Z",
+   "race": "house-control"
+  },
+  {
+   "handle": "mehdirhasan",
+   "name": "Mehdi Hasan",
+   "lean": "left",
+   "role": "Zeteo",
+   "text": "Where to begin with how ridiculous this interview is? \n\nHaley Stevens going on Fox with a Republican to attack El-Sayed like the whiny loser she is? \nComparing a book advance to corruption?\nThe woman who had tens of millions of dollars from superpacs spent on her behalf telling Abdul El-Sayed to give his book advance to charity? \n\nThis was the Dem Establishment candidate?? Says a lot about the Dem Establishment, sadly.",
+   "url": "https://x.com/mehdirhasan/status/2131170836921098253",
+   "likes": 8230,
+   "reposts": 1055,
+   "ts": "2026-12-10T23:34:57.000Z",
+   "race": "MI-sen"
+  },
+  {
+   "handle": "WSJopinion",
+   "name": "Wall Street Journal Opinion",
+   "lean": "right",
+   "role": "Opinion",
+   "text": "High-earning New York City residents could soon pay a top marginal rate close to 60% and higher for pass-through owners. They are essentially working seven months of the year for politicians.\nhttps://t.co/TmyZdQhIPg",
+   "url": "https://x.com/WSJopinion/status/2131230123051348346",
+   "likes": 178,
+   "reposts": 45,
+   "ts": "2026-12-11T03:30:32.000Z"
+  },
+  {
+   "handle": "PunchbowlNews",
+   "name": "Punchbowl News",
+   "lean": "center",
+   "role": "Congress",
+   "text": "Commerce Secretary Howard Lutnick is telling Senate Republicans they should look at Treasury Secretary Scott Bessent for the chips export control meltdown.\n\nMore from @bresreports, @Dareasmunhoz, @BenBrodyDC &amp; @BrendanPedersen: https://t.co/bl45xkzhci https://t.co/DmyTBHmCAM",
+   "url": "https://x.com/PunchbowlNews/status/2131362109875540159",
+   "likes": 22,
+   "reposts": 12,
+   "ts": "2026-12-11T12:15:00.000Z"
+  },
+  {
+   "handle": "CookPolitical",
+   "name": "Cook Political Report",
+   "lean": "analyst",
+   "role": "Race ratings",
+   "text": "Today, The Cook Political Report is releasing its first race ratings for the three 2027 contests for governor. All three races - in Kentucky, Louisiana and Mississippi - start in the Lean Republican column.\n\nRead @JessicaTaylor's analysis:\n\nhttps://t.co/Y9pp3tAQ9d",
+   "url": "https://x.com/CookPolitical/status/2131138142778601880",
+   "likes": 95,
+   "reposts": 23,
+   "ts": "2026-12-10T21:25:02.000Z"
+  },
+  {
+   "handle": "mehdirhasan",
+   "name": "Mehdi Hasan",
+   "lean": "left",
+   "role": "Zeteo",
+   "text": "\"Yes, Abdul El-Sayed Can Run for President in 2028\"\n\nOkay, so I couldn't resist debunking the mix of dumb, lazy, ahistorical, and weak arguments being made against AES running for prez now that AOC has ruled out running.\n\nDo read it before shouting at me:\nhttps://t.co/GPJpQh3l3N",
+   "url": "https://x.com/mehdirhasan/status/2131198273683624077",
+   "likes": 754,
+   "reposts": 108,
+   "ts": "2026-12-11T01:23:58.000Z"
+  },
+  {
+   "handle": "ByronYork",
+   "name": "Byron York",
+   "lean": "right",
+   "role": "Washington Examiner",
+   "text": "Whitmer was once riding high as an anti-Trump Democratic hero. Then committed the unpardonable sin: after second Trump election, worked with the president for the betterment of Michigan. Now, as far as Democratic Party is concerned, has a great future behind her. https://t.co/0K7OA2ySl3",
+   "url": "https://x.com/ByronYork/status/2131351600014799319",
+   "likes": 80,
+   "reposts": 10,
+   "ts": "2026-12-11T11:33:14.000Z"
+  },
+  {
+   "handle": "CNNPolitics",
+   "name": "CNN Politics",
+   "lean": "center",
+   "role": "News",
+   "text": "GOP Sen. Rand Paul has been adamant that Congress should ban stock trading — not just for lawmakers but for the president and judiciary too, writing on social media on Monday: \"Ban stock trading across ALL branches of government.\" https://t.co/Jjzh9H57nO https://t.co/EHU5GlUUF7",
+   "url": "https://x.com/CNNPolitics/status/2131358409685434417",
+   "likes": 53,
+   "reposts": 14,
+   "ts": "2026-12-11T12:00:18.000Z"
+  },
+  {
+   "handle": "NateSilver538",
+   "name": "Nate Silver",
+   "lean": "analyst",
+   "role": "Silver Bulletin forecaster",
+   "text": "Some extended-play thoughts on where the left goes for 2028 after the AOC news. Honestly, I think the third scenario is the most likely one: there isn't a superstar but the rest of the field shifts a little bit left to fill the gap. https://t.co/endd6sLlu1",
+   "url": "https://x.com/NateSilver538/status/2131084079101563026",
+   "likes": 405,
+   "reposts": 13,
+   "ts": "2026-12-10T17:50:12.000Z"
+  },
+  {
+   "handle": "MattYglesias",
+   "name": "Matthew Yglesias",
+   "lean": "left",
+   "role": "Slow Boring, center-left",
+   "text": "Special property tax breaks for senior citizens aren't just bad fiscal policy, they contribute to misallocation of the housing stock where empty nesters have spare bedrooms and young couples struggle to find homes conducive to having kids. \n\nhttps://t.co/0e86RoK9O6 https://t.co/wNbVQq03iZ",
+   "url": "https://x.com/mattyglesias/status/2131364609579700409",
+   "likes": 929,
+   "reposts": 94,
+   "ts": "2026-12-11T12:24:56.000Z"
+  },
+  {
+   "handle": "guypbenson",
+   "name": "Guy Benson",
+   "lean": "right",
+   "role": "Fox News",
+   "text": "Horrific recent incidents have thrust the issue of crime back into the political spotlight — from tonight’s panel: https://t.co/8dgHiJRoqU",
+   "url": "https://x.com/guypbenson/status/2131221530168136041",
+   "likes": 79,
+   "reposts": 12,
+   "ts": "2026-12-11T02:56:23.000Z"
+  },
+  {
+   "handle": "politico",
+   "name": "POLITICO",
+   "lean": "center",
+   "role": "Politics news",
+   "text": "Newsom sets out new AI safety measures in final days of office https://t.co/LlrG1L8TIJ",
+   "url": "https://x.com/politico/status/2131357374933835844",
+   "likes": 29,
+   "reposts": 11,
+   "ts": "2026-12-11T11:56:11.000Z"
+  },
+  {
+   "handle": "kkondik",
+   "name": "Kyle Kondik",
+   "lean": "analyst",
+   "role": "Sabato's Crystal Ball",
+   "text": "LePage (R) flipping ME-2 cost Dems what would've been their 26th House delegation.\n\nHowever, it's all academic for the time being - this just matters if no one got to 270 electoral votes in 2028. \n\nPresumably in such a close elex, Rs would be making up major ground in the House https://t.co/1v9foBbEKF",
+   "url": "https://x.com/kkondik/status/2131090998713516096",
+   "likes": 221,
+   "reposts": 15,
+   "ts": "2026-12-10T18:17:42.000Z",
+   "race": "house-control"
+  },
+  {
+   "handle": "axios",
+   "name": "Axios",
+   "lean": "center",
+   "role": "News",
+   "text": "🤖 Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. security clearance because of their backgrounds or unconventional lifestyles, industry and government sources tell Axios. https://t.co/qhO8IVtbFI",
+   "url": "https://x.com/axios/status/2131355746126409842",
+   "likes": 32,
+   "reposts": 19,
+   "ts": "2026-12-11T11:49:43.000Z"
   },
   {
    "handle": "CookPolitical",
@@ -228,18 +374,6 @@
    "likes": 315,
    "reposts": 40,
    "ts": "2026-12-09T15:09:27.000Z"
-  },
-  {
-   "handle": "DecisionDeskHQ",
-   "name": "Decision Desk HQ",
-   "lean": "analyst",
-   "role": "Results & forecast",
-   "text": "Decision Desk HQ projects Nicholas LaLota wins the New York US House 1 General Election\n\n#DecisionMade: 8:44 AM EST\n\nFollow live results here: https://t.co/L2exbkSbcZ https://t.co/ZpZ9pCgxiR",
-   "url": "https://x.com/DecisionDeskHQ/status/2130660043439878226",
-   "likes": 368,
-   "reposts": 25,
-   "ts": "2026-12-09T13:45:14.000Z",
-   "race": "house-control"
   },
   {
    "handle": "DecisionDeskHQ",
@@ -361,72 +495,6 @@
    "likes": 213,
    "reposts": 47,
    "ts": "2026-12-10T13:05:04.000Z"
-  },
-  {
-   "handle": "EWErickson",
-   "name": "Erick Erickson",
-   "lean": "right",
-   "role": "Conservative commentator",
-   "text": "I remember a few weeks ago when the Vice President said socialism was about transgender issues. https://t.co/tgZjeq0GwQ",
-   "url": "https://x.com/EWErickson/status/2131022588944187475",
-   "likes": 123,
-   "reposts": 11,
-   "ts": "2026-12-10T13:45:52.000Z"
-  },
-  {
-   "handle": "EWErickson",
-   "name": "Erick Erickson",
-   "lean": "right",
-   "role": "Conservative commentator",
-   "text": "Lots of people in the Trump Administration talk about helping young men and reject calls to have them pull themselves up by their own bootstraps.  But, ironically, the Trump administration has made cryptocurrency a priority, and the President's family has profited handsomely from",
-   "url": "https://x.com/EWErickson/status/2131021106983395814",
-   "likes": 70,
-   "reposts": 11,
-   "ts": "2026-12-10T13:39:59.000Z"
-  },
-  {
-   "handle": "politico",
-   "name": "POLITICO",
-   "lean": "center",
-   "role": "Politics news",
-   "text": "“You can’t speak about 21 drones on the territory of Poland like an accident.”\n\nIn an interview with our @DashaBurns, Ukrainian President Zelenskyy says Putin is “testing” NATO with Russian missiles that struck Polish territory.\n\nRegister to watch the full #POLITICO28 gala here: https://t.co/4ZdHUzSPS7",
-   "url": "https://x.com/politico/status/2131020114656911430",
-   "likes": 33,
-   "reposts": 13,
-   "ts": "2026-12-10T13:36:02.000Z"
-  },
-  {
-   "handle": "axios",
-   "name": "Axios",
-   "lean": "center",
-   "role": "News",
-   "text": "⛔️ The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that national security officials worry are highly vulnerable to hacking or espionage, multiple officials told Axios.\n https://t.co/N9ffqoTlgz",
-   "url": "https://x.com/axios/status/2131004828872544747",
-   "likes": 19,
-   "reposts": 7,
-   "ts": "2026-12-10T12:35:18.000Z"
-  },
-  {
-   "handle": "axios",
-   "name": "Axios",
-   "lean": "center",
-   "role": "News",
-   "text": "U.S. inflation cools sharply as gasoline prices drop https://t.co/JBZZJEijqu",
-   "url": "https://x.com/axios/status/2131022372513673683",
-   "likes": 10,
-   "reposts": 3,
-   "ts": "2026-12-10T13:45:00.000Z"
-  },
-  {
-   "handle": "politico",
-   "name": "POLITICO",
-   "lean": "center",
-   "role": "Politics news",
-   "text": "How Nvidia and Microsoft rallied tech execs against new AI rules https://t.co/GFgu8VpfJs",
-   "url": "https://x.com/politico/status/2130996502789054882",
-   "likes": 8,
-   "reposts": 3,
-   "ts": "2026-12-10T12:02:12.000Z"
   }
  ]
 }
