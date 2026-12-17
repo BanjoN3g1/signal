@@ -1,17 +1,5 @@
 {
  "stories": {
-  "438fb86eaa81": [
-   {
-    "handle": "MFT_Get_Funded",
-    "name": "Miami Futures Trader",
-    "text": "Tesla Cybercabs Disrupt Miami Rideshare With Flat $5 Fares\n\nTesla’s purpose-built, steering-wheel-free Cybercabs are now operating in Miami Beach and across a broader Miami service area through the Robotaxi app, offering a flat $5 fare. The launch of the initial fleet of roughly",
-    "url": "https://x.com/MFT_Get_Funded/status/2133079358755537056",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-12-16T05:58:44.000Z",
-    "note": "Cybercab rollout in Miami with flat $5 fares"
-   }
-  ],
   "2a14a0dcee7e": [
    {
     "handle": "SpaceAlphaX11",
@@ -32,48 +20,6 @@
     "reposts": 8,
     "ts": "2026-12-15T20:04:00.000Z",
     "note": "Goldman sees orbital compute starting 2029, part of the bull narrative"
-   }
-  ],
-  "345011e6a3a7": [
-   {
-    "handle": "DeItaone",
-    "name": "*Walter Bloomberg",
-    "text": "$NVDA  - BANK OF AMERICA CUTS NVIDIA PRICE TARGET TO $180 FROM $280\n\nBofA Securities lowered its Nvidia price target by 36% to $180, while maintaining its Buy rating.\n\nAnalyst Vivek Arya warns that management scrutiny, financial reporting concerns, growing competition from custom",
-    "url": "https://x.com/DeItaone/status/2132443734520299904",
-    "likes": 583,
-    "reposts": 70,
-    "ts": "2026-12-14T11:52:59.000Z",
-    "note": "BofA cuts NVDA PT 36% to $180 (keeps Buy): the sell-side catching up to the AI-semis drawdown."
-   },
-   {
-    "handle": "KobeissiLetter",
-    "name": "The Kobeissi Letter",
-    "text": "BREAKING: US stock market futures open higher as investors prepare for economic data and US Commerce Secretary Lutnick's Senate testimony on Nvidia, $NVDA:\n\n1. S&P 500: +0.5%\n2. Nasdaq 100: +0.4%\n3. Dow Jones: +0.5%\n4. Volatility Index: -4.5%\n\nMarkets also await Oracle's, $ORCL, earnings on Monday.",
-    "url": "https://x.com/KobeissiLetter/status/2132254401230180430",
-    "likes": 2395,
-    "reposts": 135,
-    "ts": "2026-12-13T23:20:39.000Z",
-    "note": "Futures setup ahead of Lutnick's Senate testimony on Nvidia, a policy overhang on the group."
-   },
-   {
-    "handle": "trevornoren",
-    "name": "Trevor Noren",
-    "text": "FT: \"Borrowing against the chips powering the AI boom has surpassed $200bn as AI groups and upstart cloud providers turn to debt to pay for processors from Nvidia and Google. Chip-backed debt has become one of the fastest-growing corners of AI infrastructure spending, with the total value of such deals reaching $232bn by December, according to FT calculations. Almost all of that money has been raised this year...The surge in borrowing comes on top of the hundreds of billions of dollars already raised to build the data centres that house the semiconductors. JPMorgan analysts expect the money needed to finance chips to “increase dramatically” in coming years, reaching four times that needed for data centres by 2031...The growth shows how leverage is building up across the AI infrastructure boom, with chip-backed debt tied to the build-out’s fastest-depreciating asset. The arrangements risk leaving lenders exposed if demand for computing power or AI models falls short of expectations and the chips lose value.\"\n\nAs I argue in my next report—\"Best Ideas: 2027\", which I'll release next week (learn more about our reports here: https://t.co/Wgwz2xnvR6)—believe next year will prove the first since ChatGPT launched in which CAPEX will fall below expectations. Countless times of late, I've heard analysts and pundits claim that CAPEX pullback-risk is “priced in” given the compression of tech forward P/Es. This strikes me as foolish. Yes, forward P/Es of the information technology and communication services sectors have fallen roughly eleven and seven points this year, respectively, and now trade below sectors like staples and healthcare. Yet, as the FT summed up in late November: “Unlike in 2001, we are not now and have never really been in a valuation bubble. We’re in an earnings bubble…If earnings normalize at all, these stocks have a long way to fall.” Understanding the trajectory of CAPEX, not the trajectory of forward-earnings relativity is the key to mitigating AI risk moving forward.\n\nChip-backed debt is just another card in the systemic-level AI CAPEX house of cards that's been built up. The report dives deep into how I believe investors should position today to mitigate the risk of that house falling. Can you afford to get the big picture wrong? Don't hesitate to reach out if you're interested in learning more about Sage Road Research.",
-    "url": "https://x.com/trevornoren/status/2132317744989405318",
-    "likes": 14,
-    "reposts": 2,
-    "ts": "2026-12-14T03:32:21.000Z",
-    "note": "FT: borrowing against AI chips tops $200B. The neocloud financing worry behind the selloff."
-   },
-   {
-    "handle": "pequityresearch",
-    "name": "P Equity Research 📰",
-    "text": "Citi: AI Spending\n\n> Citi’s AI team raised global AI capex projections post-3Q earnings to $1.68T in 2027E (+64% YoY) and $2.13T in 2028E (+27% YoY)—driven by higher capex/cloud revenue assumptions for Google, AWS, Meta, and Azure, plus updated SpaceX AI spending estimates—yet AI infrastructure stocks (especially semiconductors) are under pressure as focus shifts from demand to deployment risk.\n\n> Near-term 2027 demand looks largely committed, so investors are focused on 2028 order visibility and backlog conversion, particularly for suppliers tied to greenfield AI builds and neocloud customers.\n\n> Neocloud caution, permitting delays, and pushback against new data centers—especially in Texas (projected to hold 30–40% of future U.S. data center capacity) and amplified post-Texas gubernatorial election—could slow buildouts and threaten the domestic pipeline if a moratorium emerges.\n\n>  Citi’s U.S. Equity Strategist notes that permitting delays and buildout pushback are generally negative for component/infrastructure suppliers (semiconductors, hardware, select industrials), while favoring hyperscalers with substantial existing installed capacity and lower incremental capital needs.\n\n$NVDA $NBIS $CRWV $GOOGL $AMZN $META",
-    "url": "https://x.com/pequityresearch/status/2132188808410009686",
-    "likes": 88,
-    "reposts": 11,
-    "ts": "2026-12-13T19:00:00.000Z",
-    "note": "Counterpoint: Citi raises AI capex forecasts to $1.68T in 2027E (+64% y/y)."
    }
   ],
   "293b2a9822ae": [
@@ -141,6 +87,26 @@
    }
   ],
   "ffda7310c9c9": [
+   {
+    "handle": "BullRush__",
+    "name": "BullRush",
+    "text": "Bernstein: The peak AI capex debate is increasingly driving the semiconductor cycle. Investors are questioning earnings beyond 2027, even as companies continue to see improving orders, lead times and outlooks.\n\nAn interesting point from Stacy Rasgon's Dec 15 Bernstein note: “we are hearing more and more of a desire from investors to see estimate cuts.”\n\nThat psychology isn't unusual in a semi cycle, but stocks appear to be anticipating it much earlier this time, with numbers an order of magnitude larger than in previous cycles.\n\nThe problem is that analysts can cut their estimates whenever they want. Semiconductor companies can't necessarily do the same, as 2027 looks largely locked in and demand indicators are still improving.\n\nBernstein thinks the sector needs more clarity on 2028 before it can recover, but companies themselves may not have that visibility until H2'27. Whether 2028 turns out better or worse than expected, semis could remain volatile for some time.\n\nAgainst this backdrop, Rasgon sees spending from frontier labs as potentially more durable.\n\n→ $AVGO remains the top pick ($475 PT). Anthropic and OpenAI should account for 50% and 25% of FY28 AI revenues, respectively. Rasgon expects the labs to keep investing until they either run out of money or achieve their ultimate AI ambitions, with Anthropic's IPO making the former scenario less likely in the near term.\n\nGoogle now represents only ~15% of Broadcom's projected 2028 data center GW demand. Potential ASIC share losses to MediaTek appear fully reflected in estimates and matter less than they used to. Bernstein models $31.69 in FY28 EPS.\n\n→ $NVDA ($200 PT). Rasgon: “We would probably hold our nose and own NVDA.” He expects headline risk to intensify as investigations continue, particularly once Democrats take control of Congress in January. He describes some recent media coverage as “journalistic malpractice” and remains unconvinced that Nvidia broke any laws or deliberately circumvented export controls.\n\nAt 7.2x FY28 EPS, Bernstein believes severe scenarios are already priced in, although the stock could remain under pressure until the uncertainty subsides. Its model still projects nearly $1T in revenue by FY29, including $959B from data centers.\n\n→ $AMD ($650 PT). CPU revenues could double in 2027 on agentic AI demand, while GPU revenues could nearly triple with OpenAI, Meta and Anthropic. The first two deals are largely funded through previously granted warrants. Share gains could help defend the multiple.\n\n→ $INTC. Rasgon is more positive on Intel's server CPU business than he has been in some time, but execution issues and PC weakness are taking some of the shine off the Lip-Bu Tan turnaround. Market Perform maintained.\n\n→ On semicap, the pullback has made valuations more attractive as Bernstein expects data center buildouts to continue. The buy side is already looking at ~$300B of WFE in 2028. That isn't implausible, but cleanroom constraints leave little room for further upward revisions.\n\nThe difficulty with this cycle is that investors want an earnings reset, while companies have yet to see the deterioration in demand that would justify one.",
+    "url": "https://x.com/BullRush__/status/2133303993338155383",
+    "likes": 129,
+    "reposts": 14,
+    "ts": "2026-12-16T20:51:21.000Z",
+    "note": "Bernstein frames the semis cycle as a 'peak AI capex' debate — the key bear/bull question behind today's moves."
+   },
+   {
+    "handle": "HeyAlvaAI",
+    "name": "Alva",
+    "text": "Anthropic is lining up a $17B debt deal just to buy Nvidia chips.\n\nGoldman, Apollo, and Blackstone are in talks. It would be the first transaction under Nvidia’s $500B partnership.\n\nModerately bullish for $ANT near-term: less dilution, more capacity. But it also highlights one of the biggest long-term risks in the story: the sheer scale of its infrastructure commitments.\n\nThe structure of this financing tells you a lot about how Anthropic plans to fund the buildout.\n\nWhy it’s bullish for ANT\n• Less potential shareholder dilution (debt instead of more equity)\n• Serious institutional interest in funding the infrastructure build\n• More capacity to monetize Claude if they’re currently compute-constrained\n• Potential to improve economics vs pure cloud markups (if utilization stays high)\n\nThe concern\nFrom the IPO prospectus: total purchase and lease commitments are $900.9B. Of that, $451.6B is expected by the end of 2030, and $70.7B is due within 12 months of September 30, 2026. This proposed financing is $17B.\n\nSome of these commitments extend to 2045. They aren’t all outstanding debt, and the $17B could cover existing commitments. Still, the scale is extreme.\n\nMy biggest takeaway\nAnthropic is increasingly taking on the financial characteristics of an infrastructure-intensive business alongside its software economics. That creates substantial operating leverage in both directions.\n\n• Bull case: Claude demand grows faster than infrastructure costs, utilization remains high, and debt financing accelerates earnings growth without significant dilution.\n\n• Bear case: AI pricing compresses, enterprise adoption slows, and Anthropic is stuck servicing enormous fixed infrastructure obligations while its chips depreciate.\n\nThe single most important detail I want to see is whether this is non-recourse, asset-backed financing or debt guaranteed directly by Anthropic. \n\nEven with non-recourse financing, minimum payment guarantees could leave shareholders economically exposed.\n\nI’d be considerably more bullish if Anthropic secures attractive financing against contracted customer demand with limited corporate guarantees.\n\nFor now, I’d consider this a positive development for ANT’s growth ambitions, but insufficient reason to raise its valuation multiple. \n\nThe test is how much incremental gross profit Anthropic can generate for every dollar of compute it finances.",
+    "url": "https://x.com/HeyAlvaAI/status/2133249139685109777",
+    "likes": 7,
+    "reposts": 0,
+    "ts": "2026-12-16T17:13:23.000Z",
+    "note": "Reported $17B Anthropic debt deal to buy Nvidia chips (Goldman, Apollo, Blackstone) — vendor-financing angle for the AI capex trade."
+   },
    {
     "handle": "gnoble79",
     "name": "George Noble",
@@ -214,114 +180,6 @@
     "note": "Pre-print setup: the four signals (OCI growth, backlog, capex/financing, AI demand) the market was keying on"
    }
   ],
-  "8169c2fe85ed": [
-   {
-    "handle": "Sam_Badawi",
-    "name": "Sam Badawi",
-    "text": "Bank of America upgraded Marvell $MRVL from Neutral to Buy with a $200 price target.\n\nThe stock is up 6% and almost back at $160.\n\nIt says networking and electro-optics could grow faster than compute and memory in AI data centers. https://t.co/uX0xmGHN6B",
-    "url": "https://x.com/Sam_Badawi/status/2132489387804160404",
-    "likes": 51,
-    "reposts": 0,
-    "ts": "2026-12-14T14:54:24.000Z",
-    "note": "BofA's thesis: networking and electro-optics could outgrow compute and memory inside AI data centers"
-   },
-   {
-    "handle": "steady_profits",
-    "name": "James Woolley",
-    "text": "Bank of America have named their top 5 chip stocks for 2027:\n\n- Broadcom $AVGO ($425 price target)\n- Marvell $MRVL ($200 price target)\n- Coherent $COHR ($325 price target)\n- Micron $MU ($1,550 price target)\n- Synopsys $SNPS ($600 price target)\n\nI'm a little surprised that $NVDA",
-    "url": "https://x.com/steady_profits/status/2132536099348037750",
-    "likes": 28,
-    "reposts": 0,
-    "ts": "2026-12-14T18:00:01.000Z",
-    "note": "BofA's top 5 chips for 2027 (AVGO, MRVL, COHR, MU, SNPS), with NVDA notably left off"
-   },
-   {
-    "handle": "Kalshi_Finance",
-    "name": "Kalshi Finance",
-    "text": "JUST IN: Bank of America upgrades Marvell to Buy from Neutral with a $200 price target\n\n$MRVL jumps over 5% on the day https://t.co/TRH56VK0jn",
-    "url": "https://x.com/Kalshi_Finance/status/2132515347324690520",
-    "likes": 102,
-    "reposts": 7,
-    "ts": "2026-12-14T16:37:33.000Z",
-    "note": "Most-shared print of the upgrade: Buy, $200 PT, stock +5% on the day"
-   }
-  ],
-  "ec9b778d91bd": [
-   {
-    "handle": "DavidSacks",
-    "name": "David Sacks",
-    "text": "On 60 Minutes, Dario presented Recursive Self-Improvement as a civilizational risk justifying industry-wide regulation. A lot of safety advocates agree with this. Even I agree that full RSI would be worrisome. \n\nBut this is not how Anthropic presented RSI on its IPO roadshow. It celebrated the fact that each version of Claude makes the next one better and marketed RSI (“closing the loop”) as a moat that prevents competitors from catching up. Its S-1 called it “one of the most significant structural advantages in frontier AI.”\n\nSo when it speaks to investors, Anthropic describes RSI as a unique, compounding competitive advantage. But when it speaks to policymakers and the media, RSI is a shared hazard that needs to be regulated. Its thresholds (such as 10^25 FLOPs) would sweep in many companies nowhere near the frontier. \n\nIf Anthropic only wanted to regulate itself and a few other Big Tech companies truly at the frontier of model development, that would be one thing. But given their desire to sweep in the larger ecosystem, their hypocrisy needs to be called out.",
-    "url": "https://x.com/DavidSacks/status/2132598054641705316",
-    "likes": 10004,
-    "reposts": 1415,
-    "ts": "2026-12-14T22:06:12.000Z",
-    "note": "Sacks says Anthropic sells 'recursive self-improvement' as a moat in its S-1 but as a risk on 60 Minutes. Same RSI story Micron's CEO uses for memory demand"
-   },
-   {
-    "handle": "intelfabs",
-    "name": "John Intel",
-    "text": "Morgan Stanley cuts $MU price target to $1080\n\nHBM prices could double in 2027.\n\nHBM prices haven't risen as quickly as regular DRAM prices in 2026 because many contracts were signed about a year ago, before memory prices surged.\n\nThis could give Micron a major earnings boost.",
-    "url": "https://x.com/intelfabs/status/2132656230141419857",
-    "likes": 7,
-    "reposts": 1,
-    "ts": "2026-12-15T01:57:22.000Z",
-    "note": "MS sees HBM prices possibly doubling in 2027 as old contracts reprice, upside to Micron earnings"
-   }
-  ],
-  "211dca66bbd7": [
-   {
-    "handle": "Barbxio",
-    "name": "Barb",
-    "text": "$NVDA  just hit a new 52-week low.\n\nPeople calling the end of the AI trade must be pretty happy right now.\n\nBut how many AI companies can realistically move away from Nvidia GPUs in 2027?\n\nI think Nvidia will remain a big part of AI infrastructure for years.\n\nI don't think this sell-off is driven by weaker demand for Nvidia GPUs.\n\nWhat do you guys think?",
-    "url": "https://x.com/Barbxio/status/2132211457186050509",
-    "likes": 26,
-    "reposts": 1,
-    "ts": "2026-12-13T20:30:00.000Z",
-    "note": "NVDA at a 52-week low; the bull case is that this is rotation, not weaker GPU demand"
-   },
-   {
-    "handle": "steady_profits",
-    "name": "James Woolley",
-    "text": "Bank of America have named their top 5 chip stocks for 2027:\n\n- Broadcom $AVGO ($425 price target)\n- Marvell $MRVL ($200 price target)\n- Coherent $COHR ($325 price target)\n- Micron $MU ($1,550 price target)\n- Synopsys $SNPS ($600 price target)\n\nI'm a little surprised that $NVDA",
-    "url": "https://x.com/steady_profits/status/2132536099348037750",
-    "likes": 28,
-    "reposts": 0,
-    "ts": "2026-12-14T18:00:01.000Z",
-    "note": "Sell-side tell: BofA's 2027 chip picks skip Nvidia for networking/optics and memory"
-   }
-  ],
-  "39b8fde33b81": [
-   {
-    "handle": "Cap_Shield75",
-    "name": "Michael",
-    "text": "$GS ClickHouse raised $500 million in a Series E round led by Goldman Sachs at a $25 billion valuation—a 67% surge in under a year—while adding Palo Alto Networks CEO Nikesh Arora to its board to accelerate enterprise AI data consolidation. https://t.co/7w2wfCRi1y",
-    "url": "https://x.com/Cap_Shield75/status/2132495523177472338",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-12-14T15:18:47.000Z",
-    "note": "Goldman-led $500M Series E at $25B (+67% in under a year); Nikesh Arora joins the board"
-   },
-   {
-    "handle": "jiahanjimliu",
-    "name": "Jim Liu",
-    "text": "$NBIS: Clickhouse $500m Series E at $25B Valuation\n\nCongrats to $NBIS on Clickhouse's $500m Series E raise. NBIS previously owned 28% stake in Clickhouse before Series C and has not participated in further funding round of Series D and E. However, even without participation, $NBIS owns approximately 26% of Clickhouse which implies a 6.6B stake at private valuations.",
-    "url": "https://x.com/jiahanjimliu/status/2132546127975403674",
-    "likes": 112,
-    "reposts": 7,
-    "ts": "2026-12-14T18:39:52.000Z",
-    "note": "Public-market angle: Nebius owns ~26% of ClickHouse, about $6.6B at the new mark"
-   },
-   {
-    "handle": "BKad2005",
-    "name": "B Kad",
-    "text": "Most of us have no idea where exactly $NBIS's stake of @ClickHouseDB is likely at now, so I did the math for it.\nAfter accounting for every raise in it’s past including today, $NBIS $50M follow on and likely cumulative SBC dilution, $NBIS owns an estimated  ~24.76% of ClickHouse worth ~$6.19B (~$24.38/share of $NBIS). Here are the steps to get there.\n\n1/ Audited Base (FY24 20-F): 28.00%\nConfirmed post spinout and Series B extension baseline ($89.7M GAAP carrying value).\n\n2/ May 2025 Series C ($350M at $6.35B post): 27.24%\n$6.0B pre-money valued Nebius's 28% at $1.68 Bil and $NBIS invested $50.0M cash (verified via FY25 20-F).\n($1680M + $50M) / $6350M = 27.24%.\n\n3/ Oct 2025 Series C Ext. + FY25 Net SBC: 26.42%\nNon-participating in the institutional extension (~$125M at ~$7.0B post, -1.79%) plus ~1.25% net option pool and SBC creep.\n27.24% x 0.9821 x 0.9875 = 26.42%.\n\n4/ Jan 2026 Series D ($400M at $15.0B post): 25.72%\n$14.6B pre money with zero $NBIS participation (-2.67% dilution).\n26.42% x (14.6 / 15.0) = 25.72% (marked at $1517.7M GAAP in Q1'26 6-K).\n\n5/ FY26 Net SBC / Pool Refresh: 25.27%\nScaling toward $500M ARR with senior hires and board additions (~1.75% net share creep).\n25.72% x 0.9825 = 25.27%.\n\n6/ Dec 2026 Series E ($500M at $25.0B post): 24.76%\n$24.5B pre-money with zero Nebius participation (-2.00% dilution).\n25.27% x (24.5 / 25.0) = 24.76%.\n\nWhat this means for $NBIS valuation:\n\n1/ Headline look through value: ~$6.19B (~$24.38 per basic $NBIS share)\n2/ Expected GAAP carrying value: ~$2.40B (ASC 321 OPM back solve clears at ~39% of headline due to ~$1.55B+ in senior liquidation preferences and DLOM)\n3/ Implied non cash pre-tax gain: ~$860M-$930M once booked\nEven after ~324 bps of net dilution since 2024, ClickHouse alone backstops a massive chunk of $NBIS's enterprise value.\n\nWhat this means for next quarter's (Q4 2026) GAAP earnings:\n\n1/ Mandatory Q4 mark up: Because the $25B Series E closed on Dec 14, 2026, it triggers an observable price remeasurement under ASC 321 for Q4 2026 results.\n\n2/ Massive GAAP EPS swing: Booking an estimated ~$860M-$930M non cash pretax gain easily absorbs quarterly interest expense (~$112.5M in Q3 2026) and flips next quarter's GAAP net income and EPS sharply positive (~$2.80-$3.60+ per share), repeating the Q1 2026 Series D playbook ($780.6M gain).\n\n3/ Core operations unchanged: Because ASC 321 mark ups sit below operating income as non-operating other income, they do not change AI cloud operating margins, Adjusted EBITDA, or management's timeline to reach core pre tax breakeven in Q4 2027 yet still could have a illusionary positive impact on the stock considering this stake is being priced at 0 regardless considering  where $NBIS trades right now. \n\nNote : Above numbers are strictly estimates and are not reported numbers.",
-    "url": "https://x.com/BKad2005/status/2132525401066946580",
-    "likes": 45,
-    "reposts": 5,
-    "ts": "2026-12-14T17:17:30.000Z",
-    "note": "Walks through the dilution math from each round to get to Nebius' stake (~$24/NBIS share)"
-   }
-  ],
   "9669b10b4f96": [
    {
     "handle": "BiyaPay",
@@ -364,78 +222,68 @@
     "note": "Concise summary of terms with an unnamed US AI company"
    }
   ],
-  "88c4bc4f57b9": [
+  "339103b8e61d": [
    {
-    "handle": "ZeekTyt",
-    "name": "Zeek | Insights 📊",
-    "text": "The Pentagon is seeking about $50B in additional AI funding, mostly for computing capacity, according to The Washington Post.\n\nThe request would help pay for both cloud compute and classified data center capacity. \n\n$NBIS $CRWV $IREN $SPCX https://t.co/YBy7vwkX68",
-    "url": "https://x.com/ZeekTyt/status/2133092600181854266",
-    "likes": 5,
-    "reposts": 0,
-    "ts": "2026-12-16T06:51:21.000Z",
-    "note": "Source recap: WaPo says ~$50B, mostly compute, cloud plus owned capacity"
+    "handle": "kaitlancollins",
+    "name": "Kaitlan Collins",
+    "text": "After mentioning his texts with Jensen Huang, Sen. Tim Scott asks Secretary Lutnick to make all his communications with Jensen Huang and Nvidia public. He says yes, he will.",
+    "url": "https://x.com/kaitlancollins/status/2133570369944699102",
+    "likes": 439,
+    "reposts": 32,
+    "ts": "2026-12-17T14:29:50.000Z",
+    "note": "Even GOP Sen. Tim Scott wants Lutnick's Jensen Huang comms made public — bipartisan pressure on Nvidia/Commerce."
    },
    {
-    "handle": "marketsday",
-    "name": "Markets Today",
-    "text": "Trump Administration Requests  $50 Billion in Additional Pentagon Funding for Classified Military &amp; Intelligence AI Computing — December 16, 2026\n\n🔹  $50 Billion Pentagon AI Compute Request: The Trump administration has asked Congress for approximately  $50 billion in additional",
-    "url": "https://x.com/marketsday/status/2133122963306422311",
-    "likes": 1,
-    "reposts": 0,
-    "ts": "2026-12-16T08:52:00.000Z",
-    "note": "Detail on the classified military/intel AI compute request"
+    "handle": "C__Herridge",
+    "name": "Catherine Herridge",
+    "text": ".@howardlutnick confirms draft licenses shared, commits sharing his communications with @JensenHuang \n\n- Says NVIDIA General Counsel shared licenses with Chinese companies. \n\n- Lutnick explained the process is that licenses are shared with industry \n– the draft license then subject to interagency review with department of war,  energy and state \n\n@Lutnick tells senators,  \"Not how Jensen Huang hoped...very narrow\"\n\n- I got a text from Jensen Huang,  \"40 billion sales gone because of your licenses, He hated our licenses\"",
+    "url": "https://x.com/C__Herridge/status/2133570743023632591",
+    "likes": 105,
+    "reposts": 31,
+    "ts": "2026-12-17T14:31:19.000Z",
+    "note": "Lutnick confirms draft licenses were shared and commits to releasing his Huang communications."
    },
    {
-    "handle": "Bearlovesbull",
-    "name": "Bearlovesbull",
-    "text": "🚨 $NVDA $PLTR $AMD $MU: THE PENTAGON'S $50 BILLION AI COMPUTE REQUEST WILL UNLOCK AN ENTIRELY NEW AI INFRASTRUCTURE SPENDING CYCLE.\n\nNational Security is acting fast !\n\nSo the Pentagon is reportedly seeking $50 billion to expand computing capacity across classified U.S. military https://t.co/pVcd9wnbEY",
-    "url": "https://x.com/Bearlovesbull/status/2133173897532977584",
-    "likes": 43,
-    "reposts": 6,
-    "ts": "2026-12-16T12:14:24.000Z",
-    "note": "Retail read-through to NVDA/PLTR/AMD/MU (bullish, take with salt)"
+    "handle": "FirstSquawk",
+    "name": "First Squawk",
+    "text": "LUTNICK: GOT A TEXT FROM JENSEN HUANG ABOUT LICENSES; SAYS JENSEN HUANG COMPLAINED ABOUT LICENSES; HUANG SAID LOST $40B OF SALES DUE TO LICENSES",
+    "url": "https://x.com/FirstSquawk/status/2133570005552038005",
+    "likes": 20,
+    "reposts": 2,
+    "ts": "2026-12-17T14:28:23.000Z",
+    "note": "Huang told Lutnick export licenses cost Nvidia ~$40B in sales — China exposure in a number."
+   },
+   {
+    "handle": "atrupar",
+    "name": "Aaron Rupar",
+    "text": "Warren: \"Lutnick's family business, Cantor Fitzgerald, stands to make money from Nvidia directly or indirectly in multiple ways. His family business makes money from financing the data center companies that rely on Nvidia chips ... \" https://t.co/GLwSlSyVIJ",
+    "url": "https://x.com/atrupar/status/2133567308425515500",
+    "likes": 258,
+    "reposts": 89,
+    "ts": "2026-12-17T14:17:40.000Z",
+    "note": "Warren presses on Cantor Fitzgerald's potential financial ties to Nvidia — conflict-of-interest thread from the hearing."
    }
   ],
-  "5c94894047b2": [
+  "59d33d0180dc": [
    {
-    "handle": "BacklogAlpha",
-    "name": "Backlog Alpha",
-    "text": "🚨 WHY IS UBER STOCK COLLAPSING? IS WALL STREET RIGHT TO PANIC?\n\n$UBER closed at $57.61 yesterday, falling another 4.35% and trading approximately 35% below its 52-week high.\n\nBut is Uber’s business actually deteriorating, or is Wall Street pricing in a future that hasn’t https://t.co/gPJOYtGhV5",
-    "url": "https://x.com/BacklogAlpha/status/2133102327175193025",
-    "likes": 15,
+    "handle": "business",
+    "name": "Bloomberg",
+    "text": "Today in Bloomberg Deals: Rounding up another year of blockbuster M&amp;A, UK clears BT-TalkTalk takeover and AppLovin agrees to buy Criteo https://t.co/s4u19lwFRD",
+    "url": "https://x.com/business/status/2133470003735265632",
+    "likes": 3,
     "reposts": 1,
-    "ts": "2026-12-16T07:30:00.000Z",
-    "note": "Price action context: UBER at $57.61, ~35% off highs on robotaxi fears"
+    "ts": "2026-12-17T07:51:01.000Z",
+    "note": "Bloomberg Deals flags AppLovin–Criteo among the day's notable M&A."
    },
    {
-    "handle": "_Investinq",
-    "name": "StockMarket.News",
-    "text": "Goldman just started covering $ANT with a Buy and a $164 target, and its own tech lead still likes three other stocks more\n\n\"We actually had Amazon, Uber, and SpaceX ahead of Anthropic from a risk reward standpoint\"\n\nEric Sheridan, who leads Goldman's tech, media and telecom https://t.co/sIyvcgHeR1",
-    "url": "https://x.com/_Investinq/status/2132667477801017732",
-    "likes": 4,
+    "handle": "EvanKirstel",
+    "name": "Evan Kirstel #B2B #TechFluencer",
+    "text": "AppLovin made a binding offer for Paris based Criteo at $27.50 a share, about $1.5B total. It's AppLovin's way into Europe. Criteo's retail media business is the real prize, since retailers are sitting on a ton of first party shopper data. Ad tech keeps shrinking down to a few big AI driven players. Let's discuss @AppLovin and @Criteo on @techimpactTV\nhttps://t.co/abExanH5aS",
+    "url": "https://x.com/EvanKirstel/status/2133442081138090156",
+    "likes": 1,
     "reposts": 0,
-    "ts": "2026-12-15T02:42:04.000Z",
-    "note": "Goldman's tech lead ranks Amazon, Uber, SpaceX ahead of Anthropic"
-   },
-   {
-    "handle": "CatLadyCapital",
-    "name": "Danie",
-    "text": "\"Uber is going bankrupt\" say what?! 🤯\n\nWith $UBER hitting 52-week lows around $61 on robotaxi panic, the bear narrative is loud. But let's separate stock price fear from financial reality.\n\n1/ Cash flow machine, not a sinking ship.\n\nBankrupt companies bleed cash. Uber just",
-    "url": "https://x.com/CatLadyCapital/status/2132593394467901606",
-    "likes": 36,
-    "reposts": 2,
-    "ts": "2026-12-14T21:47:41.000Z",
-    "note": "Counter to the robotaxi-bankruptcy bear case"
-   },
-   {
-    "handle": "MFT_Get_Funded",
-    "name": "Miami Futures Trader",
-    "text": "Tesla Cybercabs Disrupt Miami Rideshare With Flat $5 Fares\n\nTesla’s purpose-built, steering-wheel-free Cybercabs are now operating in Miami Beach and across a broader Miami service area through the Robotaxi app, offering a flat $5 fare. The launch of the initial fleet of roughly",
-    "url": "https://x.com/MFT_Get_Funded/status/2133079358755537056",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-12-16T05:58:44.000Z",
-    "note": "The threat in practice: Tesla Cybercabs at flat $5 fares in Miami"
+    "ts": "2026-12-17T06:00:04.000Z",
+    "note": "Deal math: $27.50/sh cash, ~$1.5B; rationale is Criteo's retail media business and a European foothold."
    }
   ]
  },
@@ -463,6 +311,36 @@
    }
   ],
   "MU": [
+   {
+    "handle": "2147mill",
+    "name": "🇬🇧 Tom - Investor £3.84",
+    "text": "Micron reports tonight\n\nBiggest earnings of the quarter for anyone heavy in memory like me\n\nWhat are you expecting? (nfa)",
+    "url": "https://x.com/2147mill/status/2133468236717125653",
+    "likes": 22,
+    "reposts": 0,
+    "ts": "2026-12-17T07:44:00.000Z",
+    "note": "Micron reports after the close today — framed as the biggest print of the quarter for memory holders."
+   },
+   {
+    "handle": "shanaka86",
+    "name": "Shanaka Anslem Perera ⚡",
+    "text": "@jimcramer Jim, Micron spent $1B buying Anthropic shares on 20th Nov. That’s 54% more than $MU spent on its own buyback program in FY26 ($650M).\n\nHow many of those 12,048,192 shares did Tuesday’s lockup expiration free?\n\nZero. They were outside that lockup but still restricted for resale.",
+    "url": "https://x.com/shanaka86/status/2133348874114961841",
+    "likes": 3,
+    "reposts": 0,
+    "ts": "2026-12-16T23:49:41.000Z",
+    "note": "Claims Micron put ~$1B into Anthropic shares, more than its FY26 buyback — capital-allocation question for the call."
+   },
+   {
+    "handle": "BullRush__",
+    "name": "BullRush",
+    "text": "Bernstein: The peak AI capex debate is increasingly driving the semiconductor cycle. Investors are questioning earnings beyond 2027, even as companies continue to see improving orders, lead times and outlooks.\n\nAn interesting point from Stacy Rasgon's Dec 15 Bernstein note: “we are hearing more and more of a desire from investors to see estimate cuts.”\n\nThat psychology isn't unusual in a semi cycle, but stocks appear to be anticipating it much earlier this time, with numbers an order of magnitude larger than in previous cycles.\n\nThe problem is that analysts can cut their estimates whenever they want. Semiconductor companies can't necessarily do the same, as 2027 looks largely locked in and demand indicators are still improving.\n\nBernstein thinks the sector needs more clarity on 2028 before it can recover, but companies themselves may not have that visibility until H2'27. Whether 2028 turns out better or worse than expected, semis could remain volatile for some time.\n\nAgainst this backdrop, Rasgon sees spending from frontier labs as potentially more durable.\n\n→ $AVGO remains the top pick ($475 PT). Anthropic and OpenAI should account for 50% and 25% of FY28 AI revenues, respectively. Rasgon expects the labs to keep investing until they either run out of money or achieve their ultimate AI ambitions, with Anthropic's IPO making the former scenario less likely in the near term.\n\nGoogle now represents only ~15% of Broadcom's projected 2028 data center GW demand. Potential ASIC share losses to MediaTek appear fully reflected in estimates and matter less than they used to. Bernstein models $31.69 in FY28 EPS.\n\n→ $NVDA ($200 PT). Rasgon: “We would probably hold our nose and own NVDA.” He expects headline risk to intensify as investigations continue, particularly once Democrats take control of Congress in January. He describes some recent media coverage as “journalistic malpractice” and remains unconvinced that Nvidia broke any laws or deliberately circumvented export controls.\n\nAt 7.2x FY28 EPS, Bernstein believes severe scenarios are already priced in, although the stock could remain under pressure until the uncertainty subsides. Its model still projects nearly $1T in revenue by FY29, including $959B from data centers.\n\n→ $AMD ($650 PT). CPU revenues could double in 2027 on agentic AI demand, while GPU revenues could nearly triple with OpenAI, Meta and Anthropic. The first two deals are largely funded through previously granted warrants. Share gains could help defend the multiple.\n\n→ $INTC. Rasgon is more positive on Intel's server CPU business than he has been in some time, but execution issues and PC weakness are taking some of the shine off the Lip-Bu Tan turnaround. Market Perform maintained.\n\n→ On semicap, the pullback has made valuations more attractive as Bernstein expects data center buildouts to continue. The buy side is already looking at ~$300B of WFE in 2028. That isn't implausible, but cleanroom constraints leave little room for further upward revisions.\n\nThe difficulty with this cycle is that investors want an earnings reset, while companies have yet to see the deterioration in demand that would justify one.",
+    "url": "https://x.com/BullRush__/status/2133303993338155383",
+    "likes": 129,
+    "reposts": 14,
+    "ts": "2026-12-16T20:51:21.000Z",
+    "note": "Bernstein frames the semis cycle as a 'peak AI capex' debate — the key bear/bull question behind today's moves."
+   },
    {
     "handle": "VanquishTrader",
     "name": "VanquishTrader",
@@ -505,6 +383,36 @@
    }
   ],
   "NVDA": [
+   {
+    "handle": "FirstSquawk",
+    "name": "First Squawk",
+    "text": "LUTNICK: GOT A TEXT FROM JENSEN HUANG ABOUT LICENSES; SAYS JENSEN HUANG COMPLAINED ABOUT LICENSES; HUANG SAID LOST $40B OF SALES DUE TO LICENSES",
+    "url": "https://x.com/FirstSquawk/status/2133570005552038005",
+    "likes": 20,
+    "reposts": 2,
+    "ts": "2026-12-17T14:28:23.000Z",
+    "note": "Huang told Lutnick export licenses cost Nvidia ~$40B in sales — China exposure in a number."
+   },
+   {
+    "handle": "michaelsisakov",
+    "name": "Michael Isakov",
+    "text": "Semis Update\n\n1. $NVDA - Potentially catching a bid here. Gap filled at $119. Upper gap at $146. \n\n2. $MU - Rising wedge forming. Now after this rally I am starting to lean much more bearish. \n\n3. $AVGO - Knocking resistance 3x now. It might catch a bid here to fill the upper gap.",
+    "url": "https://x.com/michaelsisakov/status/2133304710132064517",
+    "likes": 50,
+    "reposts": 6,
+    "ts": "2026-12-16T20:54:12.000Z",
+    "note": "Technical read on the semis bounce: NVDA filled its $119 gap, next gap at $146; cautious on MU's rising wedge."
+   },
+   {
+    "handle": "BullRush__",
+    "name": "BullRush",
+    "text": "Bernstein: The peak AI capex debate is increasingly driving the semiconductor cycle. Investors are questioning earnings beyond 2027, even as companies continue to see improving orders, lead times and outlooks.\n\nAn interesting point from Stacy Rasgon's Dec 15 Bernstein note: “we are hearing more and more of a desire from investors to see estimate cuts.”\n\nThat psychology isn't unusual in a semi cycle, but stocks appear to be anticipating it much earlier this time, with numbers an order of magnitude larger than in previous cycles.\n\nThe problem is that analysts can cut their estimates whenever they want. Semiconductor companies can't necessarily do the same, as 2027 looks largely locked in and demand indicators are still improving.\n\nBernstein thinks the sector needs more clarity on 2028 before it can recover, but companies themselves may not have that visibility until H2'27. Whether 2028 turns out better or worse than expected, semis could remain volatile for some time.\n\nAgainst this backdrop, Rasgon sees spending from frontier labs as potentially more durable.\n\n→ $AVGO remains the top pick ($475 PT). Anthropic and OpenAI should account for 50% and 25% of FY28 AI revenues, respectively. Rasgon expects the labs to keep investing until they either run out of money or achieve their ultimate AI ambitions, with Anthropic's IPO making the former scenario less likely in the near term.\n\nGoogle now represents only ~15% of Broadcom's projected 2028 data center GW demand. Potential ASIC share losses to MediaTek appear fully reflected in estimates and matter less than they used to. Bernstein models $31.69 in FY28 EPS.\n\n→ $NVDA ($200 PT). Rasgon: “We would probably hold our nose and own NVDA.” He expects headline risk to intensify as investigations continue, particularly once Democrats take control of Congress in January. He describes some recent media coverage as “journalistic malpractice” and remains unconvinced that Nvidia broke any laws or deliberately circumvented export controls.\n\nAt 7.2x FY28 EPS, Bernstein believes severe scenarios are already priced in, although the stock could remain under pressure until the uncertainty subsides. Its model still projects nearly $1T in revenue by FY29, including $959B from data centers.\n\n→ $AMD ($650 PT). CPU revenues could double in 2027 on agentic AI demand, while GPU revenues could nearly triple with OpenAI, Meta and Anthropic. The first two deals are largely funded through previously granted warrants. Share gains could help defend the multiple.\n\n→ $INTC. Rasgon is more positive on Intel's server CPU business than he has been in some time, but execution issues and PC weakness are taking some of the shine off the Lip-Bu Tan turnaround. Market Perform maintained.\n\n→ On semicap, the pullback has made valuations more attractive as Bernstein expects data center buildouts to continue. The buy side is already looking at ~$300B of WFE in 2028. That isn't implausible, but cleanroom constraints leave little room for further upward revisions.\n\nThe difficulty with this cycle is that investors want an earnings reset, while companies have yet to see the deterioration in demand that would justify one.",
+    "url": "https://x.com/BullRush__/status/2133303993338155383",
+    "likes": 129,
+    "reposts": 14,
+    "ts": "2026-12-16T20:51:21.000Z",
+    "note": "Bernstein frames the semis cycle as a 'peak AI capex' debate — the key bear/bull question behind today's moves."
+   },
    {
     "handle": "TekonBurns",
     "name": "Tekon Burns",
@@ -729,6 +637,28 @@
     "ts": "2026-12-15T18:50:07.000Z",
     "note": "Merger-arb voice on the political scrutiny"
    }
+  ],
+  "SOXX": [
+   {
+    "handle": "NYSE",
+    "name": "NYSE 🏛",
+    "text": "Today on Taking Stock | S&amp;P 500 snaps two-session losing streak as semiconductors rally.\n\n@DrewMPettit with the tale of the tape, @RobinhoodApp talks tokenized stocks + @Taxbit on how AI is reshaping compliance!\n\n@jd_durkin has more. https://t.co/dj7319odbq",
+    "url": "https://x.com/NYSE/status/2133305413739110405",
+    "likes": 19,
+    "reposts": 3,
+    "ts": "2026-12-16T20:57:00.000Z",
+    "note": "NYSE: S&P 500 snapped a two-day losing streak on a semiconductor rally."
+   },
+   {
+    "handle": "ETurnerMarkets",
+    "name": "Elizabeth Turner",
+    "text": "$NVDA is green. $AMD is running. $MU is jumping.\n\nBut I'm not calling this a market recovery just yet.\n\nYesterday, stocks got hit hard. Today, chip stocks are doing most of the heavy lifting.\n\nThe S&amp;P 500 and Nasdaq are higher, but the rally still feels fragile.\n\nOne green",
+    "url": "https://x.com/ETurnerMarkets/status/2133276250047181053",
+    "likes": 19,
+    "reposts": 3,
+    "ts": "2026-12-16T19:01:07.000Z",
+    "note": "Skeptical take: the chip bounce follows a hard selloff and isn't yet a broad recovery."
+   }
   ]
  },
  "filings": {
@@ -794,6 +724,28 @@
     "reposts": 2,
     "ts": "2026-12-14T16:18:00.000Z",
     "note": "Antitrust market-definition argument for the deal"
+   }
+  ],
+  "0001193125-26-498548": [
+   {
+    "handle": "EvanKirstel",
+    "name": "Evan Kirstel #B2B #TechFluencer",
+    "text": "AppLovin made a binding offer for Paris based Criteo at $27.50 a share, about $1.5B total. It's AppLovin's way into Europe. Criteo's retail media business is the real prize, since retailers are sitting on a ton of first party shopper data. Ad tech keeps shrinking down to a few big AI driven players. Let's discuss @AppLovin and @Criteo on @techimpactTV\nhttps://t.co/abExanH5aS",
+    "url": "https://x.com/EvanKirstel/status/2133442081138090156",
+    "likes": 1,
+    "reposts": 0,
+    "ts": "2026-12-17T06:00:04.000Z",
+    "note": "Deal terms in one line: $27.50/sh cash for Criteo (~$1.5B), a retail-media and Europe play."
+   },
+   {
+    "handle": "business",
+    "name": "Bloomberg",
+    "text": "Today in Bloomberg Deals: Rounding up another year of blockbuster M&amp;A, UK clears BT-TalkTalk takeover and AppLovin agrees to buy Criteo https://t.co/s4u19lwFRD",
+    "url": "https://x.com/business/status/2133470003735265632",
+    "likes": 3,
+    "reposts": 1,
+    "ts": "2026-12-17T07:51:01.000Z",
+    "note": "Bloomberg Deals coverage of the AppLovin–Criteo agreement."
    }
   ]
  }
