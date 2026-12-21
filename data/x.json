@@ -2,552 +2,600 @@
  "stories": {
   "59d33d0180dc": [
    {
-    "handle": "StockRonin",
-    "name": "Stock Ronin",
-    "text": "AppLovin Nasdaq: $APP AppLovin has submitted a binding offer to acquire Criteo ($CRTO) for $27.50 per share in cash. The deal represents an equity value of approximately $1.5 billion, funded from cash on hand. This acquisition combines Criteo’s network of 17,000 performance https://t.co/Z1YYaFX5GZ",
-    "url": "https://x.com/StockRonin/status/2133714390520070557",
-    "likes": 70,
-    "reposts": 3,
-    "ts": "2026-12-18T00:02:07.000Z",
-    "note": "Deal terms: $27.50/sh all-cash (~$1.5B equity value) funded from AppLovin's balance sheet."
-   },
-   {
-    "handle": "GregVanHorn",
-    "name": "Greg Van Horn",
-    "text": "AppLovin offered $1.5B in cash for Criteo. That's less than 1 year of Criteo's revenue. People look at the 17,000 performance advertisers. Look at the supply. Criteo is integrated directly with thousands of websites, including about 75% of the top 100 ComScore publishers in https://t.co/1t1aWl9GkA",
-    "url": "https://x.com/GregVanHorn/status/2133535936612905265",
-    "likes": 17,
+    "handle": "BacklogAlpha",
+    "name": "Backlog Alpha",
+    "text": "🔥 APPLOVIN IS COMING FOR THE DIGITAL ADVERTISING MARKET! $APP surged 9.2% on Friday, becoming the S&amp;P 500’s biggest gainer of the session. AppLovin has submitted a binding offer to acquire Criteo $CRTO. 💰 Proposed acquisition: $1.5 billion 📊 Offer price: $27.50 per share 🌍 https://t.co/wOwQXUluYG",
+    "url": "https://x.com/BacklogAlpha/status/2134673644328513838",
+    "likes": 14,
     "reposts": 0,
-    "ts": "2026-12-17T12:13:01.000Z",
-    "note": "Strategic angle: <1x rev multiple buys direct publisher supply, not just 17k performance advertisers."
+    "ts": "2026-12-20T15:33:51.000Z",
+    "note": "Market reaction: APP jumped 9.2% Friday (top S&P 500 gainer) on its $1.5B all-cash binding offer for Criteo."
    },
    {
-    "handle": "cmikulin",
-    "name": "Chris Mikulin",
-    "text": "oh dang ... AppLovin made a $1.5B cash offer for Criteo! Criteo can accept only after consulting its French works council and completing its move to the US, which needs a shareholder vote on December 29. Why it matters: Criteo is one of the last large independent retail media",
-    "url": "https://x.com/cmikulin/status/2133627053551612128",
+    "handle": "UnHideA",
+    "name": "UnHideA",
+    "text": "Bernstein: AppLovin to acquire Criteo at $27.5 per share in cash, target price raised accordingly to $27.5 AppLovin ($APP) has submitted a binding, 100% cash offer to acquire Criteo ($CRTO) at $27.5 per share, an equity value of about $1.5 billion, with Criteo's management and https://t.co/YsyRCL5tTW",
+    "url": "https://x.com/UnHideA/status/2134613693274984887",
+    "likes": 6,
+    "reposts": 0,
+    "ts": "2026-12-20T11:35:38.000Z",
+    "note": "Sell-side read: Bernstein raises CRTO target to $27.50 to match AppLovin's 100% cash offer."
+   },
+   {
+    "handle": "compoundproto",
+    "name": "Schmidt Capital Research",
+    "text": "$APP has recovered considerably over the past month, but I'm more interested in the economics behind its $1.5B all-cash acquisition of Criteo. At $27.50 per share, AppLovin is potentially expanding its advertising ecosystem beyond mobile gaming into commerce media, retailer https://t.co/ZHdYz4QgOF",
+    "url": "https://x.com/compoundproto/status/2134767548751335683",
+    "likes": 3,
+    "reposts": 0,
+    "ts": "2026-12-20T21:47:00.000Z",
+    "note": "Strategic rationale: expands AppLovin beyond mobile gaming into commerce/retail media at $27.50/sh."
+   },
+   {
+    "handle": "B_Matha_Maddox",
+    "name": "Brian Maddox",
+    "text": "$APP was the top gainer in my Holdings Globe Friday: +9.2% to $491.71 on more than double normal volume. The catalyst wasn't a print — it was a deal. On Dec 16, AppLovin made a binding all-cash offer for Criteo at $27.50/share, ~$1.5B equity value. 1/3",
+    "url": "https://x.com/B_Matha_Maddox/status/2134625257202020484",
+    "likes": 3,
+    "reposts": 0,
+    "ts": "2026-12-20T12:21:35.000Z",
+    "note": "Tape check: APP closed at $491.71 on >2x normal volume following the Dec 16 binding offer."
+   }
+  ],
+  "8a54019f32d7": [
+   {
+    "handle": "vorpal_0",
+    "name": "vorpal",
+    "text": "🚨 WALL STREET LENDERS ARE STARTING TO BLINK ON OPENAI. OpenAI just raised at a $1.25 TRILLION valuation last month and sat on $130 billion in cash at the end of September. And banks are STILL tightening the screws on them. According to the Financial Times, lenders financing OpenAI's AI chips are now demanding 3-year loan contracts instead of the usual 5 meaning lenders want their money back way faster in case things go sideways. Private capital firms are also demanding OpenAI's debt be paid back in full before its equipment leases even expire. This lands right after Reuters reported resistance from banks when OpenAI tried to expand its $5.2 billion credit line ahead of a planned IPO. Now look at the burn math that has credit committees sweating: - OpenAI plans to spend $600 BILLION on chips, compute, and infrastructure through 2030 - It's projected to burn $45 billion in cash this year (up from an earlier $25B estimate) and another $40 billion in 2027 - It still has no credit rating from major agencies, meaning it can't even issue normal corporate bonds Oh, and the bluntest quote from an investor in the FT report? \"They're in a spot where they either have to show revenue growth inflection, or they have to sell compute capacity. It has to be one or the other. The current state can't continue.\" Even on OpenAI’s custom Broadcom chip (Jalapeño), Broadcom is reportedly expected to backstop most of the tens of billions in financing Yeah, tougher loan terms aren't a default OpenAI isn't running out of cash tomorrow. But when lenders start shortening the clock on the flagship company of the entire AI boom, it tells you one thing: VCs buy the hype. Banks read the cash burn.",
+    "url": "https://x.com/vorpal_0/status/2134716883244921219",
+    "likes": 26,
+    "reposts": 2,
+    "ts": "2026-12-20T18:25:40.000Z",
+    "note": "ECM/LevFin angle: despite a $1.25T valuation and $130B cash, banks are tightening terms on OpenAI credit."
+   },
+   {
+    "handle": "harjitrathore",
+    "name": "Inorganic Growth Enabler",
+    "text": "OpenAI has nearly $130 billion in cash and lenders are still tightening the screws. Chip backed loans that normally run five years are being pushed down to three, with full repayment before the leases expire. Some banks are also resisting a bigger $5.2 billion credit line ahead of the IPO. Lenders are no longer trusting the chips to hold value or OpenAI to comfortably carry the debt. With about $45 billion in losses expected this year and $600 billion of infrastructure spending planned through 2030, the IPO is starting to look less like an exit and more like a financing requirement.",
+    "url": "https://x.com/harjitrathore/status/2134773293047504956",
     "likes": 2,
-    "reposts": 0,
-    "ts": "2026-12-17T18:15:05.000Z",
-    "note": "Closing mechanics: requires French works council consultation and Dec 29 US redomicile vote."
+    "reposts": 1,
+    "ts": "2026-12-20T22:09:49.000Z",
+    "note": "Credit structure: lenders are compressing chip-backed loan tenors from 5 years down to 3 with full amortization before lease expiry."
    },
    {
-    "handle": "adtechradar",
-    "name": "AdTechRadar",
-    "text": "Does Bidswitch survive the AppLovin-Criteo deal? (I genuinely don’t know, not asking to be a pain!)",
-    "url": "https://x.com/adtechradar/status/2133764708633018827",
-    "likes": 11,
-    "reposts": 0,
-    "ts": "2026-12-18T03:22:04.000Z",
-    "note": "Adtech industry question on whether Criteo's Bidswitch exchange survives the merger."
+    "handle": "dolphinR123",
+    "name": "Longbridge Dolphin Research",
+    "text": "Anthropic topped a $2 tn market cap on Friday, the same day the FT reported OpenAI's lenders are cutting chip-loan terms from 5 years to as short as 3. Why it matters: the AI race now runs on financing, and lenders pick which lab keeps building. $ANT https://t.co/TWeYmSQASd",
+    "url": "https://x.com/dolphinR123/status/2134814746184655256",
+    "likes": 5,
+    "reposts": 1,
+    "ts": "2026-12-21T00:54:33.000Z",
+    "note": "Competitive contrast: Anthropic topped $2T market cap the same day FT reported banks cutting OpenAI chip-loan terms."
    }
   ],
   "5d7f18fa45f8": [
    {
-    "handle": "saxena_puru",
-    "name": "Puru Saxena",
-    "text": "$NVDA is proposing multiyear revenue-sharing deals with cloud providers for its Vera Rubin 200 chips, while retaining ownership of the servers overseas. - Nvidia will keep first ~$5 per GPU hour - Cloud providers keep between $5 and $8/hr - Revenue > $8 per hour is split between both The stock is silly cheap!",
-    "url": "https://x.com/saxena_puru/status/2133666832473371126",
-    "likes": 227,
-    "reposts": 16,
-    "ts": "2026-12-17T20:53:09.000Z",
-    "note": "Unpacks Nvidia's proposed Vera Rubin rev-share: Nvidia takes first ~$5/GPU-hr and keeps overseas server ownership."
+    "handle": "dolphinR123",
+    "name": "Longbridge Dolphin Research",
+    "text": "Under its new leasing plan for overseas clouds, NVIDIA keeps the first $5 of every GPU-hour. Our read: leasing only beats selling chips at high starting rents, so expect it mainly where export rules bite. $NVDA https://t.co/UXoGkPUk7k",
+    "url": "https://x.com/dolphinR123/status/2134955063734853743",
+    "likes": 5,
+    "reposts": 1,
+    "ts": "2026-12-21T10:12:07.000Z",
+    "note": "Unit economics: under Nvidia's overseas cloud leasing model, NVDA keeps the first $5/GPU-hour — most viable where export rules bite."
    },
    {
-    "handle": "FirstSquawk",
-    "name": "First Squawk",
-    "text": "NVIDIA PROPOSES A NEW BUSINESS MODEL FOR ITS LATEST VERA RUBIN 200 CHIPS: SEEKING MULTI-YEAR COMMITMENTS FROM CLOUD PROVIDERS. INTRODUCING NEW REVENUE-SHARING TERMS. RETAINING OWNERSHIP OF CHIPS DEPLOYED OVERSEAS.",
-    "url": "https://x.com/FirstSquawk/status/2133643554073514035",
-    "likes": 53,
-    "reposts": 6,
-    "ts": "2026-12-17T19:20:39.000Z",
-    "note": "Bloomberg report highlights multi-year cloud commitments plus Nvidia retaining ownership of overseas servers."
-   },
-   {
-    "handle": "trylimitlessfin",
-    "name": "Limitless Finance",
-    "text": "🚨 BREAKING: Nvidia $NVDA pitches a cloud revenue-sharing model taking roughly the first $5 per GPU-hour, per Bloomberg. Nvidia would own the non-US Vera Rubin servers, with cloud providers keeping $5 to ~$8 an hour and splitting anything above.",
-    "url": "https://x.com/trylimitlessfin/status/2133891601705365831",
-    "likes": 6,
+    "handle": "ImtiazMadmood",
+    "name": "Imtiaz Mahmood",
+    "text": "Nvidia jumps 2.5% pre market to $145 Recent developments supporting the rebound include: • Cloud Demand & Oracle's Fleet Utilization: Investor sentiment received a boost from Oracle reporting 98% GPU fleet utilization and $42 billion in new cloud infrastructure contracts, reinforcing confidence that demand for Nvidia's Vera Rubin systems remains intact despite recent volatility. • Anthropic Funding & Chip Orders: Momentum carried over from late last week following reports that AI startup Anthropic is in talks to raise roughly $17 billion specifically to purchase Nvidia hardware. • Chip-Rental Economics: Analysts at Bernstein highlighted that Nvidia's proposal to rent out its new Vera Rubin 200 chips to international cloud providers—rather than relying solely on upfront hardware sales—could deliver stronger long-term economics while helping navigate stricter U.S. export rules. • Broader Market & Options Tailwinds: Friday's 2.5% climb to $141.22 occurred without a single company-specific press release, instead riding a broad rally across all 11 S&P 500 sectors during a record options-expiration session. What is the broader context behind the move? While the bounce toward $145 marks a sharp recovery from recent December lows near $118, the stock remains roughly 40% below its 52-week high of $243.37. Shares have faced heavy downward pressure over the past two months due to ongoing federal and congressional investigations into CEO Jensen Huang's personal relationships and potential export-control compliance issues. Because of that sell-off, Nvidia is currently trading at roughly 15 times trailing earnings—a steep discount compared to its historical multiples—drawing bargain-hunting buyers back into the stock alongside Nvidia's massive $227.3 billion remaining share buyback authorization.",
+    "url": "https://x.com/ImtiazMadmood/status/2134943208631066662",
+    "likes": 10,
     "reposts": 0,
-    "ts": "2026-12-18T11:46:18.000Z",
-    "note": "Summarizes the GPU-hour revenue split and what it implies for cloud provider margins."
+    "ts": "2026-12-21T09:25:00.000Z",
+    "note": "Pre-market bounce: NVDA +2.5% to $145 on Monday as Oracle's 98% GPU fleet utilization eases demand fears."
+   },
+   {
+    "handle": "anapfont",
+    "name": "AnaFontInvests",
+    "text": "1. $NVDA (NVIDIA): The undisputed leader in AI computing. Its Vera Rubin NVL72 systems and Vera CPUs entered volume shipments in Q3. The next challenge is scaling advanced packaging and chip supply. 2. $AVGO (Broadcom): Custom AI accelerators and high-speed networking for hyperscalers. Demand for custom AI chips and networking solutions continues to expand, with its AI XPV platform targeting more than 20 GW of computing capacity by 2028. 3. $MRVL (Marvell): Custom AI silicon and high-speed optical connectivity. Q3 revenue hit a record $3.155 BILLION, up 52% year over year, while data center revenue surged 75%. 4. $TSM (TSMC): The manufacturing backbone of advanced AI chips. Its 3nm, 5nm and CoWoS advanced packaging technologies are critical to next-generation AI processors. 5. $MU (Micron): High Bandwidth Memory (HBM) is becoming one of AI's biggest bottlenecks. Most of its 2027 HBM output is already committed, while memory supply is expected to remain tight into 2028.",
+    "url": "https://x.com/anapfont/status/2134669713959772429",
+    "likes": 4,
+    "reposts": 4,
+    "ts": "2026-12-20T15:18:14.000Z",
+    "note": "Product cycle: Vera Rubin NVL72 systems and Vera CPUs entered volume shipments in Q3; bottleneck shifts to packaging/supply."
    }
   ],
   "ff63aabb781e": [
    {
-    "handle": "CernBasher",
-    "name": "Cern Basher",
-    "text": "What Micron Revealed After the Earnings Release - Micron expects gross margins to remain around 87% throughout fiscal 2027. - More than 80% of its remaining fiscal 2027 production volume is contractually committed. - Approximately 50% of fiscal 2028 production volume is already https://t.co/HkpnLJ24Ib",
-    "url": "https://x.com/CernBasher/status/2133920930904637679",
-    "likes": 75,
-    "reposts": 10,
-    "ts": "2026-12-18T13:42:50.000Z",
-    "note": "Post-earnings call takeaways: ~87% gross margin guide through FY27 with >80% of FY27 volume committed."
+    "handle": "MarcusWallStX",
+    "name": "MarcusWallSt",
+    "text": "If you hold MU or IREN, Citadel Securities just handed you a better Monday morning map than the usual AI hype cycle. On December 17, Frank Flight at Citadel Securities published a note called Leaning Bull-ai-sh. After staying cautious through the recent AI drawdown, the team turned constructive on the AI theme for the first time since the summer. Two weeks earlier, on December 4, they had moved from cautious to neutral in Marking to Mark-AI-t. That matters because this was a step-by-step shift driven by data, not a random bullish headline. Here is what actually changed, and why it lands differently for Micron than it does for IREN. The first signal is spending. Citadel’s real-time proxy uses Ramp data, tracking observed token volumes times current token prices. It implies enterprise AI spending could rise about 12 percent month over month in December if current trends hold. The key context is that the prior four months were broadly flat. This is a proxy, not a final month-end print. But for holders, flat to reaccelerating is the whole ballgame. When budgets wake up, the AI trade stops being just a story about future promises. The second signal is what buyers are paying for. Spend-weighted token prices rebounded about 60 percent from the November lows. About 75 percent of that rebound came from users moving to more capable, more expensive models, not from blanket price hikes on the same old models. The mix shift is clear. Token volume priced under 1 dollar per million tokens fell from 44 percent to 33 percent. The 3 to 6 dollar tier rose from 26 percent to 42 percent. The above 6 dollar tier rose from 1.9 percent to 5.4 percent. Seven newer models, including Gemini 4 Neon, GPT 6.2 Sol and Claude Fable 5.2, made up 23 percent of tracked token volume by early December, only weeks after launch. Customers were not running to the cheapest option. They were paying up for stronger output. The third signal is compute. Citadel said spot and forward compute prices kept making new highs as token volumes grew. The note cited Nvidia B200 GPU rental around 7.50 dollars per hour, up about 75 percent this year. One-year forward pricing was up about 84 percent, and spot was still about 2 dollars above forward. I care more about the forward number than the spot number. Spot can get noisy. Forward pricing staying firm suggests the market expects compute to stay tight beyond a quick squeeze. The fourth signal is valuation. AI infrastructure forward multiples compressed from about 39.6 times in June to about 18.3 times, below the 2020-since average around 21.2 times by Citadel’s framing. The risks did not disappear. Regulation and permitting are still real. Credit stress in the more leveraged parts of the ecosystem is still possible. The point is simple: some fear is already in the price. So what does this mean for MU? Citadel did not make a memory call, so I am not going to fake one. But the read-through is hard to ignore. When enterprise spending reaccelerates, when users move to heavier frontier models, and when GPU compute stays tight and expensive, the workload does not get lighter. It gets more memory hungry. More tokens, harder models, and more GPU hours usually put more pressure on high-bandwidth memory and data center memory supply. That is the part of the MU story that matters most. For Micron holders, this note is useful because it supports the demand-quality side of the trade. The market keeps asking whether AI demand is broad and durable, or just a burst of excitement around new model launches. A 12 percent spending proxy after four flat months, plus customers paying up for more capable models, is a better answer than vibes. It does not replace Micron’s own execution, margins, or supply discipline. But it does support the idea that the compute build behind MU’s best business still has fuel. The MU risk from this same note is also clean. If December spending fails to confirm the proxy, or if users slide back to cheaper models after the launch bump, the “better models need more memory” case gets weaker. Holders should want the spending and model-mix signal to stay strong for a few months, not just one noisy December. What does this mean for IREN? IREN sits in a different spot, and that is why this note cuts both ways. On the positive side, IREN is a GPU cloud and data center operator. The compute signal is directly relevant to that business. B200 spot rental around 7.50 dollars per hour, up 75 percent this year, with one-year forward pricing up 84 percent, is exactly the kind of pricing backdrop a GPU operator wants to see. Tight compute and rising token volumes support the case that customers still need capacity. If enterprise AI spending really is reaccelerating after four flat months, that can help the demand story for operators selling GPU hours and AI infrastructure. On the risk side, Citadel kept one warning in the note that IREN holders should not gloss over: possible credit stress in the more leveraged parts of the ecosystem. IREN is not a sleepy cash-only business. It is building fast, carrying a heavy capex load, and still has to prove it can fund and execute that build without giving shareholders nasty surprises. Strong GPU pricing helps the top line story. It does not erase financing risk, buildout timing, or dilution risk. That is the real IREN takeaway from this note. The demand tape looks better. The market is also being reminded that not every AI infrastructure operator gets treated the same when money gets tight. IREN can benefit from tight compute pricing, but it still has to earn trust on funding and delivery. The one detail both MU and IREN holders should not miss Token usage still drops near the end of the workweek and falls sharply on weekends, in line with human work patterns. Citadel’s read is that autonomous, always-on agents are not yet a major demand driver. They see agentic AI as a possible next adoption wave in 2027, and their work with Ramp suggests enterprise spending often peaks around the ninth month after first adoption at roughly 35 percent month over month, then comes in waves. That means the current pickup may be happening before 24/7 agent workloads really hit. If agents become normal business tools in 2027, that is another demand leg for memory and for compute. If they do not, the market may have to live with lumpier waves. What I would watch before getting comfortable For MU, I want to see the December spending reacceleration confirmed, stronger models keep taking share, and memory pricing stay firm as workloads get heavier. For IREN, I want the same demand signals, but I also want to see B200 and next-gen GPU rental rates hold, customer demand stay real, and no ugly funding surprises while the buildout continues. The clean way to read Citadel’s note is this. For MU, it supports the case that AI demand is getting deeper, not just louder. For IREN, it supports the case that compute demand is real, but it does not excuse balance sheet risk. Same bullish turn, different homework.",
+    "url": "https://x.com/MarcusWallStX/status/2134919910912561347",
+    "likes": 93,
+    "reposts": 9,
+    "ts": "2026-12-21T07:52:26.000Z",
+    "note": "Institutional read: Citadel Securities' Frank Flight ('Leaning Bull-ai-sh') lays out the post-selloff AI framework for MU."
    },
    {
-    "handle": "SergeyCYW",
-    "name": "Sergey",
-    "text": "Strong quarter for Micron, but shares fell 6.4% after earnings. $MU Revenue grew 366.3% YoY to $63.6B, decelerating from 379.3% in the previous quarter. Gross Margin expanded to 87% (+30.7 PPs YoY), Operating Margin reached 83% (+38 PPs YoY), and EPS grew 795.4% YoY to $41.19. https://t.co/lt4aNxmLLE",
-    "url": "https://x.com/SergeyCYW/status/2133785497373929618",
-    "likes": 32,
-    "reposts": 10,
-    "ts": "2026-12-18T04:44:41.000Z",
-    "note": "Explains the post-print selloff: $63.6B rev (+366% YoY) and 87% GM, but slight growth deceleration."
-   },
-   {
-    "handle": "traderkim71",
-    "name": "Trader Kim",
-    "text": "Micron just posted an 87% gross margin, $36.5B in free cash flow, and a $36B buyback hike—and the stock still dipped ~6% after hours. 🚨 $MU Q1 FY27 EARNINGS + 4:30 PM CALL SUMMARY 📊🔥 1️⃣ Q1 FY27 Headline Numbers • Revenue: $63.61B (+366% YoY | vs. $62.12B est.) • Adj. EPS:",
-    "url": "https://x.com/traderkim71/status/2133713922993606810",
-    "likes": 2,
+    "handle": "mmonis",
+    "name": "Monis",
+    "text": "$MU call flow is still elevated post-earnings. Is the peak-cycle debate lagging the tape, or is the tape lagging the debate? https://t.co/rjWCneHfu3",
+    "url": "https://x.com/mmonis/status/2135027925330341960",
+    "likes": 9,
     "reposts": 0,
-    "ts": "2026-12-18T00:00:16.000Z",
-    "note": "Q1 FY27 print recap: $36.5B FCF and $36B buyback boost met with a ~6% after-hours dip."
-   }
-  ],
-  "0268f2fdedfb": [
-   {
-    "handle": "eLUCKEEE",
-    "name": "Esther Cho",
-    "text": "1/ 🧵 Why I'm bullish on $MRVL long-term. Everyone is focused on who will dominate AI computing. But the next major opportunity may be in the infrastructure that CONNECTS AI. Custom silicon. Optical connectivity. High-speed networking. Here's why Marvell $MRVL deserves a spot on your long-term watchlist. 👇",
-    "url": "https://x.com/eLUCKEEE/status/2133289072600944912",
-    "likes": 7,
-    "reposts": 0,
-    "ts": "2026-12-16T19:52:04.000Z",
-    "note": "Bull case on Marvell's custom AI silicon and optical data center interconnect positioning."
+    "ts": "2026-12-21T15:01:38.000Z",
+    "note": "Options tape: MU call flow remains elevated post-earnings amid the peak-cycle debate."
    },
    {
-    "handle": "1MarketPredator",
-    "name": "Market Predator",
-    "text": "6. $MRVL — Marvell Technology 🔹 JPMorgan price target: $360 🔹 Rating: Overweight 🔹 Custom silicon and data center connectivity are key growth opportunities. https://t.co/ZrCSn3PXwn",
-    "url": "https://x.com/1MarketPredator/status/2132721263265341827",
+    "handle": "dolphinR123",
+    "name": "Longbridge Dolphin Research",
+    "text": "Micron topped its guide midpoint by only ~3%, vs ~24% two quarters ago, and fell 7.5% after hours. Why it matters: memory price hikes look past their peak, so the focus shifts to how much it earns at the top of the cycle. $MU https://t.co/WT4KHutzHa",
+    "url": "https://x.com/dolphinR123/status/2133731809007694223",
     "likes": 5,
     "reposts": 0,
-    "ts": "2026-12-15T06:15:47.000Z",
-    "note": "Sell-side framing: JPM Overweight ($360 PT) anchored on custom silicon and data center connectivity."
+    "ts": "2026-12-18T01:11:20.000Z",
+    "note": "Earnings breakdown: MU beat guide midpoint by ~3% (vs ~24% two quarters ago) and fell 7.5% AH as peak memory pricing comes into focus."
    },
    {
-    "handle": "AlphaMetrics_1",
-    "name": "Alpha Metrics",
-    "text": "🚨 BREAKING: BANK OF AMERICA JUST UPGRADED $MRVL TO BUY WITH A $200 PRICE TARGET. After the recent selloff, BofA sees a significant valuation disconnect in Marvell Technology. The market may be pricing in far too much downside while overlooking the long-term AI infrastructure",
-    "url": "https://x.com/AlphaMetrics_1/status/2132799202409226635",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-12-15T11:25:30.000Z",
-    "note": "BofA upgrades MRVL to Buy ($200 PT) citing valuation disconnect after the pullback."
+    "handle": "joehansen",
+    "name": "Joe Hansen",
+    "text": "Micron in the US is expected to have the second highest operating income in the S&P 500 in 2027, behind only Nvidia. In 2023 the same company had an operating loss. Four years later it is expected to pass Microsoft, Alphabet and Apple. FactSet estimates for Micron operating income, by calendar year: • 2023: operating loss • 2025: $19 billion • 2026: $144.4 billion, still fifth behind Nvidia, Microsoft, Alphabet and Apple • 2027: $240.8 billion, second only to Nvidia From $19 billion in 2025 to $240.8 billion in 2027 is about 12.7 times in two years. Micron also reported $52.8 billion in operating income for its November quarter, up 761% from a year earlier. AI systems need memory that can move huge amounts of data, and the big memory makers cannot make those chips fast enough. A company that could not sell memory profitably in 2023 is now estimated to earn more from its core business than Apple or Microsoft. Moving from fifth this year to second next year shows how much of the AI profit is landing in memory.",
+    "url": "https://x.com/joehansen/status/2135029776578650483",
+    "likes": 0,
+    "reposts": 1,
+    "ts": "2026-12-21T15:09:00.000Z",
+    "note": "Earnings power: consensus expects Micron to post the #2 operating income in the S&P 500 in 2027 behind only Nvidia."
    }
   ],
   "f3ec42a0ac06": [
    {
-    "handle": "OptionKing666",
-    "name": "456X",
-    "text": "Broadcom is Bernstein's top pick as a levered bet on AI labs, with about three-quarters of FY28 AI revenue coming from Anthropic (50%) and OpenAI (25%). Bernstein argues lab spending is more likely to continue than broader capex if peak-capex worries grow, pointing to Anthropic's recent IPO. It also says the MediaTek share-loss thesis already sits in the numbers and matters less, with Google only about 15% of Broadcom's 2028 datacenter GW demand. On valuation, Bernstein shows Broadcom at 17.9x 2027E and 11.0x 2028E EPS of $19.48 and $31.69 at the 14 December close of $348.12, and says $30+ is doable in FY28. For NVIDIA ($NVDA), it expects headline risk to persist as investigations continue, especially after Democrats take Congress in January. Bernstein is still unconvinced the company broke any laws or deliberately sidestepped export controls. At a single-digit P/E, it says the stock already prices in severe scenarios. #SemiEquipment #AMD #NVIDIA #Anthropic #Semiconductors Report date: 2026-12-15",
-    "url": "https://x.com/OptionKing666/status/2132836971982794886",
-    "likes": 2,
-    "reposts": 1,
-    "ts": "2026-12-15T13:55:34.000Z",
-    "note": "Bernstein names Broadcom top pick, modeling ~75% of FY28 AI revenue from Anthropic (50%) and OpenAI (25%)."
+    "handle": "techfund1",
+    "name": "Tech Fund",
+    "text": "JPMorgan: In our 25+ years of covering the semis sector, we have rarely seen fundamentals and sentiment diverge this much Semi stocks have typically fallen for 6-9 months and declined 25-46% in prior downturns before bottoming In our view, the market is discounting 2028 as a",
+    "url": "https://x.com/techfund1/status/2134349252029522402",
+    "likes": 357,
+    "reposts": 38,
+    "ts": "2026-12-19T18:04:50.000Z",
+    "note": "JPMorgan semis note: rarest fundamentals-vs-sentiment divergence in 25+ years of sector coverage."
    },
    {
-    "handle": "crosswatchhq",
-    "name": "Crosswatch",
-    "text": "Bank of America just dropped its 2027 Semiconductor Outlook and named $AVGO ($353) its #1 chip pick, with Nvidia left off the Top 5: BofA's Top 5 chip stocks for 2027: 1. Broadcom (Top Pick, custom ASICs + networking) 2. Marvell (upgraded to Buy) 3. Coherent (upgraded to Buy) 4. Micron (Buy) 5. Synopsys (Buy) Vivek Arya cut his 2028 chip sales growth forecast from 12% to 8% and sees sector sentiment bottoming in Q1 2027. Wall Street's next leg in AI hardware is rotating hard into custom silicon, optics, and design tools.",
-    "url": "https://x.com/crosswatchhq/status/2132896557875834988",
-    "likes": 9,
+    "handle": "donaldgorbachev",
+    "name": "Donald J. Gorbachev",
+    "text": "For anyone in the replies asking which Hock Tan comment: across the five frontier builders driving over 80 percent of AI workloads, custom XPUs grew 270 percent year-over-year (~75 percent of Broadcom's $22.3B Q4 AI silicon print) and Broadcom raised FY2027 AI revenue guidance https://t.co/AivRo9s8T7",
+    "url": "https://x.com/donaldgorbachev/status/2134462156326207530",
+    "likes": 17,
+    "reposts": 3,
+    "ts": "2026-12-20T01:33:29.000Z",
+    "note": "Custom silicon mix: Hock Tan noted custom XPUs grew 270% YoY (~75% of Broadcom's $22.3B Q4 AI silicon) across 5 frontier builders."
+   },
+   {
+    "handle": "LondonRealTV",
+    "name": "Brian Rose, Founder & Host of London Real",
+    "text": "$22.3 BILLION. In one quarter. From AI chips. That's Broadcom's AI semiconductor revenue for the quarter to Nov 1, up 245% from a year earlier. It's guiding to $26 billion next quarter. (Broadcom results, Dec 9) Broadcom designs custom AI chips with the biggest tech companies, which want alternatives to buying everything from one supplier. Marvell, which also builds custom chips, just grew data center revenue 75% to $2.65 billion. (Marvell, Dec 1) Private money is chasing the same layer. Chip startup Etched raised $700 million at a $21 billion valuation in August, up from about $5 billion in December 2025. (DatacenterDynamics) The AI build-out isn't one company. It's a supply chain, and some of the biggest moves are priced in private rounds. I run the London Real AI Investment Club, a private members' club where every Monday the founder of a fast-growing private AI company pitches our members live. Book a call with my team: https://t.co/a8cxFFKA7q For eligible investors. Private investments are high risk and illiquid. Capital at risk. Past results are not a guide to future returns.",
+    "url": "https://x.com/LondonRealTV/status/2134536943815823724",
+    "likes": 35,
     "reposts": 0,
-    "ts": "2026-12-15T17:52:21.000Z",
-    "note": "BofA names AVGO its #1 chip pick for 2027 on custom ASIC momentum, leaving NVDA out of its top 5."
+    "ts": "2026-12-20T06:30:39.000Z",
+    "note": "Scale & guide: AVGO's $22.3B Q4 AI semi revenue (+245% YoY) is guided to $26B next quarter."
    },
    {
-    "handle": "mark_k",
-    "name": "Mark Kretschmann",
-    "text": "Just a month after Nvidia invested $10 billion in Anthropic during its IPO, Anthropic is now reportedly negotiating another $17 billion in financing to buy chips from... Nvidia. According to Reuters, Goldman Sachs, Apollo and Blackstone are involved in the negotiations, which are part of Nvidia's $500 billion financing initiative. Nvidia itself has the option to guarantee up to 25% of these deals. This comes just two months after Anthropic secured $63 billion in financing for Broadcom chips and networking equipment. The company has already disclosed a staggering $895.4 billion in future spending commitments, almost entirely for AI infrastructure. For a company that's so incredibly concerned about AI advancing too quickly, Anthropic certainly isn't taking its foot off the accelerator.",
-    "url": "https://x.com/mark_k/status/2133532336406884415",
-    "likes": 33,
+    "handle": "LINACOTY7",
+    "name": "LINA ❤️",
+    "text": "$AVGO may be positioning itself to capture a much bigger piece of the AI boom. But there's a risk investors need to understand Broadcom has reportedly explored providing financial support for the massive deployment of OpenAI's custom Jalapeño AI chips, with financing discussions https://t.co/5M3dE8xHKR",
+    "url": "https://x.com/LINACOTY7/status/2134666111190724795",
+    "likes": 13,
     "reposts": 2,
-    "ts": "2026-12-17T11:58:42.000Z",
-    "note": "Flags circular AI capex dynamics: Anthropic reportedly seeking $17B debt for Nvidia chips after NVDA's $10B IPO stake."
+    "ts": "2026-12-20T15:03:55.000Z",
+    "note": "Balance sheet risk: highlights reports that Broadcom explored vendor-style financial support for OpenAI deployments."
+   }
+  ],
+  "9669b10b4f96": [
+   {
+    "handle": "HuguClubs",
+    "name": "JamesL",
+    "text": "Cloudflare Sells $8.6 Billion of CPUs to a Buyer With No Name Cloudflare announced on December 14 a seven-year agreement worth more than $8.6 billion with a customer it describes only as a leading U.S.-based AI company. The deal has two parts: a $7.9 billion contract for CPU compute infrastructure, signed December 10 and reported in a Form 8-K, and a pool-of-funds commitment of more than $750 million for Cloudflare's cloud services. Average annual contract value runs above $1.2 billion. The hardware choice is the story. AI infrastructure deals usually chase GPUs. This one buys ordinary processors, reserved for a single customer in data centers hosted by third parties, with Cloudflare procuring, installing and operating the servers. Capacity arrives in tranches through 2027, about 45% by the end of the second quarter and the rest by year-end, each batch carrying an 84-month commitment from acceptance. Payment follows delivery, with adjustments and credits for late delivery written into the filing. Cloudflare pays first. Incremental capital expenditure is estimated at about $2.3 billion, roughly half of it in the fourth quarter of 2026, before the first capacity is due. The filing adds a risk factor stating that a significant portion of future revenue is expected to come from this single customer. The customer's name, workloads, CPU types and locations are undisclosed, and the full contract is promised with the 2026 annual report. The company's explanation points at agents. Cloudflare argues that agents run on CPUs, and predicts agents will outnumber humans online a thousandfold within five years. That forecast is Cloudflare's, and the buyer is paying for the capacity either way. What the filing establishes without any forecast is narrower and stranger: in a year of GPU scarcity headlines, one of the largest AI compute contracts disclosed is for CPUs, dedicated to one unnamed customer, financed by the seller's own balance sheet ahead of delivery. https://t.co/Gmd4m7lOvv",
+    "url": "https://x.com/HuguClubs/status/2133796906509685026",
+    "likes": 2,
+    "reposts": 0,
+    "ts": "2026-12-18T05:30:01.000Z",
+    "note": "Deal structure: Cloudflare's 7-year, >$8.6B agreement with an unnamed leading U.S. AI lab is centered on CPU compute."
+   },
+   {
+    "handle": "gou_xiu83",
+    "name": "Dino Wire",
+    "text": "Dino Wire 🦖｜The biggest AI infrastructure deal of the month is not for GPUs. It is for CPUs. Cloudflare signed a seven-year agreement worth over $8.6 billion with an unnamed U.S. AI company: $7.9 billion of CPU compute plus over $750 million in cloud services, against about $2.3 billion of incremental capex. Agents do not just think. They browse, call tools, run code and wait on APIs, and all of that burns ordinary compute. The GPU gets the headline. The CPU gets the contract.",
+    "url": "https://x.com/gou_xiu83/status/2134800767219372085",
+    "likes": 1,
+    "reposts": 0,
+    "ts": "2026-12-20T23:59:00.000Z",
+    "note": "Infrastructure mix: $7.9B of the $8.6B deal is CPU compute — underscoring non-GPU inference/agentic workloads."
+   }
+  ],
+  "efac0b06ca5d": [
+   {
+    "handle": "toankhontech",
+    "name": "Toan Le",
+    "text": "Clutch Security audited a single developer's laptop and found 4 AI coding agents operating through 29 credentialed tools holding 88 distinct credentials across 12 services. Their combined reach hit production databases, cloud identity infrastructure, source control, and",
+    "url": "https://x.com/toankhontech/status/2134993774086684846",
+    "likes": 1,
+    "reposts": 0,
+    "ts": "2026-12-21T12:45:56.000Z",
+    "note": "Why PANW bought Clutch: a single dev laptop audit found 4 AI coding agents holding 88 credentials across 12 services reaching prod DBs."
+   },
+   {
+    "handle": "alexcarrega",
+    "name": "Alex Carrega",
+    "text": "US Senate passes export controls on advanced AI chips and chipmaking equipment — now to the House. Also 21 Dec: ServiceNow AI sandbox flaw, Palo Alto Networks to buy Clutch Security. https://t.co/pfL2aTtJGD",
+    "url": "https://x.com/alexcarrega/status/2135000294928830723",
+    "likes": 2,
+    "reposts": 2,
+    "ts": "2026-12-21T13:11:51.000Z",
+    "note": "Dec 21 tech roundup linking PANW's Clutch Security acquisition with the Senate's AI chip export-control bill."
    }
   ],
   "72f0107d03cb": [
    {
-    "handle": "crosswatchhq",
-    "name": "Crosswatch",
-    "text": "$ORCL is ripping +6.2% intraday to $119.35, extending its post-earnings relief bounce. Even after today's move, the stock is still sitting 52% below its June 2026 peak of $250.25. That split sums up the whole debate around Oracle right now: - Q2 FY27 cloud infrastructure (OCI)",
-    "url": "https://x.com/crosswatchhq/status/2133618564917583905",
-    "likes": 7,
+    "handle": "MelvinInvests",
+    "name": "Melvin",
+    "text": "$ORCL could more than TRIPLE its revenue while simultaneously reducing its workforce by nearly 30%. Oracle executives are reportedly looking to reduce the company's workforce from 141,000 employees to fewer than 100,000, after already eliminating 21,000 positions over the previous fiscal year. What's even crazier is that Oracle's co-CEO Clay Magouyrk has reportedly told executives on multiple occasions that he could run Oracle's entire cloud business with just 500 employees or fewer. Now, look at the chart below because Oracle generated $67.4 billion in revenue in FY2026 with 141,000 employees and is targeting $225 billion+ in annual revenue by FY2030. If both scenarios play out, Oracle's revenue per employee would increase from ~$478,000 to over $2.25 million. That's nearly a 5x increase in revenue per employee in just four years. Assuming an average annual employee cost of $150,000–$200,000, eliminating another 41,000 positions could theoretically translate into ~$6–8 billion in annualized cost savings. One of the biggest concerns surrounding Oracle has been how they're going to fund their massive AI infrastructure buildout without significantly deteriorating their balance sheet and free cash flow. While these potential savings won't solve all of Oracle's financing needs, they could meaningfully offset some of those expenses. And with $638 billion in contracted future revenue, I think the market is significantly underestimating what Oracle's earnings power could look like towards the end of this decade, assuming management can successfully execute on both fronts. Bullish on $ORCL.",
+    "url": "https://x.com/MelvinInvests/status/2135010248486261010",
+    "likes": 21,
     "reposts": 1,
-    "ts": "2026-12-17T17:41:21.000Z",
-    "note": "Tracks Oracle's post-earnings relief bounce (+6.2% to $119.35), still 52% below its June 2026 peak."
+    "ts": "2026-12-21T13:51:24.000Z",
+    "note": "Margin lever: reports that Oracle could cut headcount from 141k to <100k while scaling AI cloud revenue."
    },
    {
-    "handle": "AJFinancial2021",
-    "name": "AJ Market Analytics",
-    "text": "https://t.co/0msuR1xOO2 Oracle (ORCL): AI Growth Meets Rising Debt and Cash Flow Pressure AJ Financial Market | December 16, 2026 Oracle (NYSE: ORCL) faces a critical balance between aggressive artificial intelligence infrastructure expansion and growing financial risks. While https://t.co/fHq1m4QLCW",
-    "url": "https://x.com/AJFinancial2021/status/2133325223563026450",
-    "likes": 7,
+    "handle": "Dovydas44444",
+    "name": "Dovydas Vitkauskas",
+    "text": "Oracle has effectively staked its balance sheet and credit profile on a 5-year, $300 billion cloud compute contract with OpenAI, though analysts are split on whether this is a fatal vulnerability or a manageable, backstopped bet. By anchoring its transformation into a major AI cloud provider on OpenAI’s Stargate infrastructure buildout, Oracle has inverted its historically asset-light, high-margin software model into a debt-fueled, capital-intensive operation. Oracle undertakes to build roughly 4.5 to 5+ gigawatts of data centre capacity required by OpenAI. OpenAI’s $300 billion commitment (from 2027 to 2031) accounts for 47% of Oracle’s $638 billion in remaining performance obligations (RPOs). Oracle’s annual capital expenditures surged more than 8x between fiscal 2024 ($6.87 billion) and fiscal 2026 ($55.66 billion), pushing levered free cash flow from +$10.45 billion down to -$24.54 billion. Management expects capex to climb toward $90–$95 billion in fiscal 2027 alone. Total debt jumped by $73.02 billion over two fiscal years to reach $167.43 billion at the end of 2026 - making Oracle one of the most indebted companies in the World. S&P Global Ratings downgraded Oracle to BBB- (one notch above junk), while credit default swaps and long-dated bond yields (~8.9%–9.5%) have traded at levels resembling high-yield “junk” debt. The hope is that OpenAi pays. But OpenAI’s annual revenue (~$41–$50 billion in late 2026) is still smaller than the $60 billion average annual bill it owes Oracle. OpenAI expects to burn roughly $45 billion in 2026 and $40 billion in 2027, raising concerns about its ability to pay if its revenue growth stalls, or its planned 2027 IPO falters. Add to this the growing political and legal opposition to - and practical problems with gas and the grid quality of - the building of data centres. Oracle has had to resort to expensive workarounds - such as switching to fuel cells in New Mexico and trucking natural gas by road - while experiencing timeline slippage on certain sites. For the time-being, Google, Meta and other companies also needing compute can bail Oracle out. Nvidia is already lending Oracle GPUs to the tune of a $15 billion “chip supply facility”. Oracle’s stock has already fallen roughly 50% from its highs. Did Oracle make: A) Well calculated bet on OpenAI and other paying customers; B) Strategic error bettings its business on one main customer, bringing it closer to another AI boom domino likely to fall first; C) Other?",
+    "url": "https://x.com/Dovydas44444/status/2135005083930612003",
+    "likes": 13,
     "reposts": 5,
-    "ts": "2026-12-16T22:15:43.000Z",
-    "note": "Core ORCL debate: balancing rapid AI cloud expansion against rising leverage and FCF strain."
-   },
-   {
-    "handle": "Brainrot_Labs",
-    "name": "Brainrot Labs",
-    "text": "🚨 WHAT IF THE BIGGEST RISK IN THE AI BOOM ISN'T TECHNOLOGY, BUT DEBT? Oracle just delivered a striking earnings report. 📈 AI REVENUE IS EXPLODING 💰 Total revenue: $22.1B (+38% YoY) ☁️ Cloud revenue: $14.3B (+80% YoY) 🚀 Cloud Infrastructure: $10B (+146% YoY) 📦 Remaining https://t.co/LMybDuyWIi",
-    "url": "https://x.com/Brainrot_Labs/status/2132859208123257076",
-    "likes": 5,
-    "reposts": 0,
-    "ts": "2026-12-15T15:23:56.000Z",
-    "note": "Breaks down Oracle's +38% YoY revenue beat through the lens of AI infrastructure debt risk."
+    "ts": "2026-12-21T13:30:53.000Z",
+    "note": "Credit overhang: analysts split on Oracle staking its balance sheet on the 5-year, $300B OpenAI cloud compute contract."
    }
   ],
-  "384329730b08": [
+  "ed5b73780b17": [
    {
-    "handle": "samboboev",
-    "name": "Sam Boboev",
-    "text": "Monzo's biggest shareholder isn't a mega fund. It's a London seed investor. @monzo raised nearly $500M yesterday at a £7.2B valuation, led by D. E. Shaw Ventures, with Amex Ventures, ICONIQ and GIC. That's more than 60% above the £4.5B it was valued at in October 2024. According to Monzo's latest Companies House filing, Passion Capital, which backed it at the very start, is still the largest holder at about 11.7%. At the new price that stake is worth roughly £844M. The five co-founders hold about 7.8% between them, and Tencent holds 6.8%. Crowdfunders, the customers who chipped in a few hundred pounds each, still own around 3%, worth about £218M. Meanwhile, no one holds more than 12%. Monzo is owned by a long tail of early believers, sovereign funds and Silicon Valley money, with no controlling investor anywhere in sight. Stakes are from Monzo Bank Holding Group's confirmation statement filed 11 Dec 2026. They're shown before today's round, so each one will be slightly diluted",
-    "url": "https://x.com/samboboev/status/2133224918384791660",
-    "likes": 12,
-    "reposts": 2,
-    "ts": "2026-12-16T15:37:08.000Z",
-    "note": "Cap-table note on Monzo's $500M round led by DE Shaw (with Amex, ICONIQ, GIC) at $9.4B / £7.2B."
+    "handle": "SergeyCYW",
+    "name": "Sergey",
+    "text": "AI Semiconductor Stocks: Exceptional Growth, Collapsing Valuations. J.P. Morgan expects global AI CapEx to reach $1.4T in 2027 and $7T cumulatively between 2027 and 2031. FactSet consensus estimates for 2027 CapEx across Microsoft, Amazon, Alphabet, and Meta increased 96% between December 2025 and November 2026. Agentic AI creates additional demand beyond GPUs. IDC expects server CPU shipments to grow 50% in 2027, with revenue increasing 84% YoY. Advanced chip architectures and migration toward 2nm manufacturing support semiconductor equipment demand. SEMI forecasts equipment sales of $182B in 2026, $240B in 2027, and $279B in 2028. Despite significant declines from ATH, analysts expect exceptional NTM revenue growth. $SKHY leads at 105%, followed by $AMD (86%), $MRVL (83%), $SNDK (79%), $NVDA (79%), $AVGO (68%), $MU (59%), Samsung (59%), $TSM (48%), $ASML (44%), $LRCX (41%), and $AMAT (39%). Business fundamentals continue to support strong near-term growth. SK hynix secured long-term agreements covering more than 50% of planned 2027–2028 production capacity. Sandisk reported $93.9B in minimum contracted revenue, and Micron sold out its 2027 HBM capacity. AMD's Helios systems already run workloads for five major AI developers. NVIDIA started shipping Vera Rubin NVL72. Broadcom raised FY2027 AI semiconductor revenue guidance to $125B, and Marvell expects custom silicon revenue to exceed $12B in FY2029. TSMC expects 2nm capacity to more than double in 2027. ASML projects demand above planned capacity through 2028, and Lam Research expects 2027 WFE spending to exceed $200B. However, several risks could undermine long-term earnings expectations. J.P. Morgan estimates AI infrastructure expansion will require $4.1T in debt financing through 2031. Bloomberg Intelligence reduced its cumulative 2027–2030 neocloud CapEx forecast by 40% to $754.8B. Morgan Stanley estimates a 32 GW US data center power shortfall through 2028. Financing constraints, regulatory restrictions, and weaker AI monetization could delay deployments. Memory pricing presents another risk. Omdia expects conventional DRAM prices to increase 30% in 2027 before declining 12% in 2028 and 30% in 2029.",
+    "url": "https://x.com/SergeyCYW/status/2133924504317665713",
+    "likes": 33,
+    "reposts": 5,
+    "ts": "2026-12-18T13:57:02.000Z",
+    "note": "JPMorgan AI CapEx outlook: projects $1.4T global AI CapEx in 2027 and $7T cumulative for 2027–2031 despite valuation compression."
    },
    {
-    "handle": "GertLhmus",
-    "name": "Gert Lõhmus",
-    "text": "British digital bank @monzo announced a nearly $500M funding round yesterday at a $9.4B valuation, up more than 60% since October 2024. D. E. Shaw Ventures led the round, joined by Amex Ventures, ICONIQ and Singapore's sovereign wealth fund GIC. Monzo's numbers: - 17M customers - 1M business customers - Nearly 2M paying subscribers - £1.7B annual revenue, up 39% - £172.6M adjusted pre-tax profit, up 20% Having secured its European banking licence last December, Monzo launched in Ireland in April and Spain in October. In Spain, it already offers local IBANs, Bizum payments and integration with the country's social security system. The new capital will support further European expansion and growth in the UK.",
-    "url": "https://x.com/GertLhmus/status/2132795304457945487",
-    "likes": 2,
-    "reposts": 0,
-    "ts": "2026-12-15T11:10:00.000Z",
-    "note": "Recaps Monzo's 60%+ valuation step-up to $9.4B and its Tier-1 institutional syndicate."
+    "handle": "techfund1",
+    "name": "Tech Fund",
+    "text": "JPMorgan: In our 25+ years of covering the semis sector, we have rarely seen fundamentals and sentiment diverge this much Semi stocks have typically fallen for 6-9 months and declined 25-46% in prior downturns before bottoming In our view, the market is discounting 2028 as a",
+    "url": "https://x.com/techfund1/status/2134349252029522402",
+    "likes": 357,
+    "reposts": 38,
+    "ts": "2026-12-19T18:04:50.000Z",
+    "note": "Semis cycle framing: JPM notes historical semi pullbacks lasted 6–9 months (-25% to -46%) before bottoming."
    }
   ]
  },
  "tickers": {
-  "MU": [
+  "APP": [
    {
-    "handle": "CernBasher",
-    "name": "Cern Basher",
-    "text": "What Micron Revealed After the Earnings Release - Micron expects gross margins to remain around 87% throughout fiscal 2027. - More than 80% of its remaining fiscal 2027 production volume is contractually committed. - Approximately 50% of fiscal 2028 production volume is already https://t.co/HkpnLJ24Ib",
-    "url": "https://x.com/CernBasher/status/2133920930904637679",
-    "likes": 75,
-    "reposts": 10,
-    "ts": "2026-12-18T13:42:50.000Z",
-    "note": "Post-earnings call takeaways: ~87% GM outlook through FY27 and >80% of remaining FY27 supply committed."
+    "handle": "BacklogAlpha",
+    "name": "Backlog Alpha",
+    "text": "🔥 APPLOVIN IS COMING FOR THE DIGITAL ADVERTISING MARKET! $APP surged 9.2% on Friday, becoming the S&amp;P 500’s biggest gainer of the session. AppLovin has submitted a binding offer to acquire Criteo $CRTO. 💰 Proposed acquisition: $1.5 billion 📊 Offer price: $27.50 per share 🌍 https://t.co/wOwQXUluYG",
+    "url": "https://x.com/BacklogAlpha/status/2134673644328513838",
+    "likes": 14,
+    "reposts": 0,
+    "ts": "2026-12-20T15:33:51.000Z",
+    "note": "APP +9.2% Friday (top S&P 500 gainer) on $1.5B all-cash binding offer for Criteo."
    },
    {
-    "handle": "SergeyCYW",
-    "name": "Sergey",
-    "text": "Strong quarter for Micron, but shares fell 6.4% after earnings. $MU Revenue grew 366.3% YoY to $63.6B, decelerating from 379.3% in the previous quarter. Gross Margin expanded to 87% (+30.7 PPs YoY), Operating Margin reached 83% (+38 PPs YoY), and EPS grew 795.4% YoY to $41.19. https://t.co/lt4aNxmLLE",
-    "url": "https://x.com/SergeyCYW/status/2133785497373929618",
-    "likes": 32,
-    "reposts": 10,
-    "ts": "2026-12-18T04:44:41.000Z",
-    "note": "Breaks down the -6.4% reaction to $63.6B Q1 rev (+366% YoY) as growth rate slightly decelerated."
+    "handle": "UnHideA",
+    "name": "UnHideA",
+    "text": "Bernstein: AppLovin to acquire Criteo at $27.5 per share in cash, target price raised accordingly to $27.5 AppLovin ($APP) has submitted a binding, 100% cash offer to acquire Criteo ($CRTO) at $27.5 per share, an equity value of about $1.5 billion, with Criteo's management and https://t.co/YsyRCL5tTW",
+    "url": "https://x.com/UnHideA/status/2134613693274984887",
+    "likes": 6,
+    "reposts": 0,
+    "ts": "2026-12-20T11:35:38.000Z",
+    "note": "Bernstein raises CRTO target to $27.50 in line with AppLovin's all-cash bid."
    },
    {
-    "handle": "intelfabs",
-    "name": "John Intel",
-    "text": "Morgan Stanley cuts $MU price target to $1080 HBM prices could double in 2027. HBM prices haven't risen as quickly as regular DRAM prices in 2026 because many contracts were signed about a year ago, before memory prices surged. This could give Micron a major earnings boost. Micron could make significantly more money from HBM without needing to sell significantly more chips. However Reduce valuation multiple from 30x to 27x through-cycle EPS. 1. Uncertainty surrounding AI financing and regulation 2. A memory stock trading at 4x peak earnings isn't necessarily cheap if those earnings are about to collapse.",
-    "url": "https://x.com/intelfabs/status/2132656230141419857",
-    "likes": 11,
-    "reposts": 1,
-    "ts": "2026-12-15T01:57:22.000Z",
-    "note": "Morgan Stanley thesis: HBM contract resets entering 2027 could roughly double pricing."
+    "handle": "compoundproto",
+    "name": "Schmidt Capital Research",
+    "text": "$APP has recovered considerably over the past month, but I'm more interested in the economics behind its $1.5B all-cash acquisition of Criteo. At $27.50 per share, AppLovin is potentially expanding its advertising ecosystem beyond mobile gaming into commerce media, retailer https://t.co/ZHdYz4QgOF",
+    "url": "https://x.com/compoundproto/status/2134767548751335683",
+    "likes": 3,
+    "reposts": 0,
+    "ts": "2026-12-20T21:47:00.000Z",
+    "note": "Strategic push beyond mobile gaming into commerce/retail media."
    }
   ],
   "NVDA": [
    {
-    "handle": "saxena_puru",
-    "name": "Puru Saxena",
-    "text": "$NVDA is proposing multiyear revenue-sharing deals with cloud providers for its Vera Rubin 200 chips, while retaining ownership of the servers overseas. - Nvidia will keep first ~$5 per GPU hour - Cloud providers keep between $5 and $8/hr - Revenue > $8 per hour is split between both The stock is silly cheap!",
-    "url": "https://x.com/saxena_puru/status/2133666832473371126",
-    "likes": 227,
-    "reposts": 16,
-    "ts": "2026-12-17T20:53:09.000Z",
-    "note": "Details Nvidia's proposed Vera Rubin cloud rev-share (~$5/GPU-hr first cut + overseas server ownership)."
+    "handle": "dolphinR123",
+    "name": "Longbridge Dolphin Research",
+    "text": "Under its new leasing plan for overseas clouds, NVIDIA keeps the first $5 of every GPU-hour. Our read: leasing only beats selling chips at high starting rents, so expect it mainly where export rules bite. $NVDA https://t.co/UXoGkPUk7k",
+    "url": "https://x.com/dolphinR123/status/2134955063734853743",
+    "likes": 5,
+    "reposts": 1,
+    "ts": "2026-12-21T10:12:07.000Z",
+    "note": "Overseas cloud leasing model lets NVDA keep the first $5/GPU-hour where export controls constrain direct sales."
    },
    {
-    "handle": "FirstSquawk",
-    "name": "First Squawk",
-    "text": "NVIDIA PROPOSES A NEW BUSINESS MODEL FOR ITS LATEST VERA RUBIN 200 CHIPS: SEEKING MULTI-YEAR COMMITMENTS FROM CLOUD PROVIDERS. INTRODUCING NEW REVENUE-SHARING TERMS. RETAINING OWNERSHIP OF CHIPS DEPLOYED OVERSEAS.",
-    "url": "https://x.com/FirstSquawk/status/2133643554073514035",
-    "likes": 53,
-    "reposts": 6,
-    "ts": "2026-12-17T19:20:39.000Z",
-    "note": "Bloomberg report on multi-year cloud commitments and overseas hardware ownership."
-   },
-   {
-    "handle": "trylimitlessfin",
-    "name": "Limitless Finance",
-    "text": "🚨 BREAKING: Nvidia $NVDA pitches a cloud revenue-sharing model taking roughly the first $5 per GPU-hour, per Bloomberg. Nvidia would own the non-US Vera Rubin servers, with cloud providers keeping $5 to ~$8 an hour and splitting anything above.",
-    "url": "https://x.com/trylimitlessfin/status/2133891601705365831",
-    "likes": 6,
+    "handle": "ImtiazMadmood",
+    "name": "Imtiaz Mahmood",
+    "text": "Nvidia jumps 2.5% pre market to $145 Recent developments supporting the rebound include: • Cloud Demand & Oracle's Fleet Utilization: Investor sentiment received a boost from Oracle reporting 98% GPU fleet utilization and $42 billion in new cloud infrastructure contracts, reinforcing confidence that demand for Nvidia's Vera Rubin systems remains intact despite recent volatility. • Anthropic Funding & Chip Orders: Momentum carried over from late last week following reports that AI startup Anthropic is in talks to raise roughly $17 billion specifically to purchase Nvidia hardware. • Chip-Rental Economics: Analysts at Bernstein highlighted that Nvidia's proposal to rent out its new Vera Rubin 200 chips to international cloud providers—rather than relying solely on upfront hardware sales—could deliver stronger long-term economics while helping navigate stricter U.S. export rules. • Broader Market & Options Tailwinds: Friday's 2.5% climb to $141.22 occurred without a single company-specific press release, instead riding a broad rally across all 11 S&P 500 sectors during a record options-expiration session. What is the broader context behind the move? While the bounce toward $145 marks a sharp recovery from recent December lows near $118, the stock remains roughly 40% below its 52-week high of $243.37. Shares have faced heavy downward pressure over the past two months due to ongoing federal and congressional investigations into CEO Jensen Huang's personal relationships and potential export-control compliance issues. Because of that sell-off, Nvidia is currently trading at roughly 15 times trailing earnings—a steep discount compared to its historical multiples—drawing bargain-hunting buyers back into the stock alongside Nvidia's massive $227.3 billion remaining share buyback authorization.",
+    "url": "https://x.com/ImtiazMadmood/status/2134943208631066662",
+    "likes": 10,
     "reposts": 0,
-    "ts": "2026-12-18T11:46:18.000Z",
-    "note": "Summarizes the cloud provider unit economics under Nvidia's proposed rev-share model."
+    "ts": "2026-12-21T09:25:00.000Z",
+    "note": "Pre-market +2.5% to $145 Monday on Oracle's 98% GPU fleet utilization readout."
+   },
+   {
+    "handle": "anapfont",
+    "name": "AnaFontInvests",
+    "text": "1. $NVDA (NVIDIA): The undisputed leader in AI computing. Its Vera Rubin NVL72 systems and Vera CPUs entered volume shipments in Q3. The next challenge is scaling advanced packaging and chip supply. 2. $AVGO (Broadcom): Custom AI accelerators and high-speed networking for hyperscalers. Demand for custom AI chips and networking solutions continues to expand, with its AI XPV platform targeting more than 20 GW of computing capacity by 2028. 3. $MRVL (Marvell): Custom AI silicon and high-speed optical connectivity. Q3 revenue hit a record $3.155 BILLION, up 52% year over year, while data center revenue surged 75%. 4. $TSM (TSMC): The manufacturing backbone of advanced AI chips. Its 3nm, 5nm and CoWoS advanced packaging technologies are critical to next-generation AI processors. 5. $MU (Micron): High Bandwidth Memory (HBM) is becoming one of AI's biggest bottlenecks. Most of its 2027 HBM output is already committed, while memory supply is expected to remain tight into 2028.",
+    "url": "https://x.com/anapfont/status/2134669713959772429",
+    "likes": 4,
+    "reposts": 4,
+    "ts": "2026-12-20T15:18:14.000Z",
+    "note": "Vera Rubin NVL72 and Vera CPUs in volume shipments; packaging/supply now the key scaling lever."
    }
   ],
-  "APP": [
+  "MU": [
    {
-    "handle": "StockRonin",
-    "name": "Stock Ronin",
-    "text": "AppLovin Nasdaq: $APP AppLovin has submitted a binding offer to acquire Criteo ($CRTO) for $27.50 per share in cash. The deal represents an equity value of approximately $1.5 billion, funded from cash on hand. This acquisition combines Criteo’s network of 17,000 performance https://t.co/Z1YYaFX5GZ",
-    "url": "https://x.com/StockRonin/status/2133714390520070557",
-    "likes": 70,
-    "reposts": 3,
-    "ts": "2026-12-18T00:02:07.000Z",
-    "note": "$1.5B all-cash binding bid ($27.50/sh) for Criteo funded from cash on hand."
+    "handle": "MarcusWallStX",
+    "name": "MarcusWallSt",
+    "text": "If you hold MU or IREN, Citadel Securities just handed you a better Monday morning map than the usual AI hype cycle. On December 17, Frank Flight at Citadel Securities published a note called Leaning Bull-ai-sh. After staying cautious through the recent AI drawdown, the team turned constructive on the AI theme for the first time since the summer. Two weeks earlier, on December 4, they had moved from cautious to neutral in Marking to Mark-AI-t. That matters because this was a step-by-step shift driven by data, not a random bullish headline. Here is what actually changed, and why it lands differently for Micron than it does for IREN. The first signal is spending. Citadel’s real-time proxy uses Ramp data, tracking observed token volumes times current token prices. It implies enterprise AI spending could rise about 12 percent month over month in December if current trends hold. The key context is that the prior four months were broadly flat. This is a proxy, not a final month-end print. But for holders, flat to reaccelerating is the whole ballgame. When budgets wake up, the AI trade stops being just a story about future promises. The second signal is what buyers are paying for. Spend-weighted token prices rebounded about 60 percent from the November lows. About 75 percent of that rebound came from users moving to more capable, more expensive models, not from blanket price hikes on the same old models. The mix shift is clear. Token volume priced under 1 dollar per million tokens fell from 44 percent to 33 percent. The 3 to 6 dollar tier rose from 26 percent to 42 percent. The above 6 dollar tier rose from 1.9 percent to 5.4 percent. Seven newer models, including Gemini 4 Neon, GPT 6.2 Sol and Claude Fable 5.2, made up 23 percent of tracked token volume by early December, only weeks after launch. Customers were not running to the cheapest option. They were paying up for stronger output. The third signal is compute. Citadel said spot and forward compute prices kept making new highs as token volumes grew. The note cited Nvidia B200 GPU rental around 7.50 dollars per hour, up about 75 percent this year. One-year forward pricing was up about 84 percent, and spot was still about 2 dollars above forward. I care more about the forward number than the spot number. Spot can get noisy. Forward pricing staying firm suggests the market expects compute to stay tight beyond a quick squeeze. The fourth signal is valuation. AI infrastructure forward multiples compressed from about 39.6 times in June to about 18.3 times, below the 2020-since average around 21.2 times by Citadel’s framing. The risks did not disappear. Regulation and permitting are still real. Credit stress in the more leveraged parts of the ecosystem is still possible. The point is simple: some fear is already in the price. So what does this mean for MU? Citadel did not make a memory call, so I am not going to fake one. But the read-through is hard to ignore. When enterprise spending reaccelerates, when users move to heavier frontier models, and when GPU compute stays tight and expensive, the workload does not get lighter. It gets more memory hungry. More tokens, harder models, and more GPU hours usually put more pressure on high-bandwidth memory and data center memory supply. That is the part of the MU story that matters most. For Micron holders, this note is useful because it supports the demand-quality side of the trade. The market keeps asking whether AI demand is broad and durable, or just a burst of excitement around new model launches. A 12 percent spending proxy after four flat months, plus customers paying up for more capable models, is a better answer than vibes. It does not replace Micron’s own execution, margins, or supply discipline. But it does support the idea that the compute build behind MU’s best business still has fuel. The MU risk from this same note is also clean. If December spending fails to confirm the proxy, or if users slide back to cheaper models after the launch bump, the “better models need more memory” case gets weaker. Holders should want the spending and model-mix signal to stay strong for a few months, not just one noisy December. What does this mean for IREN? IREN sits in a different spot, and that is why this note cuts both ways. On the positive side, IREN is a GPU cloud and data center operator. The compute signal is directly relevant to that business. B200 spot rental around 7.50 dollars per hour, up 75 percent this year, with one-year forward pricing up 84 percent, is exactly the kind of pricing backdrop a GPU operator wants to see. Tight compute and rising token volumes support the case that customers still need capacity. If enterprise AI spending really is reaccelerating after four flat months, that can help the demand story for operators selling GPU hours and AI infrastructure. On the risk side, Citadel kept one warning in the note that IREN holders should not gloss over: possible credit stress in the more leveraged parts of the ecosystem. IREN is not a sleepy cash-only business. It is building fast, carrying a heavy capex load, and still has to prove it can fund and execute that build without giving shareholders nasty surprises. Strong GPU pricing helps the top line story. It does not erase financing risk, buildout timing, or dilution risk. That is the real IREN takeaway from this note. The demand tape looks better. The market is also being reminded that not every AI infrastructure operator gets treated the same when money gets tight. IREN can benefit from tight compute pricing, but it still has to earn trust on funding and delivery. The one detail both MU and IREN holders should not miss Token usage still drops near the end of the workweek and falls sharply on weekends, in line with human work patterns. Citadel’s read is that autonomous, always-on agents are not yet a major demand driver. They see agentic AI as a possible next adoption wave in 2027, and their work with Ramp suggests enterprise spending often peaks around the ninth month after first adoption at roughly 35 percent month over month, then comes in waves. That means the current pickup may be happening before 24/7 agent workloads really hit. If agents become normal business tools in 2027, that is another demand leg for memory and for compute. If they do not, the market may have to live with lumpier waves. What I would watch before getting comfortable For MU, I want to see the December spending reacceleration confirmed, stronger models keep taking share, and memory pricing stay firm as workloads get heavier. For IREN, I want the same demand signals, but I also want to see B200 and next-gen GPU rental rates hold, customer demand stay real, and no ugly funding surprises while the buildout continues. The clean way to read Citadel’s note is this. For MU, it supports the case that AI demand is getting deeper, not just louder. For IREN, it supports the case that compute demand is real, but it does not excuse balance sheet risk. Same bullish turn, different homework.",
+    "url": "https://x.com/MarcusWallStX/status/2134919910912561347",
+    "likes": 93,
+    "reposts": 9,
+    "ts": "2026-12-21T07:52:26.000Z",
+    "note": "Citadel Securities' Frank Flight note ('Leaning Bull-ai-sh') sets up the post-selloff MU debate."
    },
    {
-    "handle": "GregVanHorn",
-    "name": "Greg Van Horn",
-    "text": "AppLovin offered $1.5B in cash for Criteo. That's less than 1 year of Criteo's revenue. People look at the 17,000 performance advertisers. Look at the supply. Criteo is integrated directly with thousands of websites, including about 75% of the top 100 ComScore publishers in https://t.co/1t1aWl9GkA",
-    "url": "https://x.com/GregVanHorn/status/2133535936612905265",
-    "likes": 17,
+    "handle": "mmonis",
+    "name": "Monis",
+    "text": "$MU call flow is still elevated post-earnings. Is the peak-cycle debate lagging the tape, or is the tape lagging the debate? https://t.co/rjWCneHfu3",
+    "url": "https://x.com/mmonis/status/2135027925330341960",
+    "likes": 9,
     "reposts": 0,
-    "ts": "2026-12-17T12:13:01.000Z",
-    "note": "Strategic rationale: buying direct publisher supply at <1x revenue."
+    "ts": "2026-12-21T15:01:38.000Z",
+    "note": "Post-earnings call flow remains elevated as the market weighs peak-cycle fears vs earnings power."
    },
    {
-    "handle": "cmikulin",
-    "name": "Chris Mikulin",
-    "text": "oh dang ... AppLovin made a $1.5B cash offer for Criteo! Criteo can accept only after consulting its French works council and completing its move to the US, which needs a shareholder vote on December 29. Why it matters: Criteo is one of the last large independent retail media",
-    "url": "https://x.com/cmikulin/status/2133627053551612128",
-    "likes": 2,
+    "handle": "dolphinR123",
+    "name": "Longbridge Dolphin Research",
+    "text": "Micron topped its guide midpoint by only ~3%, vs ~24% two quarters ago, and fell 7.5% after hours. Why it matters: memory price hikes look past their peak, so the focus shifts to how much it earns at the top of the cycle. $MU https://t.co/WT4KHutzHa",
+    "url": "https://x.com/dolphinR123/status/2133731809007694223",
+    "likes": 5,
     "reposts": 0,
-    "ts": "2026-12-17T18:15:05.000Z",
-    "note": "Deal timeline: French works council review plus Dec 29 US redomicile vote."
+    "ts": "2026-12-18T01:11:20.000Z",
+    "note": "Beat guide midpoint by ~3% vs ~24% two quarters ago; AH pullback centers on memory pricing peak."
    }
   ],
   "AVGO": [
    {
-    "handle": "crosswatchhq",
-    "name": "Crosswatch",
-    "text": "Bank of America just dropped its 2027 Semiconductor Outlook and named $AVGO ($353) its #1 chip pick, with Nvidia left off the Top 5: BofA's Top 5 chip stocks for 2027: 1. Broadcom (Top Pick, custom ASICs + networking) 2. Marvell (upgraded to Buy) 3. Coherent (upgraded to Buy) 4. Micron (Buy) 5. Synopsys (Buy) Vivek Arya cut his 2028 chip sales growth forecast from 12% to 8% and sees sector sentiment bottoming in Q1 2027. Wall Street's next leg in AI hardware is rotating hard into custom silicon, optics, and design tools.",
-    "url": "https://x.com/crosswatchhq/status/2132896557875834988",
-    "likes": 9,
-    "reposts": 0,
-    "ts": "2026-12-15T17:52:21.000Z",
-    "note": "BofA names Broadcom its #1 semi pick for 2027 on custom ASIC leadership."
+    "handle": "donaldgorbachev",
+    "name": "Donald J. Gorbachev",
+    "text": "For anyone in the replies asking which Hock Tan comment: across the five frontier builders driving over 80 percent of AI workloads, custom XPUs grew 270 percent year-over-year (~75 percent of Broadcom's $22.3B Q4 AI silicon print) and Broadcom raised FY2027 AI revenue guidance https://t.co/AivRo9s8T7",
+    "url": "https://x.com/donaldgorbachev/status/2134462156326207530",
+    "likes": 17,
+    "reposts": 3,
+    "ts": "2026-12-20T01:33:29.000Z",
+    "note": "Custom XPUs grew 270% YoY (~75% of $22.3B Q4 AI silicon) across five frontier AI customers."
    },
    {
-    "handle": "OptionKing666",
-    "name": "456X",
-    "text": "Broadcom is Bernstein's top pick as a levered bet on AI labs, with about three-quarters of FY28 AI revenue coming from Anthropic (50%) and OpenAI (25%). Bernstein argues lab spending is more likely to continue than broader capex if peak-capex worries grow, pointing to Anthropic's recent IPO. It also says the MediaTek share-loss thesis already sits in the numbers and matters less, with Google only about 15% of Broadcom's 2028 datacenter GW demand. On valuation, Bernstein shows Broadcom at 17.9x 2027E and 11.0x 2028E EPS of $19.48 and $31.69 at the 14 December close of $348.12, and says $30+ is doable in FY28. For NVIDIA ($NVDA), it expects headline risk to persist as investigations continue, especially after Democrats take Congress in January. Bernstein is still unconvinced the company broke any laws or deliberately sidestepped export controls. At a single-digit P/E, it says the stock already prices in severe scenarios. #SemiEquipment #AMD #NVIDIA #Anthropic #Semiconductors Report date: 2026-12-15",
-    "url": "https://x.com/OptionKing666/status/2132836971982794886",
-    "likes": 2,
-    "reposts": 1,
-    "ts": "2026-12-15T13:55:34.000Z",
-    "note": "Bernstein's top pick as a levered AI lab play: ~50% of FY28 AI rev from Anthropic, ~25% from OpenAI."
-   }
-  ],
-  "MRVL": [
-   {
-    "handle": "eLUCKEEE",
-    "name": "Esther Cho",
-    "text": "1/ 🧵 Why I'm bullish on $MRVL long-term. Everyone is focused on who will dominate AI computing. But the next major opportunity may be in the infrastructure that CONNECTS AI. Custom silicon. Optical connectivity. High-speed networking. Here's why Marvell $MRVL deserves a spot on your long-term watchlist. 👇",
-    "url": "https://x.com/eLUCKEEE/status/2133289072600944912",
-    "likes": 7,
+    "handle": "LondonRealTV",
+    "name": "Brian Rose, Founder & Host of London Real",
+    "text": "$22.3 BILLION. In one quarter. From AI chips. That's Broadcom's AI semiconductor revenue for the quarter to Nov 1, up 245% from a year earlier. It's guiding to $26 billion next quarter. (Broadcom results, Dec 9) Broadcom designs custom AI chips with the biggest tech companies, which want alternatives to buying everything from one supplier. Marvell, which also builds custom chips, just grew data center revenue 75% to $2.65 billion. (Marvell, Dec 1) Private money is chasing the same layer. Chip startup Etched raised $700 million at a $21 billion valuation in August, up from about $5 billion in December 2025. (DatacenterDynamics) The AI build-out isn't one company. It's a supply chain, and some of the biggest moves are priced in private rounds. I run the London Real AI Investment Club, a private members' club where every Monday the founder of a fast-growing private AI company pitches our members live. Book a call with my team: https://t.co/a8cxFFKA7q For eligible investors. Private investments are high risk and illiquid. Capital at risk. Past results are not a guide to future returns.",
+    "url": "https://x.com/LondonRealTV/status/2134536943815823724",
+    "likes": 35,
     "reposts": 0,
-    "ts": "2026-12-16T19:52:04.000Z",
-    "note": "Long-term thesis centered on custom AI silicon and optical data center interconnect."
+    "ts": "2026-12-20T06:30:39.000Z",
+    "note": "Q4 AI semi revenue of $22.3B (+245% YoY) guided to $26B next quarter."
    },
    {
-    "handle": "1MarketPredator",
-    "name": "Market Predator",
-    "text": "6. $MRVL — Marvell Technology 🔹 JPMorgan price target: $360 🔹 Rating: Overweight 🔹 Custom silicon and data center connectivity are key growth opportunities. https://t.co/ZrCSn3PXwn",
-    "url": "https://x.com/1MarketPredator/status/2132721263265341827",
-    "likes": 5,
-    "reposts": 0,
-    "ts": "2026-12-15T06:15:47.000Z",
-    "note": "JPMorgan Overweight ($360 PT) on custom silicon and DC connectivity."
-   },
-   {
-    "handle": "AlphaMetrics_1",
-    "name": "Alpha Metrics",
-    "text": "🚨 BREAKING: BANK OF AMERICA JUST UPGRADED $MRVL TO BUY WITH A $200 PRICE TARGET. After the recent selloff, BofA sees a significant valuation disconnect in Marvell Technology. The market may be pricing in far too much downside while overlooking the long-term AI infrastructure",
-    "url": "https://x.com/AlphaMetrics_1/status/2132799202409226635",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-12-15T11:25:30.000Z",
-    "note": "BofA upgrades MRVL to Buy ($200 PT) on post-selloff valuation disconnect."
+    "handle": "LINACOTY7",
+    "name": "LINA ❤️",
+    "text": "$AVGO may be positioning itself to capture a much bigger piece of the AI boom. But there's a risk investors need to understand Broadcom has reportedly explored providing financial support for the massive deployment of OpenAI's custom Jalapeño AI chips, with financing discussions https://t.co/5M3dE8xHKR",
+    "url": "https://x.com/LINACOTY7/status/2134666111190724795",
+    "likes": 13,
+    "reposts": 2,
+    "ts": "2026-12-20T15:03:55.000Z",
+    "note": "Flags vendor-financing risk around reported Broadcom support for OpenAI deployments."
    }
   ],
   "ORCL": [
    {
-    "handle": "crosswatchhq",
-    "name": "Crosswatch",
-    "text": "$ORCL is ripping +6.2% intraday to $119.35, extending its post-earnings relief bounce. Even after today's move, the stock is still sitting 52% below its June 2026 peak of $250.25. That split sums up the whole debate around Oracle right now: - Q2 FY27 cloud infrastructure (OCI)",
-    "url": "https://x.com/crosswatchhq/status/2133618564917583905",
-    "likes": 7,
+    "handle": "MelvinInvests",
+    "name": "Melvin",
+    "text": "$ORCL could more than TRIPLE its revenue while simultaneously reducing its workforce by nearly 30%. Oracle executives are reportedly looking to reduce the company's workforce from 141,000 employees to fewer than 100,000, after already eliminating 21,000 positions over the previous fiscal year. What's even crazier is that Oracle's co-CEO Clay Magouyrk has reportedly told executives on multiple occasions that he could run Oracle's entire cloud business with just 500 employees or fewer. Now, look at the chart below because Oracle generated $67.4 billion in revenue in FY2026 with 141,000 employees and is targeting $225 billion+ in annual revenue by FY2030. If both scenarios play out, Oracle's revenue per employee would increase from ~$478,000 to over $2.25 million. That's nearly a 5x increase in revenue per employee in just four years. Assuming an average annual employee cost of $150,000–$200,000, eliminating another 41,000 positions could theoretically translate into ~$6–8 billion in annualized cost savings. One of the biggest concerns surrounding Oracle has been how they're going to fund their massive AI infrastructure buildout without significantly deteriorating their balance sheet and free cash flow. While these potential savings won't solve all of Oracle's financing needs, they could meaningfully offset some of those expenses. And with $638 billion in contracted future revenue, I think the market is significantly underestimating what Oracle's earnings power could look like towards the end of this decade, assuming management can successfully execute on both fronts. Bullish on $ORCL.",
+    "url": "https://x.com/MelvinInvests/status/2135010248486261010",
+    "likes": 21,
     "reposts": 1,
-    "ts": "2026-12-17T17:41:21.000Z",
-    "note": "ORCL extends post-earnings relief bounce to $119.35, still 52% off June highs."
+    "ts": "2026-12-21T13:51:24.000Z",
+    "note": "Reportedly targeting headcount reduction from 141k to <100k to protect margins during AI buildout."
    },
    {
-    "handle": "AJFinancial2021",
-    "name": "AJ Market Analytics",
-    "text": "https://t.co/0msuR1xOO2 Oracle (ORCL): AI Growth Meets Rising Debt and Cash Flow Pressure AJ Financial Market | December 16, 2026 Oracle (NYSE: ORCL) faces a critical balance between aggressive artificial intelligence infrastructure expansion and growing financial risks. While https://t.co/fHq1m4QLCW",
-    "url": "https://x.com/AJFinancial2021/status/2133325223563026450",
-    "likes": 7,
+    "handle": "Dovydas44444",
+    "name": "Dovydas Vitkauskas",
+    "text": "Oracle has effectively staked its balance sheet and credit profile on a 5-year, $300 billion cloud compute contract with OpenAI, though analysts are split on whether this is a fatal vulnerability or a manageable, backstopped bet. By anchoring its transformation into a major AI cloud provider on OpenAI’s Stargate infrastructure buildout, Oracle has inverted its historically asset-light, high-margin software model into a debt-fueled, capital-intensive operation. Oracle undertakes to build roughly 4.5 to 5+ gigawatts of data centre capacity required by OpenAI. OpenAI’s $300 billion commitment (from 2027 to 2031) accounts for 47% of Oracle’s $638 billion in remaining performance obligations (RPOs). Oracle’s annual capital expenditures surged more than 8x between fiscal 2024 ($6.87 billion) and fiscal 2026 ($55.66 billion), pushing levered free cash flow from +$10.45 billion down to -$24.54 billion. Management expects capex to climb toward $90–$95 billion in fiscal 2027 alone. Total debt jumped by $73.02 billion over two fiscal years to reach $167.43 billion at the end of 2026 - making Oracle one of the most indebted companies in the World. S&P Global Ratings downgraded Oracle to BBB- (one notch above junk), while credit default swaps and long-dated bond yields (~8.9%–9.5%) have traded at levels resembling high-yield “junk” debt. The hope is that OpenAi pays. But OpenAI’s annual revenue (~$41–$50 billion in late 2026) is still smaller than the $60 billion average annual bill it owes Oracle. OpenAI expects to burn roughly $45 billion in 2026 and $40 billion in 2027, raising concerns about its ability to pay if its revenue growth stalls, or its planned 2027 IPO falters. Add to this the growing political and legal opposition to - and practical problems with gas and the grid quality of - the building of data centres. Oracle has had to resort to expensive workarounds - such as switching to fuel cells in New Mexico and trucking natural gas by road - while experiencing timeline slippage on certain sites. For the time-being, Google, Meta and other companies also needing compute can bail Oracle out. Nvidia is already lending Oracle GPUs to the tune of a $15 billion “chip supply facility”. Oracle’s stock has already fallen roughly 50% from its highs. Did Oracle make: A) Well calculated bet on OpenAI and other paying customers; B) Strategic error bettings its business on one main customer, bringing it closer to another AI boom domino likely to fall first; C) Other?",
+    "url": "https://x.com/Dovydas44444/status/2135005083930612003",
+    "likes": 13,
     "reposts": 5,
-    "ts": "2026-12-16T22:15:43.000Z",
-    "note": "Frames the core investor debate: AI cloud growth vs. rising debt and cash flow pressure."
+    "ts": "2026-12-21T13:30:53.000Z",
+    "note": "Credit profile debate centers on Oracle's 5-year, $300B cloud compute commitment with OpenAI."
    }
   ],
-  "DASH": [
+  "NET": [
    {
-    "handle": "CapexAndChill",
-    "name": "CapexAndChill",
-    "text": "The preliminary S-4 lists, among the expected financial effects the DoorDash Board considered, DoorDash management's estimate of a multi-year path to $500 million or more of annual synergies, net of investments, from the Instacart merger. Instacart and DoorDash continue to",
-    "url": "https://x.com/CapexAndChill/status/2132852859578294776",
-    "likes": 4,
+    "handle": "HuguClubs",
+    "name": "JamesL",
+    "text": "Cloudflare Sells $8.6 Billion of CPUs to a Buyer With No Name Cloudflare announced on December 14 a seven-year agreement worth more than $8.6 billion with a customer it describes only as a leading U.S.-based AI company. The deal has two parts: a $7.9 billion contract for CPU compute infrastructure, signed December 10 and reported in a Form 8-K, and a pool-of-funds commitment of more than $750 million for Cloudflare's cloud services. Average annual contract value runs above $1.2 billion. The hardware choice is the story. AI infrastructure deals usually chase GPUs. This one buys ordinary processors, reserved for a single customer in data centers hosted by third parties, with Cloudflare procuring, installing and operating the servers. Capacity arrives in tranches through 2027, about 45% by the end of the second quarter and the rest by year-end, each batch carrying an 84-month commitment from acceptance. Payment follows delivery, with adjustments and credits for late delivery written into the filing. Cloudflare pays first. Incremental capital expenditure is estimated at about $2.3 billion, roughly half of it in the fourth quarter of 2026, before the first capacity is due. The filing adds a risk factor stating that a significant portion of future revenue is expected to come from this single customer. The customer's name, workloads, CPU types and locations are undisclosed, and the full contract is promised with the 2026 annual report. The company's explanation points at agents. Cloudflare argues that agents run on CPUs, and predicts agents will outnumber humans online a thousandfold within five years. That forecast is Cloudflare's, and the buyer is paying for the capacity either way. What the filing establishes without any forecast is narrower and stranger: in a year of GPU scarcity headlines, one of the largest AI compute contracts disclosed is for CPUs, dedicated to one unnamed customer, financed by the seller's own balance sheet ahead of delivery. https://t.co/Gmd4m7lOvv",
+    "url": "https://x.com/HuguClubs/status/2133796906509685026",
+    "likes": 2,
     "reposts": 0,
-    "ts": "2026-12-15T14:58:42.000Z",
-    "note": "S-4 filing discloses DoorDash management's $500M+ annual net synergy estimate for the Instacart deal."
+    "ts": "2026-12-18T05:30:01.000Z",
+    "note": "7-year, >$8.6B CPU compute deal with an unnamed leading U.S. AI lab reshapes NET's multi-year backlog."
    },
    {
-    "handle": "RepBeccaB",
-    "name": "Rep. Becca Balint",
-    "text": "I sent a letter with @SenWarren and @SenatorBaldwin to the CEO of DoorDash demanding answers on the proposed $17B merger with Instacart. Families are already struggling with costs. This new mega company shouldn't be able to use your data to extract even more money from you. https://t.co/dZA7TnZvyS",
-    "url": "https://x.com/RepBeccaB/status/2132904881841377302",
-    "likes": 18,
-    "reposts": 7,
-    "ts": "2026-12-15T18:25:25.000Z",
-    "note": "Congressional antitrust pushback: Warren, Baldwin, and Balint press DoorDash CEO on $17B Instacart merger."
+    "handle": "gou_xiu83",
+    "name": "Dino Wire",
+    "text": "Dino Wire 🦖｜The biggest AI infrastructure deal of the month is not for GPUs. It is for CPUs. Cloudflare signed a seven-year agreement worth over $8.6 billion with an unnamed U.S. AI company: $7.9 billion of CPU compute plus over $750 million in cloud services, against about $2.3 billion of incremental capex. Agents do not just think. They browse, call tools, run code and wait on APIs, and all of that burns ordinary compute. The GPU gets the headline. The CPU gets the contract.",
+    "url": "https://x.com/gou_xiu83/status/2134800767219372085",
+    "likes": 1,
+    "reposts": 0,
+    "ts": "2026-12-20T23:59:00.000Z",
+    "note": "Breaks down the $7.9B CPU compute component — signaling growing demand for non-GPU AI infrastructure."
+   }
+  ],
+  "PANW": [
+   {
+    "handle": "toankhontech",
+    "name": "Toan Le",
+    "text": "Clutch Security audited a single developer's laptop and found 4 AI coding agents operating through 29 credentialed tools holding 88 distinct credentials across 12 services. Their combined reach hit production databases, cloud identity infrastructure, source control, and",
+    "url": "https://x.com/toankhontech/status/2134993774086684846",
+    "likes": 1,
+    "reposts": 0,
+    "ts": "2026-12-21T12:45:56.000Z",
+    "note": "Clutch Security audit shows non-human/AI agent credential sprawl (88 credentials across 4 agents on one dev laptop)."
    },
    {
-    "handle": "barronsonline",
-    "name": "Barron's",
-    "text": "DoorDash is back in the hot seat over its planned merger with Instacart https://t.co/b3S2bUoC87",
-    "url": "https://x.com/barronsonline/status/2133087508434973067",
-    "likes": 10,
+    "handle": "alexcarrega",
+    "name": "Alex Carrega",
+    "text": "US Senate passes export controls on advanced AI chips and chipmaking equipment — now to the House. Also 21 Dec: ServiceNow AI sandbox flaw, Palo Alto Networks to buy Clutch Security. https://t.co/pfL2aTtJGD",
+    "url": "https://x.com/alexcarrega/status/2135000294928830723",
+    "likes": 2,
+    "reposts": 2,
+    "ts": "2026-12-21T13:11:51.000Z",
+    "note": "Clutch Security deal adds AI agent identity governance to Palo Alto's security platform."
+   }
+  ],
+  "SPCX": [
+   {
+    "handle": "growthrapidly",
+    "name": "Joel",
+    "text": "Read that again. $SPCX doesn't need Grok to win the AI race. Two of its biggest AI rivals have compute agreements representing $48 BILLION in annualized fees at full contracted capacity. Here's my SpaceX investment thesis. https://t.co/AoTMgXxTzX",
+    "url": "https://x.com/growthrapidly/status/2135024919364686180",
+    "likes": 4,
     "reposts": 1,
-    "ts": "2026-12-16T06:31:07.000Z",
-    "note": "Barron's coverage of mounting Washington scrutiny on the DoorDash-Instacart tie-up."
+    "ts": "2026-12-21T14:49:42.000Z",
+    "note": "Bull case highlights $48B in annualized contracted compute agreements with rival AI labs."
+   },
+   {
+    "handle": "Andrew1Parke",
+    "name": "StockWire",
+    "text": "🚨 WHAT IF I TOLD YOU THAT $SPCX COULD CHANGE THE ECONOMICS OF THE ENTIRE SPACE INDUSTRY? Starship isn't just another rocket. If SpaceX can successfully recover and reuse both stages, it could unlock something the space industry has been chasing for decades: dramatically https://t.co/ix7JhGLFt2",
+    "url": "https://x.com/Andrew1Parke/status/2135029854521466977",
+    "likes": 1,
+    "reposts": 1,
+    "ts": "2026-12-21T15:09:18.000Z",
+    "note": "Starship full two-stage reusability remains the core long-term unit-economics catalyst."
+   }
+  ],
+  "HOOD": [
+   {
+    "handle": "analyticsinme",
+    "name": "Analytics Insight",
+    "text": "𝐑𝐨𝐛𝐢𝐧𝐡𝐨𝐨𝐝 𝐒𝐞𝐞𝐤𝐬 𝐔𝐒 𝐓𝐫𝐮𝐬𝐭 𝐁𝐚𝐧𝐤 𝐂𝐡𝐚𝐫𝐭𝐞𝐫 𝐭𝐨 𝐇𝐨𝐥𝐝 𝐔𝐬𝐞𝐫𝐬’ 𝐁𝐢𝐭𝐜𝐨𝐢𝐧 Robinhood wants its own trust bank to hold customers’ Bitcoin and other cryptocurrencies after crypto transaction revenue fell 55%. The proposed charter would bring https://t.co/UfwE41Ka3M",
+    "url": "https://x.com/analyticsinme/status/2135007383621709984",
+    "likes": 0,
+    "reposts": 1,
+    "ts": "2026-12-21T13:40:01.000Z",
+    "note": "Robinhood seeking a U.S. trust bank charter to custody customer Bitcoin and crypto assets in-house."
    }
   ],
   "IFX": [
    {
-    "handle": "Resonant_News",
-    "name": "Resonant News🌍",
-    "text": "🚨 𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Indian firm partners Germany's Infineon on next-gen power conversion 🇮🇳🇩🇪 || The MoU targets SiC and GaN technologies for grid-connected applications 🤝 Lotus Wireless Technologies signed the MoU with Infineon Technologies 🔬 It combines LWT's system engineering with Infineon's wide-bandgap SiC and GaN semiconductors ⚙️ The partners will explore system architecture, energy efficiency and high-reliability power solutions 🏗️ Infineon's Vivek Mahajan linked the technologies to India's grid modernisation, renewable integration and AI data-centre growth 🌱 Target sectors are energy, industrial and digital infrastructure ⚡ A step toward a stronger Indian power-electronics ecosystem. 📍 @Resonant_News",
-    "url": "https://x.com/Resonant_News/status/2133241939097174486",
-    "likes": 23,
-    "reposts": 8,
-    "ts": "2026-12-16T16:44:46.000Z",
-    "note": "Infineon signs India SiC/GaN power-conversion partnership for grid-connected applications."
+    "handle": "MarkVenaTechGuy",
+    "name": "Mark Vena",
+    "text": "@Infineon is playing offense in the engineering lab and defense in the courtroom. Both matter. Two announcements in 48 hours underscore just how seriously Infineon is taking the gallium nitride (GaN) market. Its new CoolGaN 100 V G5 transistor delivers a 40% improvement in specific on-state resistance, with significant implications for AI data centers, robotics and industrial applications. Meanwhile, a German court decision keeps an existing sales ban on patent-infringing Innoscience products in place. As Infineon’s Dr. Johannes Schoiswohl puts it, “GaN is becoming an essential technology for the next generation of high-efficiency power systems.” SmartTech Research’s quick take: the AI industry spends an extraordinary amount of time talking about how many chips it can deploy and far too little talking about how efficiently it can power them. With approximately 450 GaN patent families and ambitious plans for 300 mm manufacturing, Infineon is positioning itself to compete on performance, manufacturing economics and intellectual property. The real prize? Making every watt work harder. And that could become one of the most consequential semiconductor stories of 2027. #Infineon #JohannesSchoiswohl #GaN #GalliumNitride #CoolGaN #Semiconductors #PowerElectronics #AIInfrastructure #AIDataCenters #EnergyEfficiency #Robotics #IntellectualProperty #SmartTechResearch #TechNewsWorld #EduSeries @BrettBFaulk @Thinkers360 #ECTNewsNetwork @TechNewsWorld @toana #FelixSparkuhle #VeronikaSeifried",
+    "url": "https://x.com/MarkVenaTechGuy/status/2133966616442642664",
+    "likes": 4,
+    "reposts": 3,
+    "ts": "2026-12-18T16:44:23.000Z",
+    "note": "Infineon pushing GaN offense & IP defense: new CoolGaN 100V G5 transistor boosts power efficiency for AI servers."
    },
    {
-    "handle": "Ganwani",
-    "name": "Chandan Ganwani",
-    "text": "Fresh off the India EU FTA signing, Europe's biggest chip names are betting on India: Germany's Infineon, the world leader in power semiconductors, the Netherlands' ASML and NXP, and Germany's Fraunhofer. India is becoming the chip power Europe builds with. LWT India: On December 10, 2026, at PCIM Asia in New Delhi, Infineon and India's Lotus Wireless Technologies signed an MoU to explore power conversion built on silicon carbide and gallium nitride, the chips that make power systems more efficient for grids, renewable energy and AI data centres. CUMI: The same day, Infineon partnered with Carborundum Universal from Chennai to build India's largest silicon carbide wafer plant, an investment of about $141 million. Infineon brings its crystal growth know-how and Cold Split technology, and will be a key customer. Infineon India: Infineon has worked in India for more than 25 years and now employs more than 2,800 people in Ahmedabad, Bengaluru and Hyderabad, up 28% in a year. Its new Bengaluru campus is designed for up to 4,500 employees by 2030. Maserati: Europe's Stellantis, the group behind Maserati, Alfa Romeo, Fiat, Peugeot and Jeep, signed supply deals with Infineon in November 2024 for silicon carbide chips, smart power switches that replace traditional fuses, and AURIX microcontrollers for its next-generation car architecture. Infineon is the world's number one supplier of car microcontrollers, with about 29% of the market. And Maserati is back in India: on October 30, 2026, it relaunched in India with a new flagship showroom in Mumbai's BKC, calling India one of its most important growth markets. In Modena, it has just unveiled the Tridente concept, its vision for the Maseratis of the future. A new V8 Nettuno is coming soon. ASML: In May 2026, the Netherlands' ASML signed an MoU with Tata Electronics to supply the lithography tools for India's first commercial 300 mm chip fab at Dholera, a planned $11 billion investment. ASML has since set up a legal entity in India and a customer support office. NXP: The Netherlands' NXP has nearly one-third of its global R&D workforce in India, across Bengaluru, Noida, Hyderabad and Pune, and is investing $1 billion over five years to expand its R&D in India. Fraunhofer: On December 8, 2026, Germany's Fraunhofer IISB signed an MoU with JBM Group for a Centre of Excellence for semiconductors and power electronics in Haryana, focused on silicon carbide and gallium nitride. India's chip buildout: 12 semiconductor projects have been approved across six states, with investment of about $18 billion, and five were already in commercial production by October 2026. India's electronics exports hit a record $47 billion in FY26. India designs and builds the chips. Europe brings world-class tools and technology. Together, they light up the grid, the car and the AI data centre. https://t.co/6rgCRIH5hc",
-    "url": "https://x.com/Ganwani/status/2133313262628253973",
-    "likes": 9,
+    "handle": "daymarknewsINTL",
+    "name": "DAYMARK News",
+    "text": "Infineon launched a 100V gallium nitride transistor designed to waste less power as heat in systems like AI server power supplies and robots. The chip is available now; Infineon aims to move production to 300mm wafers by the end of 2027. #Semiconductors #GaN https://t.co/GjJhVFwwRA",
+    "url": "https://x.com/daymarknewsINTL/status/2133955935458795997",
+    "likes": 4,
     "reposts": 1,
-    "ts": "2026-12-16T21:28:11.000Z",
-    "note": "Highlights European chipmakers—led by Infineon, ASML, and NXP—expanding India ties post EU-India FTA."
+    "ts": "2026-12-18T16:01:56.000Z",
+    "note": "100V GaN transistor targets AI server power supplies & robotics, with 300mm wafer transition targeted by late 2027."
    }
   ]
  },
  "filings": {
   "0001193125-26-498548": [
    {
-    "handle": "StockRonin",
-    "name": "Stock Ronin",
-    "text": "AppLovin Nasdaq: $APP AppLovin has submitted a binding offer to acquire Criteo ($CRTO) for $27.50 per share in cash. The deal represents an equity value of approximately $1.5 billion, funded from cash on hand. This acquisition combines Criteo’s network of 17,000 performance https://t.co/Z1YYaFX5GZ",
-    "url": "https://x.com/StockRonin/status/2133714390520070557",
-    "likes": 70,
-    "reposts": 3,
-    "ts": "2026-12-18T00:02:07.000Z",
-    "note": "8-K covers AppLovin's $27.50/sh (~$1.5B) all-cash binding offer for Criteo."
-   },
-   {
-    "handle": "GregVanHorn",
-    "name": "Greg Van Horn",
-    "text": "AppLovin offered $1.5B in cash for Criteo. That's less than 1 year of Criteo's revenue. People look at the 17,000 performance advertisers. Look at the supply. Criteo is integrated directly with thousands of websites, including about 75% of the top 100 ComScore publishers in https://t.co/1t1aWl9GkA",
-    "url": "https://x.com/GregVanHorn/status/2133535936612905265",
-    "likes": 17,
+    "handle": "BacklogAlpha",
+    "name": "Backlog Alpha",
+    "text": "🔥 APPLOVIN IS COMING FOR THE DIGITAL ADVERTISING MARKET! $APP surged 9.2% on Friday, becoming the S&amp;P 500’s biggest gainer of the session. AppLovin has submitted a binding offer to acquire Criteo $CRTO. 💰 Proposed acquisition: $1.5 billion 📊 Offer price: $27.50 per share 🌍 https://t.co/wOwQXUluYG",
+    "url": "https://x.com/BacklogAlpha/status/2134673644328513838",
+    "likes": 14,
     "reposts": 0,
-    "ts": "2026-12-17T12:13:01.000Z",
-    "note": "Highlights why the <1x revenue valuation is driven by Criteo's direct publisher supply."
+    "ts": "2026-12-20T15:33:51.000Z",
+    "note": "8-K covers AppLovin's $27.50/sh (~$1.5B) all-cash binding offer for Criteo; APP rose 9.2% Friday."
    },
    {
-    "handle": "cmikulin",
-    "name": "Chris Mikulin",
-    "text": "oh dang ... AppLovin made a $1.5B cash offer for Criteo! Criteo can accept only after consulting its French works council and completing its move to the US, which needs a shareholder vote on December 29. Why it matters: Criteo is one of the last large independent retail media",
-    "url": "https://x.com/cmikulin/status/2133627053551612128",
+    "handle": "UnHideA",
+    "name": "UnHideA",
+    "text": "Bernstein: AppLovin to acquire Criteo at $27.5 per share in cash, target price raised accordingly to $27.5 AppLovin ($APP) has submitted a binding, 100% cash offer to acquire Criteo ($CRTO) at $27.5 per share, an equity value of about $1.5 billion, with Criteo's management and https://t.co/YsyRCL5tTW",
+    "url": "https://x.com/UnHideA/status/2134613693274984887",
+    "likes": 6,
+    "reposts": 0,
+    "ts": "2026-12-20T11:35:38.000Z",
+    "note": "Bernstein lifts CRTO PT to $27.50 on the 100% cash offer terms disclosed in the 8-K."
+   }
+  ],
+  "0001730168-26-000094": [
+   {
+    "handle": "donaldgorbachev",
+    "name": "Donald J. Gorbachev",
+    "text": "For anyone in the replies asking which Hock Tan comment: across the five frontier builders driving over 80 percent of AI workloads, custom XPUs grew 270 percent year-over-year (~75 percent of Broadcom's $22.3B Q4 AI silicon print) and Broadcom raised FY2027 AI revenue guidance https://t.co/AivRo9s8T7",
+    "url": "https://x.com/donaldgorbachev/status/2134462156326207530",
+    "likes": 17,
+    "reposts": 3,
+    "ts": "2026-12-20T01:33:29.000Z",
+    "note": "FY26 10-K context: custom XPUs up 270% YoY to ~75% of Broadcom's $22.3B Q4 AI silicon revenue."
+   },
+   {
+    "handle": "LondonRealTV",
+    "name": "Brian Rose, Founder & Host of London Real",
+    "text": "$22.3 BILLION. In one quarter. From AI chips. That's Broadcom's AI semiconductor revenue for the quarter to Nov 1, up 245% from a year earlier. It's guiding to $26 billion next quarter. (Broadcom results, Dec 9) Broadcom designs custom AI chips with the biggest tech companies, which want alternatives to buying everything from one supplier. Marvell, which also builds custom chips, just grew data center revenue 75% to $2.65 billion. (Marvell, Dec 1) Private money is chasing the same layer. Chip startup Etched raised $700 million at a $21 billion valuation in August, up from about $5 billion in December 2025. (DatacenterDynamics) The AI build-out isn't one company. It's a supply chain, and some of the biggest moves are priced in private rounds. I run the London Real AI Investment Club, a private members' club where every Monday the founder of a fast-growing private AI company pitches our members live. Book a call with my team: https://t.co/a8cxFFKA7q For eligible investors. Private investments are high risk and illiquid. Capital at risk. Past results are not a guide to future returns.",
+    "url": "https://x.com/LondonRealTV/status/2134536943815823724",
+    "likes": 35,
+    "reposts": 0,
+    "ts": "2026-12-20T06:30:39.000Z",
+    "note": "FY26 AI semi run-rate accelerating from $22.3B in Q4 to $26B next-quarter guidance."
+   }
+  ],
+  "0001477333-26-000063": [
+   {
+    "handle": "HuguClubs",
+    "name": "JamesL",
+    "text": "Cloudflare Sells $8.6 Billion of CPUs to a Buyer With No Name Cloudflare announced on December 14 a seven-year agreement worth more than $8.6 billion with a customer it describes only as a leading U.S.-based AI company. The deal has two parts: a $7.9 billion contract for CPU compute infrastructure, signed December 10 and reported in a Form 8-K, and a pool-of-funds commitment of more than $750 million for Cloudflare's cloud services. Average annual contract value runs above $1.2 billion. The hardware choice is the story. AI infrastructure deals usually chase GPUs. This one buys ordinary processors, reserved for a single customer in data centers hosted by third parties, with Cloudflare procuring, installing and operating the servers. Capacity arrives in tranches through 2027, about 45% by the end of the second quarter and the rest by year-end, each batch carrying an 84-month commitment from acceptance. Payment follows delivery, with adjustments and credits for late delivery written into the filing. Cloudflare pays first. Incremental capital expenditure is estimated at about $2.3 billion, roughly half of it in the fourth quarter of 2026, before the first capacity is due. The filing adds a risk factor stating that a significant portion of future revenue is expected to come from this single customer. The customer's name, workloads, CPU types and locations are undisclosed, and the full contract is promised with the 2026 annual report. The company's explanation points at agents. Cloudflare argues that agents run on CPUs, and predicts agents will outnumber humans online a thousandfold within five years. That forecast is Cloudflare's, and the buyer is paying for the capacity either way. What the filing establishes without any forecast is narrower and stranger: in a year of GPU scarcity headlines, one of the largest AI compute contracts disclosed is for CPUs, dedicated to one unnamed customer, financed by the seller's own balance sheet ahead of delivery. https://t.co/Gmd4m7lOvv",
+    "url": "https://x.com/HuguClubs/status/2133796906509685026",
     "likes": 2,
     "reposts": 0,
-    "ts": "2026-12-17T18:15:05.000Z",
-    "note": "Flags key closing conditions: French works council consultation and Dec 29 redomicile vote."
-   }
-  ],
-  "0001140361-26-048031": [
+    "ts": "2026-12-18T05:30:01.000Z",
+    "note": "8-K discloses Cloudflare's 7-year, >$8.6B compute infrastructure agreement with an unnamed U.S. AI company."
+   },
    {
-    "handle": "CapexAndChill",
-    "name": "CapexAndChill",
-    "text": "The preliminary S-4 lists, among the expected financial effects the DoorDash Board considered, DoorDash management's estimate of a multi-year path to $500 million or more of annual synergies, net of investments, from the Instacart merger. Instacart and DoorDash continue to",
-    "url": "https://x.com/CapexAndChill/status/2132852859578294776",
-    "likes": 4,
+    "handle": "gou_xiu83",
+    "name": "Dino Wire",
+    "text": "Dino Wire 🦖｜The biggest AI infrastructure deal of the month is not for GPUs. It is for CPUs. Cloudflare signed a seven-year agreement worth over $8.6 billion with an unnamed U.S. AI company: $7.9 billion of CPU compute plus over $750 million in cloud services, against about $2.3 billion of incremental capex. Agents do not just think. They browse, call tools, run code and wait on APIs, and all of that burns ordinary compute. The GPU gets the headline. The CPU gets the contract.",
+    "url": "https://x.com/gou_xiu83/status/2134800767219372085",
+    "likes": 1,
     "reposts": 0,
-    "ts": "2026-12-15T14:58:42.000Z",
-    "note": "Pulls the key synergy figure from DoorDash's S-4: $500M+ annual net synergies from Instacart."
-   },
-   {
-    "handle": "RepBeccaB",
-    "name": "Rep. Becca Balint",
-    "text": "I sent a letter with @SenWarren and @SenatorBaldwin to the CEO of DoorDash demanding answers on the proposed $17B merger with Instacart. Families are already struggling with costs. This new mega company shouldn't be able to use your data to extract even more money from you. https://t.co/dZA7TnZvyS",
-    "url": "https://x.com/RepBeccaB/status/2132904881841377302",
-    "likes": 18,
-    "reposts": 7,
-    "ts": "2026-12-15T18:25:25.000Z",
-    "note": "Lawmakers Warren, Baldwin, and Balint formally challenge the $17B Instacart merger."
-   },
-   {
-    "handle": "barronsonline",
-    "name": "Barron's",
-    "text": "DoorDash is back in the hot seat over its planned merger with Instacart https://t.co/b3S2bUoC87",
-    "url": "https://x.com/barronsonline/status/2133087508434973067",
-    "likes": 10,
-    "reposts": 1,
-    "ts": "2026-12-16T06:31:07.000Z",
-    "note": "Tracks escalating political and antitrust scrutiny around the S-4 merger."
-   }
-  ],
-  "0001628280-26-074338": [
-   {
-    "handle": "mark_k",
-    "name": "Mark Kretschmann",
-    "text": "Just a month after Nvidia invested $10 billion in Anthropic during its IPO, Anthropic is now reportedly negotiating another $17 billion in financing to buy chips from... Nvidia. According to Reuters, Goldman Sachs, Apollo and Blackstone are involved in the negotiations, which are part of Nvidia's $500 billion financing initiative. Nvidia itself has the option to guarantee up to 25% of these deals. This comes just two months after Anthropic secured $63 billion in financing for Broadcom chips and networking equipment. The company has already disclosed a staggering $895.4 billion in future spending commitments, almost entirely for AI infrastructure. For a company that's so incredibly concerned about AI advancing too quickly, Anthropic certainly isn't taking its foot off the accelerator.",
-    "url": "https://x.com/mark_k/status/2133532336406884415",
-    "likes": 33,
-    "reposts": 2,
-    "ts": "2026-12-17T11:58:42.000Z",
-    "note": "Post-IPO financing watch: Anthropic reportedly in talks for $17B debt to purchase Nvidia chips."
-   },
-   {
-    "handle": "_Investinq",
-    "name": "StockMarket.News",
-    "text": "Goldman just started covering $ANT with a Buy and a $164 target, and its own tech lead still likes three other stocks more \"We actually had Amazon, Uber, and SpaceX ahead of Anthropic from a risk reward standpoint\" Eric Sheridan, who leads Goldman's tech, media and telecom https://t.co/sIyvcgHeR1",
-    "url": "https://x.com/_Investinq/status/2132667477801017732",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-12-15T02:42:04.000Z",
-    "note": "Goldman Sachs initiates ANT at Buy ($164 PT) post-IPO while favoring AMZN/UBER/SpaceX on risk-reward."
-   },
-   {
-    "handle": "yuliiapl",
-    "name": "julia",
-    "text": "Anthropic just passed Meta and Broadcom to become the 7th most valuable company in the world 📈 Up 61% from its IPO price. Up 81% from the November lows. A few years ago it was \"the other AI lab\". Now it's worth more than Facebook. AI isn't a bubble story anymore. It's a market cap story. Did you see this coming? 👇",
-    "url": "https://x.com/yuliiapl/status/2133472628241252722",
-    "likes": 4,
-    "reposts": 0,
-    "ts": "2026-12-17T08:01:27.000Z",
-    "note": "Notes ANT surged 61% above its IPO price, passing Meta and Broadcom in market cap."
+    "ts": "2026-12-20T23:59:00.000Z",
+    "note": "Highlights $7.9B CPU compute allocation within the $8.6B deal."
    }
   ]
  }
